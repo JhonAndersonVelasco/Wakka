@@ -1,0 +1,65 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+ <qresource prefix="/qt/qml/org/javos/wakka">
+    <file>qml/TopLevelPageData.qml</file>
+    <file>qml/ApplicationsListPage.qml</file>
+    <file>qml/ApplicationPage.qml</file>
+    <file>qml/ApplicationPageStickyHeader.qml</file>
+    <file>qml/ApplicationPageFullComponent.qml</file>
+    <file>qml/ApplicationPageStickyComponent.qml</file>
+    <file>qml/ApplicationResourceButton.qml</file>
+    <file>qml/BasicAbstractCard.qml</file>
+    <file>qml/ReviewsPage.qml</file>
+    <file>qml/AddonsView.qml</file>
+    <file>qml/ApplicationDelegate.qml</file>
+    <file>qml/GridApplicationDelegate.qml</file>
+    <file>qml/InstallApplicationButton.qml</file>
+    <file>qml/Rating.qml</file>
+    <file>qml/UpdatesPage.qml</file>
+    <file>qml/ReviewDialog.qml</file>
+    <file>qml/ProgressView.qml</file>
+    <file>qml/BrowsingPage.qml</file>
+    <file>qml/InstalledPage.qml</file>
+    <file>qml/SearchPage.qml</file>
+    <file>qml/SourcesPage.qml</file>
+    <file>qml/ReviewDelegate.qml</file>
+    <file>qml/ReviewsStats.qml</file>
+    <file>qml/AddSourceDialog.qml</file>
+    <file>qml/ConditionalLoader.qml</file>
+    <file>qml/CarouselAbstractMaximizedView.qml</file>
+    <file>qml/CarouselDelegate.qml</file>
+    <file>qml/CarouselInlineView.qml</file>
+    <file>qml/CarouselMaximizedViewContent.qml</file>
+    <file>qml/CarouselMaximizedViewController.qml</file>
+    <file>qml/CarouselNavigationButton.qml</file>
+    <file>qml/CarouselNavigationButtons.qml</file>
+    <file>qml/CarouselNavigationButtonsListViewAdapter.qml</file>
+    <file>qml/CarouselOverlayMaximizedView.qml</file>
+    <file>qml/CarouselFullScreenMaximizedView.qml</file>
+    <file>qml/CarouselPageIndicator.qml</file>
+    <file>qml/TransactionProgressIndicator.qml</file>
+    <file>qml/WakkaInlineMessage.qml</file>
+    <file>qml/WakkaPage.qml</file>
+    <file>qml/WakkaWindow.qml</file>
+    <file>qml/WakkaDrawer.qml</file>
+    <file>qml/ActionListItem.qml</file>
+    <file>qml/LoadingPage.qml</file>
+    <file>qml/SearchField.qml</file>
+    <file>qml/AboutPage.qml</file>
+    <file>qml/Feedback.qml</file>
+    <file>qml/ConvertWakkaAction.qml</file>
+    <file>qml/WebflowDialog.qml</file>
+    <file>qml/LocalPackagePage.qml</file>
+    <file>qml/CleanerPage.qml</file>
+    <file>qml/MalwarePage.qml</file>
+    <file>qml/SchedulerPage.qml</file>
+    <file>locales/es.json</file>
+    <file>locales/en.json</file>
+    <file alias="wakka.png">icons/128-apps-wakka.png</file>
+
+    <!-- Singleton -->
+    <file>qml/Navigation.qml</file>
+
+    <file>qml/qmldir</file>
+ </qresource>
+</RCC>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>JavOS</vendor>
+  <vendor_url>https://archlinux.org/</vendor_url>
+  <icon_name>wakka</icon_name>
+
+  <action id="org.javos.wakka.upgrade">
+    <description>Install system and AUR package updates with Pacman and Yay/Paru</description>
+    <description xml:lang="es">Instalar actualizaciones de paquetes del sistema y AUR con Pacman y Yay/Paru</description>
+    <message>Wakka needs administrator authorization to install the selected system package updates. The operation may synchronize repositories and install multiple packages.</message>
+    <message xml:lang="es">Wakka necesita autorización de administrador para instalar las actualizaciones de paquetes del sistema seleccionadas. La operación puede sincronizar los repositorios e instalar varios paquetes.</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/wakka/wakka-helper-upgrade</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+
+  <action id="org.javos.wakka.manage">
+    <description>Manage packages, Pacman repositories, and system mirrors</description>
+    <description xml:lang="es">Administrar paquetes, repositorios de Pacman y mirrors del sistema</description>
+    <message>Wakka needs administrator authorization to manage packages, add or remove custom Pacman repositories, or update the system mirror list.</message>
+    <message xml:lang="es">Wakka necesita autorización de administrador para administrar paquetes, añadir o quitar repositorios Pacman y actualizar la lista de mirrors del sistema.</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/wakka/wakka-helper</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+
+  <action id="org.javos.wakka.pacman">
+    <description>Install or remove packages required by an AUR package transaction</description>
+    <description xml:lang="es">Instalar o quitar paquetes necesarios para una operación de paquetes AUR</description>
+    <message>Wakka needs administrator authorization to install or remove packages required by this AUR transaction.</message>
+    <message xml:lang="es">Wakka necesita autorización de administrador para instalar o quitar los paquetes necesarios para esta operación AUR.</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/wakka/wakka-helper-pacman</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+
+  <action id="org.javos.wakka.background">
+    <description>Wakka: Background cache sync, analysis, and ClamAV database update</description>
+    <description xml:lang="es">Wakka: Sincronización de caché, análisis y actualización de firmas ClamAV en segundo plano</description>
+    <message>Wakka needs authorization to synchronize update cache, inspect system storage, or update ClamAV signatures.</message>
+    <message xml:lang="es">Wakka necesita autorización para sincronizar la caché de actualizaciones, analizar el almacenamiento o actualizar firmas ClamAV.</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/wakka/wakka-helper-bg</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+</policyconfig>

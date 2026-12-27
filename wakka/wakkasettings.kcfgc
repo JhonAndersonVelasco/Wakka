@@ -1,0 +1,5 @@
+File=wakkasettings.kcfg
+ClassName=WakkaSettings
+GenerateProperties=true
+Mutators=true
+IncludeFiles=resources/ResourcesProxyModel.h

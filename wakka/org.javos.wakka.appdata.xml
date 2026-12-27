@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop">
+  <id>org.javos.wakka.desktop</id>
+  <launchable type="desktop-id">org.javos.wakka.desktop</launchable>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <developer_name>JavOS</developer_name>
+  <name>Wakka</name>
+  <summary>Administrador de paquetes y actualizaciones del sistema</summary>
+  <summary xml:lang="en">System package manager and updater</summary>
+  <description>
+    <p>Administra aplicaciones, paquetes del sistema y actualizaciones en JavOS.</p>
+  </description>
+  <provides>
+    <binary>wakka</binary>
+  </provides>
+  <content_rating type="oars-1.1" />
+</component>

@@ -1,0 +1,2920 @@
+#
+# Translators:
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
+#
+# obsoleteman <tulliana@gmail.com>, 2012.
+# Volkan Gezer <volkangezer@gmail.com>, 2013-2014, 2015, 2017, 2021.
+# Emir SARI <emir_sari@icloud.com>, 2022, 2023.
+msgid ""
+msgstr ""
+"Project-Id-Version: extragear-sysadmin-kde4\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-25 03:27+0000\n"
+"PO-Revision-Date: 2026-11-26 16:54+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.08.2\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Volkan GEZER, Emir SARI"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "volkangezer@gmail.com, emir_sari@icloud.com"
+
+#: libwakka/appstream/AppStreamUtils.cpp:115
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:326
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
+#: libwakka/UpdateModel/UpdateModel.cpp:124
+#: libwakka/UpdateModel/UpdateModel.cpp:393
+#, kde-format
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+#: libwakka/appstream/AppStreamUtils.cpp:117
+#, kde-format
+msgid "Proprietary"
+msgstr "Tescilli"
+
+#: libwakka/appstream/AppStreamUtils.cpp:121
+#, kde-format
+msgid "Public Domain"
+msgstr "Kamu Malı"
+
+#: libwakka/appstream/OdrsReviewsBackend.cpp:206
+#, kde-format
+msgid "Error while submitting usefulness: %1"
+msgstr "Yararlılık gönderilirken hata: %1"
+
+#: libwakka/appstream/OdrsReviewsJob.cpp:38
+#, kde-format
+msgid "Error while submitting review: %1"
+msgstr "İnceleme gönderilirken hata: %1"
+
+#: libwakka/appstream/OdrsReviewsJob.cpp:68
+#, kde-format
+msgid "Technical error message: %1"
+msgstr "Teknik hata iletisi: %1"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
+#, kde-format
+msgid "Package management"
+msgstr "Paket Yönetimi"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
+#, kde-format
+msgid "Loading, please wait..."
+msgstr "Yükleniyor, lütfen bekleyin…"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
+#, kde-format
+msgctxt "Root category name"
+msgid "Alpine Linux packages"
+msgstr "Alpine Linux paketleri"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
+#, kde-format
+msgctxt "Backend plugin display name"
+msgid "Alpine APK"
+msgstr "Alpine APK"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:272
+#, kde-format
+msgid "Authorization denied"
+msgstr "Yetkilendirme reddedildi"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
+#, kde-format
+msgid "Error: "
+msgstr "Hata: "
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
+#, kde-format
+msgctxt "Adding repo"
+msgid ""
+"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+"alpine/edge/testing/"
+msgstr ""
+"Alpine deposu URL’sini girin; örneğin, http://dl-cdn.alpinelinux.org/alpine/"
+"edge/testing/"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
+#, kde-format
+msgid "Error: Authorization denied"
+msgstr "Hata: Yetkilendirme reddedildi"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:283
+#, kde-format
+msgid "Error"
+msgstr "Hata"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
+#, kde-format
+msgid "Failed to open APK database!"
+msgstr "APK veri tabanı açılamadı!"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
+#, kde-format
+msgid "Failed to get a list of packages to upgrade!"
+msgstr "Yükseltilecek paketlerin listesi alınamadı!"
+
+#: libwakka/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
+#, kde-format
+msgctxt "@info"
+msgid "This is a preview of an AppStream file"
+msgstr "Bu bir AppStream dosyasının önizlemesidir"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Dummy Category"
+msgstr "Boş Kategori"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:11
+#, kde-format
+msgctxt "Category"
+msgid "dummy"
+msgstr "boş"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:18
+#, kde-format
+msgctxt "Category"
+msgid "dummy addons"
+msgstr "boş eklentiler"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:26
+#, kde-format
+msgctxt "Category"
+msgid "dummy 1"
+msgstr "boş 1"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:33
+#, kde-format
+msgctxt "Category"
+msgid "dummy with stuff"
+msgstr "içinde ıvır zıvır olan boş"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:40
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:55
+#, kde-format
+msgctxt "Category"
+msgid "dummy 2.1"
+msgstr "boş 2.1"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:48
+#, kde-format
+msgctxt "Category"
+msgid "dummy with quite some stuff"
+msgstr "içinde daha fazla ıvır zıvır olan boş"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:64
+#, kde-format
+msgctxt "Category"
+msgid "dummy 3"
+msgstr "boş 3"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:74
+#, kde-format
+msgctxt "Category"
+msgid "dummy 4"
+msgstr "boş 4"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:5
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:5
+#, kde-format
+msgctxt "Category"
+msgid "All Applications"
+msgstr "Tüm Uygulamalar"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:29
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:29
+#, kde-format
+msgctxt "Category"
+msgid "Utilities"
+msgstr "İzlenceler"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:40
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:40
+#, kde-format
+msgctxt "Category"
+msgid "Accessibility"
+msgstr "Erişilebilirlik"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:51
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:51
+#, kde-format
+msgctxt "Category"
+msgid "Development"
+msgstr "Geliştirme"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:60
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:60
+#, kde-format
+msgctxt "Category"
+msgid "Debugging"
+msgstr "Hata Ayıklama"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:70
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:70
+#, kde-format
+msgctxt "Category"
+msgid "Graphic Interface Design"
+msgstr "Grafik Arayüz Tasarımı"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:80
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:80
+#, kde-format
+msgctxt "Category"
+msgid "IDEs"
+msgstr "Tümleşik Geliştirme Ortamları"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:89
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:89
+#, kde-format
+msgctxt "Category"
+msgid "Localization"
+msgstr "Yerelleştirme"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:99
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:99
+#, kde-format
+msgctxt "Category"
+msgid "Profiling"
+msgstr "Profilleme"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:108
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:108
+#, kde-format
+msgctxt "Category"
+msgid "Web Development"
+msgstr "Web Geliştirme"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:121
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:120
+#, kde-format
+msgctxt "Category"
+msgid "Education"
+msgstr "Eğitim"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:131
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:130
+#, kde-format
+msgctxt "Category"
+msgid "Science & Math"
+msgstr "Bilim ve Matematik"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:140
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:139
+#, kde-format
+msgctxt "Category"
+msgid "Astronomy"
+msgstr "Gökbilim"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:149
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:148
+#, kde-format
+msgctxt "Category"
+msgid "Biology"
+msgstr "Biyoloji"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:157
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:156
+#, kde-format
+msgctxt "Category"
+msgid "Chemistry"
+msgstr "Kimya"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:166
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:165
+#, kde-format
+msgctxt "Category"
+msgid "Computer Science and Robotics"
+msgstr "Bilgisayar Bilimleri ve Robotik"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:177
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:176
+#, kde-format
+msgctxt "Category"
+msgid "Electronics"
+msgstr "Elektronik"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:186
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:185
+#, kde-format
+msgctxt "Category"
+msgid "Engineering"
+msgstr "Mühendislik"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:195
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:194
+#, kde-format
+msgctxt "Category"
+msgid "Geography"
+msgstr "Coğrafya"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:204
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:203
+#, kde-format
+msgctxt "Category"
+msgid "Geology"
+msgstr "Jeoloji"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:213
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:212
+#, kde-format
+msgctxt "Category"
+msgid "Mathematics"
+msgstr "Matematik"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:224
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:223
+#, kde-format
+msgctxt "Category"
+msgid "Physics"
+msgstr "Fizik"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:235
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:234
+#, kde-format
+msgctxt "Category"
+msgid "Games"
+msgstr "Oyunlar"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:244
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:243
+#, kde-format
+msgctxt "Category"
+msgid "Arcade"
+msgstr "Oyun Makinesi"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:253
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:252
+#, kde-format
+msgctxt "Category"
+msgid "Board Games"
+msgstr "Masaüstü Oyunları"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:262
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:261
+#, kde-format
+msgctxt "Category"
+msgid "Card Games"
+msgstr "Kart Oyunları"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:271
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:270
+#, kde-format
+msgctxt "Category"
+msgid "Puzzles"
+msgstr "Bulmacalar"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:280
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:279
+#, kde-format
+msgctxt "Category"
+msgid "Role Playing"
+msgstr "Rol Yapma"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:289
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:288
+#, kde-format
+msgctxt "Category"
+msgid "Simulation"
+msgstr "Benzeştirim"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:298
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:297
+#, kde-format
+msgctxt "Category"
+msgid "Strategy"
+msgstr "Strateji"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:307
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:306
+#, kde-format
+msgctxt "Category"
+msgid "Sports"
+msgstr "Spor"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:316
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:315
+#, kde-format
+msgctxt "Category"
+msgid "Action"
+msgstr "Eylem"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:325
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:324
+#, kde-format
+msgctxt "Category"
+msgid "Emulators"
+msgstr "Öykünücüler"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:334
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:333
+#, kde-format
+msgctxt "Category"
+msgid "Launchers"
+msgstr "Başlatıcılar"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:343
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:342
+#, kde-format
+msgctxt "Category"
+msgid "Tools"
+msgstr "Araçlar"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:355
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:355
+#, kde-format
+msgctxt "Category"
+msgid "Graphics"
+msgstr "Grafikler"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:363
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:363
+#, kde-format
+msgctxt "Category"
+msgid "3D"
+msgstr "3B"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:372
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:372
+#, kde-format
+msgctxt "Category"
+msgid "Drawing"
+msgstr "Çizim"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:384
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:384
+#, kde-format
+msgctxt "Category"
+msgid "Painting and Editing"
+msgstr "Boyama ve Kurgu"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:397
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:397
+#, kde-format
+msgctxt "Category"
+msgid "Photography"
+msgstr "Fotoğrafçılık"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:406
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:406
+#, kde-format
+msgctxt "Category"
+msgid "Publishing"
+msgstr "Yayıncılık"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:415
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:415
+#, kde-format
+msgctxt "Category"
+msgid "Scanning and OCR"
+msgstr "Tarama ve OKT"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:425
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:425
+#, kde-format
+msgctxt "Category"
+msgid "Viewers"
+msgstr "Görüntüleyiciler"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:437
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:437
+#, kde-format
+msgctxt "Category"
+msgid "Internet"
+msgstr "İnternet"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:445
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:445
+#, kde-format
+msgctxt "Category"
+msgid "Chat"
+msgstr "Sohbet"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:455
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:455
+#, kde-format
+msgctxt "Category"
+msgid "File Sharing"
+msgstr "Dosya Paylaşımı"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:464
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:464
+#, kde-format
+msgctxt "Category"
+msgid "Mail"
+msgstr "E-posta"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:473
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:473
+#, kde-format
+msgctxt "Category"
+msgid "Web Browsers"
+msgstr "Web Tarayıcıları"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:485
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:485
+#, kde-format
+msgctxt "Category"
+msgid "Multimedia"
+msgstr "Çoklu Ortam"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:494
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:494
+#, kde-format
+msgctxt "Category"
+msgid "Audio and Video Editors"
+msgstr "Ses ve Video Düzenleyicileri"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:503
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:503
+#, kde-format
+msgctxt "Category"
+msgid "Audio Players"
+msgstr "Sesçalarlar"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:524
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:524
+#, kde-format
+msgctxt "Category"
+msgid "Video Players"
+msgstr "Video Oynatıcıları"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:542
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:542
+#, kde-format
+msgctxt "Category"
+msgid "Disc Burning"
+msgstr "Diske Çekim"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:554
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:554
+#, kde-format
+msgctxt "Category"
+msgid "Office"
+msgstr "Ofis"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:564
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:564
+#, kde-format
+msgctxt "Category"
+msgid "System"
+msgstr "Sistem"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#, kde-format
+msgctxt "user denotes this as user-scoped flatpak repo"
+msgid "%1 (user)"
+msgstr "%1 (kullanıcı)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:811
+#, kde-format
+msgid "Local bundle"
+msgstr "Yerel paket"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:1963
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:852
+#, kde-format
+msgid "Malformed appstream url “%1”"
+msgstr "Hatalı oluşturulmuş Appstream URL’si “%1”"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2077
+#, kde-format
+msgid "Source “%1” already exists"
+msgstr "“%1” kaynağı hâlihazırda var"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2094
+#, kde-format
+msgid "Failed to add source “%1”: %2"
+msgstr "“%1” kaynağı eklenemedi: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2221
+#, kde-format
+msgid "There are no Flatpak sources."
+msgstr "Bir Flatpak kaynağı yok."
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2225
+#, kde-format
+msgid "Failed to load \"%1\" source"
+msgstr "“%1” kaynağı yüklenemedi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:370
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>This application comes from \"%1\" (hosted at <link>%2</link>). Other "
+"software in this repository will also be made be available in Wakka when "
+"the application is installed.</para>"
+msgstr ""
+"<para>Bu uygulama, %1 konumundan gelir (<link>%2</link> adresinde "
+"barındırılır). Uygulama kurulduğunda bu depodaki diğer uygulamalar da Keşfet "
+"üzerinden erişilebilir olacaktır.</para>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:468
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:417
+#, kde-format
+msgctxt "@label app size"
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:524
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:467
+#: libwakka/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:70
+#, kde-format
+msgid "Failed to start “%1”: %2"
+msgstr "“%1” başlatılamadı: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:765
+#, kde-format
+msgid "All Files"
+msgstr "Tüm Dosyalar"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:767
+#, kde-format
+msgid "Home"
+msgstr "Ana Klasör"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:769
+#, kde-format
+msgid "Downloads"
+msgstr "İndirmeler"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:771
+#, kde-format
+msgid "Music"
+msgstr "Müzik"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:849
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:458
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:867
+#, kde-format
+msgid "Network Access"
+msgstr "Ağ Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:868
+#, kde-format
+msgid "Can access the internet"
+msgstr "İnternete erişebilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:877
+#, kde-format
+msgid "Sound system access"
+msgstr "Ses sistemi erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:878
+#, kde-format
+msgid "Can play and record audio"
+msgstr "Ses çalabilir ve kaydedebilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:882
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1026
+#, kde-format
+msgid "Session Bus Access"
+msgstr "Oturum Veri Yolu Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:883
+#, kde-format
+msgid ""
+"Can communicate with all other applications and processes run in this user "
+"account"
+msgstr ""
+"Bu kullanıcı hesabında çalışan tüm diğer uygulamalarla ve süreçlerle "
+"iletişim kurabilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:888
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1038
+#, kde-format
+msgid "System Bus Access"
+msgstr "Sistem Veri Yolu Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:889
+#, kde-format
+msgid "Can communicate with all other applications and processes on the system"
+msgstr ""
+"Bu sistemde çalışan tüm diğer uygulamalarla ve süreçlerle iletişim kurabilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:894
+#, kde-format
+msgid "Remote Login Access"
+msgstr "Uzaktan Oturum Açma Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:895
+#, kde-format
+msgid "Can initiate remote login requests using the SSH protocol"
+msgstr "SSH protokolünü kullanarak uzaktan oturum açma istekleri oluşturabilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:899
+#, kde-format
+msgid "Smart Card Access"
+msgstr "Akıllı Kart Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:900
+#, kde-format
+msgid "Can integrate and communicate with smart cards"
+msgstr "Akıllı kartlarla tümleşebilir ve haberleşebilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:904
+#, kde-format
+msgid "Printer Access"
+msgstr "Yazıcı Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:905
+#, kde-format
+msgid "Can integrate and communicate with printers"
+msgstr "Yazıcılarla tümleşebilir ve haberleşebilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:909
+#, kde-format
+msgid "GPG Agent"
+msgstr "GPG Aracısı"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:910
+#, kde-format
+msgid ""
+"Allows access to the GPG cryptography service, generally used for signing "
+"and reading signed documents"
+msgstr ""
+"Genelde imzalı belgeleri imzalamanızı ve okumanızı sağlayan GPG kriptografi "
+"hizmetine erişmenize izin verir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:916
+#, kde-format
+msgid "Bluetooth Access"
+msgstr "Bluetooth Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:917
+#, kde-format
+msgid "Can integrate and communicate with Bluetooth devices"
+msgstr "Bluetooth aygıtlarıyla tümleşebilir ve haberleşebilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:921
+#, kde-format
+msgid "Low-Level System Access"
+msgstr "Düşük Düzeyli Sistem Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:922
+#, kde-format
+msgid "Can make low-level system calls (e.g. ptrace)"
+msgstr "Düşük düzeyli sistem çağrıları yapabilir (örn. ptrace)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:928
+#, kde-format
+msgid "Device Access"
+msgstr "Aygıt Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:929
+#, kde-format
+msgid "Can communicate with and control built-in or connected hardware devices"
+msgstr "Bağlı donanımlarla veya gömülü aygıtlarla haberleşebilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:933
+#, kde-format
+msgid "Kernel-based Virtual Machine Access"
+msgstr "Çekirdek tabanlı Sanal Makine Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:934
+#, kde-format
+msgid "Allows running other operating systems as guests in virtual machines"
+msgstr "Sanal makinelerde başka işletim sistemlerinin çalışmasına izin verir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:961
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:973
+#, kde-format
+msgid "%1 (read-only)"
+msgstr "%1 (saltokunur)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:964
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:976
+#, kde-format
+msgid "%1 (can create files)"
+msgstr "%1 (dosyalar oluşturabilir)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:967
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:985
+#, kde-format
+msgid "%1 (read & write) "
+msgstr "%1 (okuma ve yazma) "
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:994
+#, kde-format
+msgid "Home Folder Access"
+msgstr "Ana Klasör Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:997
+#, kde-format
+msgid ""
+"Can read, write, and create files in the following locations in your home "
+"folder without asking permission first: %1"
+msgstr ""
+"Önceden izin istemeden ana klasörünüzdeki aşağıdaki konumları okuyabilir, "
+"onlara yazabilir ve onlarda dosya oluşturabilir: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:999
+#, kde-format
+msgid ""
+"Can read and write files in the following locations in your home folder "
+"without asking permission first: %1"
+msgstr ""
+"Önceden izin istemeden ana klasörünüzdeki aşağıdaki konumlardaki dosyaları "
+"okuyabilir ve onlara dosya yazabilir: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1001
+#, kde-format
+msgid ""
+"Can read files in the following locations in your home folder without asking "
+"permission first: %1"
+msgstr ""
+"Önceden izin istemeden ana klasörünüzdeki aşağıdaki konumlardaki dosyaları "
+"okuyabilir: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1003
+#, kde-format
+msgid ""
+"Can access files in the following locations in your home folder without "
+"asking permission first: %1"
+msgstr ""
+"Önceden izin istemeden ana klasörünüzdeki aşağıdaki konumlardaki dosyalara "
+"erişebilir: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1009
+#, kde-format
+msgid "System Folder Access"
+msgstr "Sistem Klasörü Erişimi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1011
+#, kde-format
+msgid ""
+"Can read, write, and create system files in the following locations without "
+"asking permission first: %1"
+msgstr ""
+"Önceden izin istemeden aşağıdaki konumlardaki sistem dosyalarını okuyabilir, "
+"yazabilir ve sistem dosyaları oluşturabilir: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1013
+#, kde-format
+msgid ""
+"Can read and write system files in the following locations without asking "
+"permission first: %1"
+msgstr ""
+"Önceden izin istemeden aşağıdaki konumlardaki sistem dosyalarını okuyabilir "
+"ve yazabilir: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1015
+#, kde-format
+msgid ""
+"Can read system files in the following locations without asking permission "
+"first: %1"
+msgstr ""
+"Önceden izin istemeden aşağıdaki konumlardaki sistem dosyalarını okuyabilir: "
+"%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1017
+#, kde-format
+msgid ""
+"Can access system files in the following locations without asking permission "
+"first: %1"
+msgstr ""
+"Önceden izin istemeden aşağıdaki konumlardaki sistem dosyalarına erişebilir: "
+"%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1028
+#, kde-format
+msgid ""
+"Can communicate with other applications and processes in the same desktop "
+"session using the following communication protocols: %1"
+msgstr ""
+"Aşağıdaki iletişim protokolünü kullanarak aynı masaüstü oturumundaki "
+"uygulamalar ve süreçlerle haberleşebilir: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1040
+#, kde-format
+msgid ""
+"Can communicate with all applications and system services using the "
+"following communication protocols: %1"
+msgstr ""
+"Aşağıdaki iletişim protokolünü kullanarak tüm uygulamalar ve sistem "
+"hizmetleri ile haberleşebilir: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1073
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to move data for <application>%1</application> to the trash: %2"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1138
+#, kde-format
+msgid "App Verified on %1 as shipped by its author %2"
+msgstr ""
+"Uygulama, yazarı %2 tarafından çıkarıldığı üzere %1 üzerinde doğrulandı"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:98
+#, kde-format
+msgid "Add Flathub"
+msgstr "Flathub’ı Ekle"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:99
+#, kde-format
+msgid "Apply Changes"
+msgstr "Değişiklikleri Uygula"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:103
+#, kde-format
+msgid ""
+"Changes to the priority of Flatpak sources must be applied before they will "
+"take effect."
+msgstr ""
+"Flatpak kaynaklarının önceliklerine yapılacak değişikliklerin etkili olması "
+"için onları önce uygulamalısınız."
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:107
+#, kde-format
+msgid ""
+"Makes it possible to easily install the applications listed in https://"
+"flathub.org"
+msgstr ""
+"https://flathub.org’da listelenen uygulamaları kolayca kurmayı olanaklı kılar"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#, kde-format
+msgid "Could not add the source %1"
+msgstr "%1 kaynağı eklenemedi"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#, kde-format
+msgid "Removing “%1”"
+msgstr "“%1” kaldırılıyor"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#, kde-format
+msgid ""
+"To remove this repository, the following applications must be uninstalled:"
+"<ul><li>%1</li></ul>"
+msgstr ""
+"Bu depoyu kaldırmak için aşağıdaki uygulamaların kaldırılması gerekir:"
+"<ul><li>%1</li></ul>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#, kde-format
+msgid "Failed to remove %1 remote repository: %2"
+msgstr "%1 uzak deposunu kaldırma başarısız: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#, kde-format
+msgid "Could not find %1"
+msgstr "%1 bulunamadı"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#, kde-format
+msgid "%1 (user)"
+msgstr "%1 (kullanıcı)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#, kde-format
+msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
+msgstr "Bir Flatpak deposu URI’si gir (*.flatpakrepo):"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:35
+#, kde-format
+msgid "Adding remote “%1” in %2 from %3"
+msgstr "%2 içindeki “%1” uzak sunucusu %3 konumundan ekleniyor"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:338
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Cannot create transaction for “%1”:<nl/>%2<nl/><nl/>Please report this to <a "
+"href='%3'>%3</a>"
+msgstr ""
+"“%1” için işlem oluşturulamıyor:<nl/>%2<nl/><nl/>Bunu, <a href='%3'>%3</a> "
+"topluluğuna bildirin."
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:424
+#, kde-format
+msgctxt "fallback error message"
+msgid ""
+"An internal error occurred. Please file a report at https://bugs.kde.org/"
+"enter_bug.cgi?product=Wakka"
+msgstr ""
+"Bir iç hata oluştu. Lütfen https://bugs.kde.org/enter_bug.cgi?"
+"product=Wakka adresinden bir hata kaydı açın."
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:462
+#, kde-format
+msgctxt "@title"
+msgid "Replacement Available"
+msgstr "Alternatif Kullanılabilir"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
+#, kde-kuit-format
+msgctxt ""
+"@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
+"though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace it "
+"with the supported version provided by <resource>%2</resource>?<nl/><nl/"
+">Your settings and data will be automatically transferred to the new "
+"application.<nl/><nl/>If the old application is in your panel or Application "
+"Launcher favorites, you will need to remove it and manually add the new one "
+"there."
+msgstr ""
+"<resource>%1</resource> artık güncellemeler almıyor.<nl/><nl/>Onu, <resource>"
+"%2</resource> tarafından sağlanan desteklenen sürümle değiştirmek ister "
+"misiniz?<nl/><nl/>Ayarlarınız ve veriniz yeni uygulamaya aktarılacaktır.<nl/"
+"><nl/>Eski uygulama panelinizde veya Uygulama Başlatıcısı favorilerinizde "
+"bulunuyorsa onu kaldırmanız ve yenisini elle eklemeniz gerekecektir."
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:472
+#, kde-format
+msgctxt "@title"
+msgid "Automatic Removal"
+msgstr "Kendiliğinden Kaldır"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
+"given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
+msgstr ""
+"<resource>%1</resource> artık güncelleme almıyor.<nl/><p>Sağlanan gerekçe: "
+"<message>%2</message></p><nl/><p>Kendiliğinden kaldırılsın mı?</p>"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid ""
+"This development version of %1 is outdated. Using the stable version is "
+"highly recommended."
+msgstr ""
+"%1 yazılımının geliştirme sürümü eskidi. Kararlı sürümün kullanımı şiddetle "
+"önerilir."
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:31
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid "A more stable version of %1 is available."
+msgstr "%1 yazılımının daha kararlı bir sürümü kullanılabilir."
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:50
+#, kde-format
+msgctxt "@action: button %1 is the name of a Flatpak repo"
+msgid "View Stable Version on %1"
+msgstr "%1 Üzerinde Kararlı Sürümü Görüntüle"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:19
+#, kde-format
+msgid "%1 is not installed but it still has user data and settings present."
+msgstr ""
+"%1 kurulu değil; ancak bilgisayarda hâlâ kullanıcı verisi ve ayarları var."
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
+#, kde-format
+msgid "Move to Trash"
+msgstr "Çöp Kutusuna Taşı"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:48
+#, kde-format
+msgid "Clearing settings and user data…"
+msgstr "Ayarlar ve kullanıcı verisi temizleniyor…"
+
+#: libwakka/backends/FlatpakBackend/qml/PermissionsList.qml:26
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:23
+#, kde-format
+msgctxt "Permission to access system resources and hardware devices"
+msgid "Permissions"
+msgstr "İzinler"
+
+#: libwakka/backends/FlatpakBackend/qml/PermissionsList.qml:76
+#: libwakka/backends/SnapBackend/qml/PermissionsButton.qml:20
+#, kde-format
+msgid "Configure permissions…"
+msgstr "İzinleri Yapılandır…"
+
+#: libwakka/backends/FwupdBackend/FwupdBackend.cpp:492
+#: libwakka/backends/FwupdBackend/FwupdResource.cpp:116
+#, kde-format
+msgid "Firmware Updates"
+msgstr "Donanım Yazılımı Güncellemeleri"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:38
+#, kde-format
+msgid ""
+"The remote %1 require that you accept their license:\n"
+" %2"
+msgstr ""
+"%1 uzak kaynağı, lisanslarını kabul etmenizi gerektiriyor:\n"
+" %2"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:41
+#, kde-format
+msgid "Review EULA"
+msgstr "EULA’yı gözden geçir"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:137
+#, kde-format
+msgid "Could not enable remote %1: %2"
+msgstr "%1 uzak kaynağı etkinleştirilemedi: %2"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:71
+#, kde-format
+msgid "SteamOS"
+msgstr "SteamOS"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:73
+#, kde-format
+msgid "Holo"
+msgstr "Holo"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:113
+#, kde-format
+msgctxt "%1 is the pretty name of the distro e.g. Holo or SteamOS"
+msgid "Holo: Unable to query atomupd for %1 Updates..."
+msgstr "Holo: %1 güncellemeleri için atomupd ile iletişim kurulamıyor…"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:65
+#, kde-format
+msgid ""
+"Unsupported question:\n"
+"%1"
+msgstr ""
+"Desteklenmeyen soru:\n"
+"%1"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:217
+#, kde-format
+msgid "Backend %1 took too long to initialize"
+msgstr "%1 arka ucunun başlatılması pek uzun sürde"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:283
+#, kde-format
+msgid "Applications"
+msgstr "Uygulamalar"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Plasma Addons"
+msgstr "Plasma Eklentileri"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Application Addons"
+msgstr "Uygulama Eklentileri"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:399
+#, kde-format
+msgid "Network error in backend %1: %2"
+msgstr "%1 arka ucunda ağ hatası: %2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:406
+#, kde-format
+msgid ""
+"Too many requests sent to the server for backend %1. Please try again in a "
+"few minutes."
+msgstr ""
+"Arka uç  %1 için sunucuya çok istek gönderildi. Birkaç dakika içinde lütfen "
+"yeniden deneyin."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:409
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:415
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:420
+#, kde-format
+msgid "Invalid %1 backend, contact your distributor."
+msgstr "Geçersiz %1 arka uç, dağıtıcınızla iletişime geçin."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:439
+#, kde-format
+msgid ""
+"Unable to complete the update of %1. You can try and perform this action "
+"through the Get Hot New Stuff dialog, which grants tighter control. The "
+"reported error was:\n"
+"%2"
+msgstr ""
+"%1 güncellemesi tamamlanamadı. Bu eylemi, daha sıkı denetim sağlayan Yeni "
+"Çıkanlar iletişim kutusu aracılığıyla deneyebilir ve "
+"gerçekleştirebilirsiniz. Bildirilen hata şuydu:\n"
+"%2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:449
+#, kde-format
+msgid "Could not fetch screenshot for the entry %1 in backend %2"
+msgstr "%2 arka ucundan %1 girdisi için ekran görüntüsü alınamadı"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:453
+#, kde-format
+msgid "Unhandled error in %1 backend. Contact your distributor."
+msgstr "%1 arka ucunda ele alınmamış hata. Dağıtıcınız ile iletişime geçin."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:577
+#, kde-format
+msgid "Wrong KNewStuff URI: %1"
+msgstr "Hatalı KNewStuff URI’si: %1"
+
+#: libwakka/backends/KNSBackend/KNSResource.cpp:169
+#, kde-format
+msgctxt "The name of the KDE Store"
+msgid "KDE Store"
+msgstr "KDE Mağazası"
+
+#: libwakka/backends/KNSBackend/KNSReviews.cpp:146
+#, kde-format
+msgid "Log in information for %1"
+msgstr "%1 için bilgi günlükle"
+
+#: libwakka/backends/PackageKitBackend/AppPackageKitResource.cpp:256
+#, kde-format
+msgid "Cannot launch %1"
+msgstr "%1 başlatılamıyor"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:575
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:621
+#, kde-format
+msgctxt "Category"
+msgid "Fonts"
+msgstr "Yazı Tipleri"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:586
+#, kde-format
+msgctxt "Category"
+msgid "Hardware Drivers"
+msgstr "Donanım Sürücüleri"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:597
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Addons"
+msgstr "Plasma Eklentileri"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:609
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Widgets"
+msgstr "Plasma Araç Takımları"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:331
+#, kde-format
+msgid "Please make sure that Appstream is properly set up on your system"
+msgstr ""
+"Appstream’in sisteminizde düzgün şekilde yapılandırıldığından emin olun"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:367
+#, kde-format
+msgctxt "%1 is the date as formatted by the locale"
+msgid ""
+"Your operating system ended support on %1. Consider upgrading to a supported "
+"version."
+msgstr ""
+"İşletim sisteminiz %1 tarihinde desteği sonlandırdı. Desteklenen bir sürüme "
+"geçmeyi düşünün."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:958
+#, kde-format
+msgid "Cannot remove “%1”"
+msgstr "“%1” kaldırılamıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1042
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid ""
+"<b>%1 is now available.</b>\n"
+"To be able to upgrade to this new version, first apply all available "
+"updates, and then restart the system."
+msgstr ""
+"<b>%1 artık kullanılabilir.</b>\n"
+"Bu yeni sürüme yükseltebilmek için lütfen bekleyen tüm güncellemeleri "
+"uygulayın ve sisteminizi yeniden başlatın."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1051
+#, kde-format
+msgctxt "@action: button"
+msgid "Upgrade Now"
+msgstr "Şimdi Yükselt"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1073
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid "%1 is now available."
+msgstr "%1 artık kullanılabilir."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1200
+#, kde-format
+msgctxt "@info %2 is the name of the operating system"
+msgid ""
+"The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
+"<link url='%1'>report this issue to %2</link>"
+msgstr ""
+"PackageKit arka plan hizmeti beklenmedik bir biçimde durdu.<nl/></nl/>Lütfen "
+"bu sorunu <link url='%1'>%2 yayımcısına bildirin</link>."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:18
+#, kde-format
+msgid "Out of memory"
+msgstr "Yetersiz bellek"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:20
+#, kde-format
+msgid "No network connection available"
+msgstr "Kullanılabilir ağ bağantısı yok"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:22
+#, kde-format
+msgid "Operation not supported"
+msgstr "İşlem desteklenmiyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:25
+#, kde-format
+msgid "Internal error"
+msgstr "İç hata"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:27
+#, kde-format
+msgid "Internal error: %1"
+msgstr "İç hata: %1"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:31
+#, kde-format
+msgid "GPG failure"
+msgstr "GPG başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:33
+#, kde-format
+msgid "PackageID invalid"
+msgstr "Geçersiz paket kimliği"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:35
+#, kde-format
+msgid "Package not installed"
+msgstr "Paketi kurulu değil"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:37
+#, kde-format
+msgid "Package not found"
+msgstr "Paket bulunamadı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:39
+#, kde-format
+msgid "Package is already installed"
+msgstr "Paket zaten kurulu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:41
+#, kde-format
+msgid "Package download failed"
+msgstr "Paket indirme başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:43
+#, kde-format
+msgid "Package group not found"
+msgstr "Paket grubu bulunamadı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:45
+#, kde-format
+msgid "Package group list invalid"
+msgstr "Paket grup listesi geçersiz"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:47
+#, kde-format
+msgid "Dependency resolution failed"
+msgstr "Bağımlılık çözümü başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:49
+#, kde-format
+msgid "Filter invalid"
+msgstr "Geçersiz süzgeç"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:51
+#, kde-format
+msgid "Failed while creating a thread"
+msgstr "Bir iş parçacığı oluşturma başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:53
+#, kde-format
+msgid "Transaction failure"
+msgstr "İletim başarısız oldu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:55
+#, kde-format
+msgid "Transaction canceled"
+msgstr "İletim iptal edildi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:57
+#, kde-format
+msgid "No Cache available"
+msgstr "Ön bellek yok"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:59
+#, kde-format
+msgid "Cannot find repository"
+msgstr "Depo bulunamıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:61
+#, kde-format
+msgid "Cannot remove system package"
+msgstr "Sistem paketi kaldırılamıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:63
+#, kde-format
+msgid "The PackageKit daemon has crashed"
+msgstr "PackageKit ardalan süreci çöktü"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:65
+#, kde-format
+msgid "Initialization failure"
+msgstr "İlklendirme hatası"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:67
+#, kde-format
+msgid "Failed to finalize transaction"
+msgstr "Işlemi sonuçlandırma başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:69
+#, kde-format
+msgid "Config parsing failed"
+msgstr "Yapılandırma ayrıştırma başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:71
+#, kde-format
+msgid "Cannot cancel transaction"
+msgstr "İşlem iptal edilemiyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:73
+#, kde-format
+msgid "Cannot obtain lock"
+msgstr "Kilit alınamadı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:75
+#, kde-format
+msgid "No packages to update"
+msgstr "Güncellenecek paket yok"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:77
+#, kde-format
+msgid "Cannot write repo config"
+msgstr "Depo yapılandırması yazılamıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:79
+#, kde-format
+msgid "Local install failed"
+msgstr "Yerel kurulum başarısız oldu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:81
+#, kde-format
+msgid "Bad GPG signature found"
+msgstr "Bozuk GPG imzası bulundu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:83
+#, kde-format
+msgid "No GPG signature found"
+msgstr "Hiçbir GPG imzası bulunamadı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:85
+#, kde-format
+msgid "Cannot install source package"
+msgstr "Kaynak paketi kurulamıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:87
+#, kde-format
+msgid "Repo configuration error"
+msgstr "Depo yapılandırma hatası"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:89
+#, kde-format
+msgid "No license agreement"
+msgstr "Hiçbir lisans anlaşması yok"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:91
+#, kde-format
+msgid "File conflicts found"
+msgstr "Dosya çakışmaları bulundu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:93
+#, kde-format
+msgid "Package conflict found"
+msgstr "Paket çakışması bulundu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:95
+#, kde-format
+msgid "Repo not available"
+msgstr "Depo mevcut değil"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:97
+#, kde-format
+msgid "Invalid package file"
+msgstr "Geçersiz paket dosyası"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:99
+#, kde-format
+msgid "Package install blocked"
+msgstr "Paket kurulumu engellendi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:101
+#, kde-format
+msgid "Corrupt package found"
+msgstr "Bozuk paket bulundu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:103
+#, kde-format
+msgid "All packages already installed"
+msgstr "Tüm paketler zaten kurulu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:105
+#, kde-format
+msgid "File not found"
+msgstr "Dosya bulunamadı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:107
+#, kde-format
+msgid "No more mirrors available"
+msgstr "Kullanılabilir başka yansı yok"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:109
+#, kde-format
+msgid "No distro upgrade data"
+msgstr "Hiçbir dağıtım yükseltme verisi yok"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:111
+#, kde-format
+msgid "Incompatible architecture"
+msgstr "Uyumsuz mimâri"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:113
+#, kde-format
+msgid "No space on device left"
+msgstr "Aygıtta boş alan kalmadı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:115
+#, kde-format
+msgid "A media change is required"
+msgstr "Bir ortam değişimi gerekli"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:117
+#, kde-format
+msgid "You have no authorization to execute this operation"
+msgstr "Bu işlemi yürütmek için yetkiye sahip değilsiniz"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:119
+#, kde-format
+msgid "Update not found"
+msgstr "Güncelleştirme bulunamadı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:121
+#, kde-format
+msgid "Cannot install from unsigned repo"
+msgstr "İmzasız depodan kuramazsınız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:123
+#, kde-format
+msgid "Cannot update from unsigned repo"
+msgstr "İmzasız depodan güncelleştirme yapamazsınız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:125
+#, kde-format
+msgid "Cannot get file list"
+msgstr "Dosya listesi alınamıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:127
+#, kde-format
+msgid "Cannot get requires"
+msgstr "Gereklilikler alınamıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:129
+#, kde-format
+msgid "Cannot disable repository"
+msgstr "Depo devre dışı bırakılamıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:131
+#, kde-format
+msgid "Restricted download detected"
+msgstr "Sınırlı indirme tespit edildi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:133
+#, kde-format
+msgid "Package failed to configure"
+msgstr "Paket yapılandırma başarısız oldu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:135
+#, kde-format
+msgid "Package failed to build"
+msgstr "Paketi inşa etmek başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:137
+#, kde-format
+msgid "Package failed to install"
+msgstr "Paket kurma başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:139
+#, kde-format
+msgid "Package failed to remove"
+msgstr "Paket kaldırmak başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:141
+#, kde-format
+msgid "Update failed due to running process"
+msgstr "Güncelleme işlemi çalışan süreç nedeniyle başarısız oldu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:143
+#, kde-format
+msgid "The package database changed"
+msgstr "Paket veri tabanı değişti"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:145
+#, kde-format
+msgid "The provided type is not supported"
+msgstr "Sağlanan tür desteklenmiyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:147
+#, kde-format
+msgid "Install root is invalid"
+msgstr "Kurulum kökü geçersiz"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:149
+#, kde-format
+msgctxt ""
+"Failed to sync your Linux distro repositories or other sources of packages"
+msgid "Cannot fetch sources"
+msgstr "Kaynaklar getirilemiyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:151
+#, kde-format
+msgid "Canceled priority"
+msgstr "Öncelik iptal edildi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:153
+#, kde-format
+msgid "Unfinished transaction"
+msgstr "Bitmemiş işlem"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:155
+#, kde-format
+msgid "Lock required"
+msgstr "Kilit gerekli"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:160
+#, kde-format
+msgid "Unknown error %1."
+msgstr "Bilinmeyen hata %1."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:169
+#, kde-format
+msgid "“%1” was changed and suggests to be restarted."
+msgstr "“%1” değişti ve yeniden başlatılma önerisinde bulunuyor."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:171
+#, kde-format
+msgid "A change by “%1” suggests your session to be restarted."
+msgstr ""
+"“%1” tarafından yapılan bir değişiklik, oturumu yeniden başlatmanızı "
+"öneriyor."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:173
+#, kde-format
+msgid ""
+"“%1” was updated for security reasons, a restart of the session is "
+"recommended."
+msgstr ""
+"“%1” güvenlik nedeniyle güncellendi, oturumun yeniden başlatılması önerilir."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:175
+#, kde-format
+msgid ""
+"“%1” was updated for security reasons, a restart of the system is "
+"recommended."
+msgstr ""
+"“%1” güvenlik nedeniyle güncellendi, sistemin yeniden başlatılması önerilir."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:180
+#, kde-format
+msgid "A change by “%1” suggests your system to be restarted."
+msgstr ""
+"“%1” tarafından yapılan bir değişiklik, sistemi yeniden başlatmanızı "
+"öneriyor."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:188
+#, kde-format
+msgid "The application will have to be restarted."
+msgstr "Uygulama yeniden başlatılmalı."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:190
+#, kde-format
+msgid "The session will have to be restarted"
+msgstr "Oturum yeniden başlatılmalı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:192
+#, kde-format
+msgid "The system will have to be restarted."
+msgstr "Sistemin yeniden başlatılması gerekecek."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:194
+#, kde-format
+msgid "For security, the session will have to be restarted."
+msgstr "Güvenlik nedeniyle oturum yeniden başlatılmalı."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:196
+#, kde-format
+msgid "For security, the system will have to be restarted."
+msgstr "Güvenlik nedeniyle oturum yeniden başlatılmalı."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:208
+#, kde-format
+msgid "Waiting…"
+msgstr "Bekleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:210
+#, kde-format
+msgid "Refreshing Cache…"
+msgstr "Ön bellek yenileniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:212
+#, kde-format
+msgid "Setup…"
+msgstr "Yapılandır…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:214
+#, kde-format
+msgid "Processing…"
+msgstr "İşleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:216
+#, kde-format
+msgid "Remove…"
+msgstr "Kaldırılıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:218
+#, kde-format
+msgid "Downloading…"
+msgstr "İndiriliyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:220
+#, kde-format
+msgid "Installing…"
+msgstr "Kuruluyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:222
+#, kde-format
+msgid "Updating…"
+msgstr "Güncelleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:224
+#, kde-format
+msgid "Cleaning up…"
+msgstr "Temizleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:227
+#, kde-format
+msgid "Resolving dependencies…"
+msgstr "Bağımlılıklar çözümleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:229
+#, kde-format
+msgid "Checking signatures…"
+msgstr "İmzalar denetleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:231
+#, kde-format
+msgid "Test committing…"
+msgstr "İşleme sınanıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:233
+#, kde-format
+msgid "Committing…"
+msgstr "İşleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:236
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:362
+#, kde-format
+msgid "Finished"
+msgstr "Bitti"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:238
+#, kde-format
+msgid "Canceled"
+msgstr "İptal edildi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:240
+#, kde-format
+msgid "Waiting for lock…"
+msgstr "Kilit bekleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:242
+#, kde-format
+msgid "Waiting for authorization…"
+msgstr "Yetkilendirme için bekleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:247
+#, kde-format
+msgid "Copying files…"
+msgstr "Dosyalar kopyalanıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:250
+#, kde-format
+msgid "Unknown Status"
+msgstr "Bilinmeyen Durum"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:258
+#, kde-format
+msgid "We are waiting for something."
+msgstr "Bir şey bekliyoruz."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:260
+#, kde-format
+msgid "Setting up transaction…"
+msgstr "İşlem ayarlanıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:262
+#, kde-format
+msgid "The transaction is currently working…"
+msgstr "İşlem, şu anda çalışıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:264
+#, kde-format
+msgid "The transaction is currently removing packages…"
+msgstr "İşlem, şu anda paketleri kaldırıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:266
+#, kde-format
+msgid "The transaction is currently downloading packages…"
+msgstr "İşlem, şu anda paketleri indiriyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:268
+#, kde-format
+msgid "The transactions is currently installing packages…"
+msgstr "İşlem, şu anda paketleri kuruyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:270
+#, kde-format
+msgid "The transaction is currently updating packages…"
+msgstr "İşlem, şu anda paketleri güncelleştiriyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:272
+#, kde-format
+msgid "The transaction is currently cleaning up…"
+msgstr "İşlem, şu anda temizleme yapıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:275
+#, kde-format
+msgid ""
+"The transaction is currently resolving the dependencies of the packages it "
+"will install…"
+msgstr "İşlem, şu anda kurulacak paketlerin bağımlılıkları çözüyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:277
+#, kde-format
+msgid "The transaction is currently checking the signatures of the packages…"
+msgstr "İşlem, şu anda paketlerin imzalarını denetliyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:279
+#, kde-format
+msgid ""
+"The transaction is currently testing the commit of this set of packages…"
+msgstr "İşlem, şu anda bu paket dizisi gönderisini sınıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:281
+#, kde-format
+msgid "The transaction is currently committing its set of packages…"
+msgstr "İşlem, şu anda paket kümesini işliyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:284
+#, kde-format
+msgid "The transaction has finished!"
+msgstr "İşlem tamamlandı!"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:286
+#, kde-format
+msgid "The transaction was canceled"
+msgstr "İşlem iptal edildi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:288
+#, kde-format
+msgid "The transaction is currently waiting for the lock…"
+msgstr "İşlem şu anda kilit bekliyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:290
+#, kde-format
+msgid "Waiting for the user to authorize the transaction…"
+msgstr "Kullanıcının işleme yetki vermesi için bekleniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:295
+#, kde-format
+msgid "The transaction is currently copying files…"
+msgstr "İşlem şu anda dosyaları kopyalıyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:297
+#, kde-format
+msgid "Currently refreshing the repository cache…"
+msgstr "Depo ön belleği şimdi yenileniyor…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:302
+#, kde-format
+msgid "Unknown status %1."
+msgstr "Bilinmeyen durum %1."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:313
+#, kde-format
+msgctxt "update state"
+msgid "Stable"
+msgstr "Kararlı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:315
+#, kde-format
+msgctxt "update state"
+msgid "Unstable"
+msgstr "Kararsız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:317
+#, kde-format
+msgctxt "update state"
+msgid "Testing"
+msgstr "Sınama"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:328
+#: libwakka/resources/AbstractResource.cpp:117
+#, kde-format
+msgid "Installed"
+msgstr "Kurulu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:330
+#, kde-format
+msgid "Not Installed"
+msgstr "Kurulu Değil"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:332
+#, kde-format
+msgid "Low"
+msgstr "Düşük"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:334
+#, kde-format
+msgid "Enhancement"
+msgstr "Artırma"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:336
+#, kde-format
+msgid "Normal"
+msgstr "Olağan"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:338
+#, kde-format
+msgid "Bugfix"
+msgstr "Hata düzeltme"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:340
+#, kde-format
+msgid "Important"
+msgstr "Önemli"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:342
+#, kde-format
+msgid "Security"
+msgstr "Güvenlik"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:344
+#, kde-format
+msgid "Blocked"
+msgstr "Kilitli"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:346
+#, kde-format
+msgid "Downloading"
+msgstr "İndiriliyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:348
+#, kde-format
+msgid "Updating"
+msgstr "Güncelleniyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:350
+#, kde-format
+msgid "Installing"
+msgstr "Kuruluyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:352
+#, kde-format
+msgid "Removing"
+msgstr "Kaldırılıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:354
+#, kde-format
+msgid "Cleanup"
+msgstr "Temizleme"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:356
+#, kde-format
+msgid "Obsoleting"
+msgstr "Eskitiliyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:358
+#, kde-format
+msgid "Collection Installed"
+msgstr "Koleksiyon Kuruldu"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:360
+#, kde-format
+msgid "Collection Available"
+msgstr "Koleksiyon Kullanılabilir"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:364
+#, kde-format
+msgid "Reinstalling"
+msgstr "Yeniden Kuruluyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:366
+#, kde-format
+msgid "Downgrading"
+msgstr "Sürüm Düşürülüyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:368
+#, kde-format
+msgid "Preparing"
+msgstr "Hazırlanıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:370
+#, kde-format
+msgid "Decompressing"
+msgstr "Açılıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:372
+#, kde-format
+msgid "Untrusted"
+msgstr "Güvenilmeyen"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:374
+#, kde-format
+msgid "Trusted"
+msgstr "Güvenilir"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:376
+#, kde-format
+msgid "Unavailable"
+msgstr "Kullanılamaz"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:380
+#, kde-format
+msgid "Critical"
+msgstr "Kritik"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:382
+#, kde-format
+msgid "Install"
+msgstr "Kur"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:384
+#, kde-format
+msgid "Remove"
+msgstr "Kaldır"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:386
+#, kde-format
+msgid "Obsolete"
+msgstr "Eskimiş"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:388
+#, kde-format
+msgid "Downgrade"
+msgstr "Sürümü Düşür"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:133
+#, kde-format
+msgid "Failed Offline Update"
+msgstr "Başarısız Çevrim Dışı Güncelleme"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:134
+#, kde-format
+msgid ""
+"Failed to update %1 package\n"
+"%2"
+msgid_plural ""
+"Failed to update %1 packages\n"
+"%2"
+msgstr[0] ""
+"%1 paket güncellenemedi\n"
+"%2"
+msgstr[1] ""
+"%1 paket güncellenemedi\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:137
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Wakka"
+msgstr "Keşfet’i Aç"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:142
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair System"
+msgstr "Sistemi Onar"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:147
+#, kde-format
+msgid "Repairing failed offline update"
+msgstr "Başarısız çevrim dışı güncelleme onarılıyor"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:154
+#, kde-format
+msgid "Repair Failed"
+msgstr "Onarım Başarısız"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:156
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is an error message and %3 is the name of the operating system"
+msgid "%1<nl/>Please <link url='%2'>report this error to %3</link>."
+msgstr "%1<nl/>Lütfen bu hatayı <link url='%2'>%3 yayımcısına bildirin</link>."
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:169
+#, kde-format
+msgid "Repaired Successfully"
+msgstr "Başarıyla Onarıldı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:184
+#, kde-format
+msgid "Offline Updates"
+msgstr "Çevrim Dışı Güncellemeler"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:185
+#, kde-format
+msgid "Successfully updated %1 package"
+msgid_plural "Successfully updated %1 packages"
+msgstr[0] "%1 paket başarıyla güncellendi!"
+msgstr[1] "%1 paket başarıyla güncellendi!"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:192
+#, kde-format
+msgid "Unknown Source"
+msgstr "Bilinmeyen Kaynak"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:340
+#, kde-format
+msgctxt "package-name (version)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:343
+#, kde-format
+msgctxt "comma separating package names"
+msgid ", "
+msgstr ", "
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:358
+#, kde-format
+msgid "Software verified by %1"
+msgstr "Yazılım, %1 tarafından doğrulandı"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:413
+#, kde-format
+msgid "Obsoletes:"
+msgstr "Eskiler:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:414
+#, kde-format
+msgid "Release Notes:"
+msgstr "Sürüm notları:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:415
+#, kde-format
+msgid "Update State:"
+msgstr "Güncelleme durumu:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:416
+#, kde-format
+msgid "Restart:"
+msgstr "Yeniden başlat:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:419
+#, kde-format
+msgid "Vendor:"
+msgstr "Satıcı:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:105
+#, kde-format
+msgid "Repository URL:"
+msgstr "Depo URL’si:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:98
+#, kde-format
+msgctxt "distro upgrade: name version"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:100
+#, kde-format
+msgid "System upgrade"
+msgstr "Sistem yükseltmesi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:191
+#, kde-format
+msgid "1 package will be upgraded"
+msgid_plural "%1 packages will be upgraded"
+msgstr[0] "1 paket yükseltilecek"
+msgstr[1] "%1 paket yükseltilecek"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:203
+#, kde-format
+msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
+msgstr "<h3>%1</h3>Yeni %2 sürümüne yükselt<br/>Sürüm notu sağlanmamış"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:205
+#, kde-format
+msgid ""
+"<h3>%1</h3>Upgrade to new version %2<br/>Release notes:<blockquote>%3</"
+"blockquote>"
+msgstr ""
+"<h3>%1</h3>Yeni %2 sürümüne yükselt<br/>Sürüm notları:<blockquote>%3</"
+"blockquote>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:231
+#, kde-format
+msgid "Present"
+msgstr "Mevcut"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:235
+#, kde-format
+msgid "Future"
+msgstr "Gelecek"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:381
+#, kde-format
+msgctxt "@info:status %1 is a formatted disk space string e.g. '240 MiB'"
+msgid "Not enough space to perform the update; only %1 of space are available."
+msgstr ""
+"Güncellemeyi tamamlamak için yeterli boş alan yok; yalnızca %1 alan "
+"kullanılabilir."
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:603
+#, kde-format
+msgid ""
+"This update cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"Bu güncelleme tamamlanamıyor; çünkü sistem çalışması için gerekli olan "
+"aşağıdaki paketleri kaldırır:<nl/><ul><li>%1</li></ul><nl/>Bunun bir hata "
+"olduğunu düşünüyorsanız lütfen dağıtımınızın paket yöneticilerine bunu "
+"bildirin."
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:610
+#, kde-format
+msgid "Confirm Changes"
+msgstr "Değişiklikleri Onayla"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:611
+#, kde-format
+msgid ""
+"The following packages will be removed by the update:<ul><li>%1</li></ul><br/"
+">in order to install:<ul><li>%2</li></ul>"
+msgstr ""
+"Güncelleme ile aşağıdaki paketler kaldırılacak:<ul><li>%1</li></ul><br/>ve "
+"şunlar kurulacak:<ul><li>%2</li></ul>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:737
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1:<nl/><nl/>%2"
+msgstr "%1:<nl/><nl/>%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:745
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:328
+#, kde-format
+msgid ""
+"Media Change of type “%1” is requested.\n"
+"%2"
+msgstr ""
+"“%1” türünde bir ortam değişimi istendi.\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:778
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:305
+#, kde-format
+msgid "Accept EULA"
+msgstr "Son Kullanıcı Lisans Sözleşmesini Kabul Et"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:779
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:306
+#, kde-format
+msgid ""
+"The package %1 and its vendor %2 require that you accept their license:\n"
+" %3"
+msgstr ""
+"%1 paketi ve sağlayıcısı %2, lisanslarını kabul etmenizi gerektiriyor:\n"
+" %3"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:929
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:345
+#, kde-format
+msgid "Missing signature for %1 in %2"
+msgstr "%2 içinde %1 için eksik imza"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:930
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:346
+#, kde-format
+msgid ""
+"Do you trust the following key?\n"
+"\n"
+"Url: %1\n"
+"User: %2\n"
+"Key: %3\n"
+"Fingerprint: %4\n"
+"Timestamp: %4\n"
+msgstr ""
+"Aşağıdaki anahtara güveniyor musunuz?\n"
+"\n"
+"URL: %1\n"
+"Kullanıcı: %2\n"
+"Anahtar: %3\n"
+"Parmak izi: %4\n"
+"Zaman damgası: %4\n"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:202
+#, kde-format
+msgid ""
+"This action cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"Bu eylem tamamlanamıyor; çünkü sistem çalışması için gerekli olan aşağıdaki "
+"yazılımları kaldırır:<nl/><ul><li>%1</li></ul><nl/>Bunun bir hata olduğunu "
+"düşünüyorsanız lütfen dağıtımınızın paket yöneticilerine bunu bildirin."
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:215
+#, kde-format
+msgid "Confirm package removal"
+msgstr "Paket kaldırmayı onaylayın"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:216
+#, kde-format
+msgid ""
+"This action will also remove the following package:\n"
+"%2"
+msgid_plural ""
+"This action will also remove the following packages:\n"
+"%2"
+msgstr[0] ""
+"Bu eylem, aşağıdaki paketi de kaldıracak:\n"
+"%2"
+msgstr[1] ""
+"Bu eylem, aşağıdaki paketleri de kaldıracak:\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/qml/DependenciesButton.qml:33
+#, kde-format
+msgid "Show Dependencies…"
+msgstr "Bağımlılıkları Göster…"
+
+#: libwakka/backends/PackageKitBackend/qml/DependenciesButton.qml:43
+#, kde-format
+msgid "Dependencies for package: %1"
+msgstr "Paket bağımlılıkları: %1"
+
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:31
+#, kde-format
+msgid "Full Access"
+msgstr "Tam Erişim"
+
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:32
+#, kde-format
+msgid "Can access everything on the system"
+msgstr "Sistemdeki her şeye erişebilir"
+
+#: libwakka/backends/RpmOstreeBackend/rpm-ostree-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Operating System"
+msgstr "İşletim Sistemi"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:172
+#, kde-format
+msgid ""
+"rpm-ostree backend: Multiple booted deployments found. Please file a bug."
+msgstr ""
+"rpm-ostree arka ucu: Birden çok önyüklenmiş dağıtım bulundu. Lütfen bir hata "
+"bildirin."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:184
+#, kde-format
+msgid "rpm-ostree backend: No booted deployment found. Please file a bug."
+msgstr ""
+"rpm-ostree arka ucu: Bir önyüklenmiş dağıtım bulunamadı. Lütfen bir hata "
+"bildirin."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
+#, kde-format
+msgctxt "@action: button"
+msgid "Begin Upgrade…"
+msgstr "Yükseltmeyi Başlat…"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:518
+#, kde-format
+msgid "You have pending updates for the current version. Proceeding anyway."
+msgstr "Geçerli sürüm için bekleyen güncellemeler var. İşlem sürdürülüyor."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:521
+#, kde-format
+msgid "Please update to the latest version before rebasing to a major version"
+msgstr ""
+"Majör bir sürüme yeniden temellendirmeden önce lütfen en son sürüme "
+"güncelleyin"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:529
+#, kde-format
+msgid "Missing remote ref for rebase operation. Please file a bug."
+msgstr ""
+"Yeniden temellendirme işlemi için uzak başvuru eksik. Lütfen bunu bir hata "
+"olarak bildirin."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:547
+#, kde-format
+msgid "Operating System"
+msgstr "İşletim Sistemi"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:299
+#, kde-format
+msgid "GPL and other licenses"
+msgstr "GPL ve diğer lisanslar"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:309
+#, kde-format
+msgid "Additional packages: "
+msgstr "Ek paketler: "
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:316
+#, kde-format
+msgid "Additional modules: "
+msgstr "Ek modüller: "
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:323
+#, kde-format
+msgid "Local packages: "
+msgstr "Yerel paketler: "
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:330
+#, kde-format
+msgid "Replaced packages:"
+msgstr "Değiştirilen paketler:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:337
+#, kde-format
+msgid "Removed packages:"
+msgstr "Kaldırılan paketler:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:344
+#, kde-format
+msgctxt "@label OS updater message"
+msgid ""
+"<br/>This version is pinned and won’t be automatically removed on updates."
+msgstr ""
+"<br/>Bu sürüm sabitlenmiş ve güncellemelerde otomatik olarak kaldırılmayacak."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:358
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:371
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:389
+#, kde-format
+msgctxt "@label OS vendor"
+msgid "Fedora Project"
+msgstr "Fedora Projesi"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:398
+#, kde-format
+msgid "Currently booted version (pinned)"
+msgstr "Geçerli önyüklenmiş sürüm (sabitlenmiş)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:400
+#, kde-format
+msgid "Currently booted version"
+msgstr "Geçerli önyüklenmiş sürüm"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:403
+#, kde-format
+msgid "Version that will be used after reboot"
+msgstr "Yeniden başlatma sonrası kullanılacak sürüm"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:405
+#, kde-format
+msgid "Fallback version (pinned)"
+msgstr "Yedek sürüm (sabitlenmiş)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:407
+#, kde-format
+msgid "Fallback version"
+msgstr "Yedek sürüm"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:36
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: No DBus interface provided. Please file a bug."
+msgstr ""
+"rpm-ostree arka ucu: Hata: Bir DBus arayüzü sağlanmadı. Lütfen bir hata "
+"kaydı açın."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:56
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Can not start a transaction for resource with an "
+"invalid format. Please file a bug."
+msgstr ""
+"rpm-ostree arka ucu: Hata: Geçersiz biçimli bir özkaynak için bir işlem "
+"başlatılamıyor. Lütfen bir hata kaydı açın."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:76
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Can not rebase to an empty ref. Please file a bug."
+msgstr ""
+"rpm-ostree arka ucu: Hata: Boş bir başvuruya yeniden temellenemiyor. Lütfen "
+"bir hata kaydı açın."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:94
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Unknown operation requested. Please file a bug."
+msgstr ""
+"rpm-ostree arka ucu: Hata: Bilinmeşen işlem istendi. Lütfen bir hata kaydı "
+"açın."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:156
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:179
+#, kde-format
+msgid ""
+"rpm-ostree transaction failed with:\n"
+"%1"
+msgstr ""
+"rpm-ostree işlemi, şu hatayı vererek başarısız oldu:\n"
+"%1"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:240
+#, kde-format
+msgid "rpm-ostree backend: Error: Unknown resource format. Please file a bug."
+msgstr ""
+"rpm-ostree arka ucu: Hata: Bilinmeyen özkaynak biçimi. Lütfen bir hata kaydı "
+"açın."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:362
+#, kde-format
+msgid ""
+"Cancelling rpm-ostree transaction. This may take some time. Please wait."
+msgstr ""
+"rpm-ostree işlemi iptal ediliyor. Bu biraz vakit alabilir. Lütfen bekleyin."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:391
+#, kde-format
+msgid "Checking for a system update"
+msgstr "Sistem güncellemeleri denetleniyor"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:394
+#, kde-format
+msgid ""
+"Downloading system update. Please be patient as progress is not reported."
+msgstr ""
+"Sistem güncellemesi indiriliyor. İlerleme durumu bildirilmediğinden lütfen "
+"sabırlı olun."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:397
+#, kde-format
+msgid "Updating the system. Please be patient as progress is not reported."
+msgstr ""
+"Sistem güncelleniyor. İlerleme durumu bildirilmediğinden lütfen sabırlı olun."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:400
+#, kde-format
+msgid ""
+"Updating to the next major version. Please be patient as progress is not "
+"reported."
+msgstr ""
+"Bir sonraki majör sürüme yükseltiliyor. İlerleme durumu bildirilmediğinden "
+"lütfen sabırlı olun."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:403
+#, kde-format
+msgid "Operation in progress (started outside of Wakka)"
+msgstr "İşlem sürüyor (Keşfet’ten bağımsız olarak başlatıldı)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:409
+#, kde-format
+msgid "Unknown transaction type"
+msgstr "Bilinmeyen işlem türü"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:22
+#, kde-format
+msgid "Channel: %1"
+msgstr "Kanal: %1"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:31
+#, kde-format
+msgid "Channels for %1"
+msgstr "%1 Kanalları"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:45
+#: libwakka/backends/SnapBackend/SnapResource.cpp:384
+#, kde-format
+msgid "%1 - %2"
+msgstr "%1 — %2"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:57
+#, kde-format
+msgid "Switch"
+msgstr "Değiştir"
+
+#: libwakka/backends/SnapBackend/qml/PermissionsButton.qml:28
+#, kde-format
+msgid "Permissions for %1"
+msgstr "%1 İzinleri"
+
+#: libwakka/backends/SnapBackend/SnapBackend.cpp:42
+#, kde-format
+msgid "Snap"
+msgstr "Snap"
+
+#: libwakka/backends/SnapBackend/SnapResource.cpp:579
+#, kde-format
+msgid "Verified Publisher on snapcraft.io"
+msgstr "snapcraft.io üzerinde Doğrulanmış Yayımcı"
+
+#: libwakka/backends/SnapBackend/SnapResource.cpp:581
+#, kde-format
+msgid "Starred Publisher on snapcraft.io"
+msgstr "snapcraft.io Üzerinde Yıldızlı Yayımcı"
+
+#: libwakka/backends/SnapBackend/SnapTransaction.cpp:57
+#, kde-format
+msgid ""
+"This Snap application is not compatible with security sandboxing and will "
+"have full access to this system. Install it anyway?"
+msgstr ""
+"Bu Snap uygulaması güvenlik yalıtımı ile uyumlu değildir ve bu sistemde tam "
+"erişime sahip olacaktır. Yine de kurulsun mu?"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:149
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2"
+msgstr "“%1” için appstream verisi alınamadı.<nl/><nl/>Hata iletisi: %2"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:154
+#, kde-format
+msgctxt "@info:status"
+msgid "No appstream URLs found for target “%1”"
+msgstr "“%1” hedefi için bulunan appstream URL’si yok"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:165
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Failed to fetch the updates from <a href='%1'>%1</a>.<nl/><nl/>Error "
+"message: %2"
+msgstr ""
+"<a href='%1'>%1</a> konumundan güncellemeler getirilemedi.<nl/><nl/>Hata "
+"iletisi: %2"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:178
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to parse update metadata.<nl/><nl/>Error message: %1"
+msgstr "Güncelleme üst verisi ayrıştırılamadı.<nl/><nl/>Hata iletisi: %1"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:187
+#, kde-format
+msgctxt "@info:status"
+msgid "No components found in appstream metadata for target “%1”"
+msgstr "“%1” hedefi için appstream üst verisinde bulunan bileşen yok"
+
+#: libwakka/WakkaBackendsFactory.cpp:128
+#, kde-format
+msgid ""
+"List all the backends we’ll want to have loaded, separated by comma “,”."
+msgstr ""
+"Yüklemek isteyeceğimiz tüm arka uçları virgül “,” ile ayırarak listeleyin."
+
+#: libwakka/resources/AbstractResource.cpp:113
+#, kde-format
+msgid "Broken"
+msgstr "Bozuk"
+
+#: libwakka/resources/AbstractResource.cpp:115
+#, kde-format
+msgid "Available"
+msgstr "Kullanılabilir"
+
+#: libwakka/resources/AbstractResource.cpp:119
+#, kde-format
+msgid "Upgradeable"
+msgstr "Yükseltilebilir"
+
+#: libwakka/resources/AbstractResource.cpp:259
+#, kde-format
+msgid "Launch"
+msgstr "Çalıştır"
+
+#: libwakka/resources/AbstractResource.cpp:270
+#, kde-format
+msgctxt ""
+"@info 'Refresh' is used as a noun here. An app or runtime got updated "
+"without changing the user-facing version number %1"
+msgid "Refresh of version %1"
+msgstr "%1 sürümünün yeniden dağıtımı"
+
+#: libwakka/resources/AbstractResource.cpp:280
+#, kde-format
+msgctxt "Do not translate or alter \\u009C"
+msgid "%1 → %2%1 → %2%2"
+msgstr "%1 → %2%1 → %2%2"
+
+#: libwakka/resources/AbstractResourcesBackend.cpp:160
+#, kde-format
+msgid "Please verify Internet connectivity"
+msgstr "Lütfen internet bağlantınızı doğrulayın"
+
+#: libwakka/resources/ResourcesModel.cpp:104
+#, kde-format
+msgid "Refresh"
+msgstr "Yenile"
+
+#: libwakka/resources/ResourcesModel.cpp:392
+#, kde-format
+msgctxt "@info:status %1 is the name of a source of updates"
+msgid "Refreshing %1"
+msgstr "%1 yenileniyor"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:561
+#, kde-format
+msgctxt "@label"
+msgid "Applications"
+msgstr "Uygulamalar"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:563
+#, kde-format
+msgctxt "@label"
+msgid "Addons"
+msgstr "Eklentiler"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:565
+#, kde-format
+msgctxt "@label"
+msgid "Application Support"
+msgstr "Uygulama Desteği"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:567
+#, kde-format
+msgctxt "@label"
+msgid "System"
+msgstr "Sistem"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:809
+#, kde-format
+msgctxt "an approximation number, like 3000+"
+msgid "%1+"
+msgstr "%1+"
+
+#: libwakka/resources/ResourcesUpdatesModel.cpp:111
+#, kde-format
+msgid "Updates"
+msgstr "Güncellemeler"
+
+#: libwakka/Transaction/Transaction.cpp:126
+#, kde-format
+msgctxt "@label Download rate"
+msgid "%1/s"
+msgstr "%1/sn"
+
+#: libwakka/Transaction/TransactionModel.cpp:79
+#, kde-format
+msgctxt "@info:status"
+msgid "Waiting"
+msgstr "Bekleniyor"
+
+#: libwakka/Transaction/TransactionModel.cpp:81
+#, kde-format
+msgctxt "@info:status"
+msgid "Downloading"
+msgstr "İndiriliyor"
+
+#: libwakka/Transaction/TransactionModel.cpp:85
+#, kde-format
+msgctxt "@info:status"
+msgid "Installing"
+msgstr "Kuruluyor"
+
+#: libwakka/Transaction/TransactionModel.cpp:87
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing"
+msgstr "Kaldırılıyor"
+
+#: libwakka/Transaction/TransactionModel.cpp:89
+#, kde-format
+msgctxt "@info:status"
+msgid "Changing Addons"
+msgstr "Ekler Değiştiriliyor"
+
+#: libwakka/Transaction/TransactionModel.cpp:93
+#, kde-format
+msgctxt "@info:status"
+msgid "Done"
+msgstr "Tamamlandı"
+
+#: libwakka/Transaction/TransactionModel.cpp:95
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed"
+msgstr "Başarısız oldu"
+
+#: libwakka/Transaction/TransactionModel.cpp:97
+#, kde-format
+msgctxt "@info:status"
+msgid "Cancelled"
+msgstr "İptal Edildi"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:138
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Applications"
+msgstr "Uygulamalar"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:139
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Application Support"
+msgstr "Uygulama Desteği"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:140
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "System Software"
+msgstr "Sistem Yazılımı"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:141
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Addons"
+msgstr "Eklentiler"
+
+#~ msgctxt "Category"
+#~ msgid "CD and DVD"
+#~ msgstr "CD ve DVD"
+
+#~ msgctxt "@info:status"
+#~ msgid "Starting"
+#~ msgstr "Başlatılıyor"
+
+#~ msgid "Delete settings and user data"
+#~ msgstr "Ayarları ve Veriyi Sil"
+
+#~ msgid "Retrieving size information"
+#~ msgstr "Boyut bilgisi alınıyor"
+
+#~ msgid "%2 (plus %1 dependency)"
+#~ msgid_plural "%2 (plus %1 dependencies)"
+#~ msgstr[0] "%2 (ve %1 bağımlılık)"
+#~ msgstr[1] "%2 (ve %1 bağımlılık)"
+
+#~ msgid "ostree remotes"
+#~ msgstr "ostree uzak konumları"
+
+#~ msgctxt "@action:button %1 is the distro name"
+#~ msgid "Report This Issue to %1"
+#~ msgstr "Sorunu %1 Topluluğuna Bildir"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The background service (PackageKit) stopped unexpectedly. It may have "
+#~ "crashed."
+#~ msgstr ""
+#~ "Arka plan hizmeti (PackageKit) beklenmedik bir biçimde durdu. Çökmüş "
+#~ "olabilir."
+
+#~ msgctxt "Category"
+#~ msgid "Accessories"
+#~ msgstr "Donatılar"
+
+#~ msgctxt "Category"
+#~ msgid "Developer Tools"
+#~ msgstr "Geliştirici Araçları"
+
+#~ msgctxt "Category"
+#~ msgid "Science and Engineering"
+#~ msgstr "Bilim ve Mühendislik"
+
+#~ msgctxt "Category"
+#~ msgid "System Settings"
+#~ msgstr "Sistem Ayarları"

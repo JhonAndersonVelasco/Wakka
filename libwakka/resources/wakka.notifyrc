@@ -1,0 +1,19 @@
+[Global]
+IconName=wakka
+DesktopEntry=org.javos.wakka.desktop
+Comment=Wakka notifications
+
+[Event/Update]
+Name=Updates are available
+Comment=System updates are ready to install
+Action=Popup
+
+[Event/OperationSuccess]
+Name=Operation completed
+Comment=A Wakka operation completed
+Action=Popup
+
+[Event/OperationError]
+Name=Operation failed
+Comment=A Wakka operation failed
+Action=Popup

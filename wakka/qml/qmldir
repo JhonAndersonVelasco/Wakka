@@ -1,0 +1,7 @@
+# This file exists for the sake of WakkaObject, so that it can query
+# singleton and load main window using a nice URI. Singletones are not
+# even possible to load without a module definition simply by file path.
+module org.javos.wakka.qml
+
+singleton Navigation 1.0 Navigation.qml
+WakkaWindow WakkaWindow.qml

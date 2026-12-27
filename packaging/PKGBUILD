@@ -1,0 +1,83 @@
+# Maintainer: JavOS <javos@local>
+pkgname=wakka
+pkgver=2.0.0
+pkgrel=9
+pkgdesc="Wakka: package manager and system updater for Arch Linux / JavOS with AUR, local package support, cleaner, malware scanner, scheduler, and persistent tray"
+arch=('x86_64')
+url="https://github.com/JhonAndersonVelasco/Wakka"
+license=('GPL-2.0-or-later' 'LGPL-2.0-or-later')
+provides=('jav-pkgadmin')
+conflicts=('jav-pkgadmin' 'jav-pkgadmin-debug' 'wakka')
+replaces=('jav-pkgadmin' 'jav-pkgadmin-debug')
+options=('!debug')
+depends=(
+    'appstream-qt'
+    'archlinux-appstream-data'
+    'attica'
+    'clamav'
+    'kcmutils'
+    'kconfig'
+    'kcoreaddons'
+    'kcrash'
+    'kdbusaddons'
+    'ki18n'
+    'kiconthemes'
+    'kidletime'
+    'kio'
+    'kirigami'
+    'kirigami-addons'
+    'kjobwidgets'
+    'knewstuff'
+    'knotifications'
+    'kservice'
+    'kstatusnotifieritem'
+    'kuserfeedback'
+    'kwidgetsaddons'
+    'kwindowsystem'
+    'libarchive'
+    'pacman'
+    'pacman-contrib'
+    'polkit'
+    'purpose'
+    'python'
+    'qcoro'
+    'reflector'
+    'qt6-base'
+    'qt6-declarative'
+    'yay'
+    'zstd'
+)
+makedepends=(
+    'cmake'
+    'extra-cmake-modules'
+    'flatpak'
+    'fwupd'
+    'git'
+    'ninja'
+)
+optdepends=(
+    'bleachbit: optional external BleachBit cleaner definitions'
+    'flatpak: Flatpak runtime and application support'
+    'fwupd: firmware update support'
+)
+source=()
+
+build() {
+    local srcdir_root
+    local builddir
+    srcdir_root="$(cd "${startdir}/.." && pwd)"
+    builddir="${srcdir}/wakka-build"
+
+    cmake -B "${builddir}" -S "${srcdir_root}" -G Ninja \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DBUILD_TESTING=OFF \
+        -DBUILD_ArchBackend=ON \
+        -DBUILD_LocalPackageBackend=ON \
+        -DBUILD_PackageKitBackend=OFF
+    cmake --build "${builddir}"
+}
+
+package() {
+    DESTDIR="${pkgdir}" cmake --install "${srcdir}/wakka-build"
+}

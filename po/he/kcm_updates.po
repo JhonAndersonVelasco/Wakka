@@ -1,0 +1,109 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the wakka package.
+#
+# SPDX-FileCopyrightText: 2026 Yaron Shahrabani <sh.yaron@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: wakka\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-04 03:15+0000\n"
+"PO-Revision-Date: 2026-04-02 08:47+0300\n"
+"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
+"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Lokalize 25.12.3\n"
+"Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
+"n % 10 == 0) ? 2 : 3));\n"
+
+#: kcm/ui/main.qml:40
+#, kde-format
+msgid "Update software:"
+msgstr "עדכון תוכנה:"
+
+#: kcm/ui/main.qml:41
+#, kde-format
+msgid "Manually"
+msgstr "ידני"
+
+#: kcm/ui/main.qml:56
+#, kde-format
+msgid "Automatically"
+msgstr "אוטומטי"
+
+#: kcm/ui/main.qml:68
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Software updates will be downloaded automatically when they become "
+"available. Updates for applications will be installed immediately, while "
+"updates for the system will be installed the next time it’s restarted."
+msgstr ""
+"עדכוני התוכנה ירדו אוטומטית כשאלה זמינים. עדכונים ליישומים יותקנו מיידית, "
+"בעוד שעדכוני מערכת יותקנו עם ההפעלה הבאה מחדש."
+
+#: kcm/ui/main.qml:74
+#, kde-format
+msgctxt "@title:group"
+msgid "Update frequency:"
+msgstr "תדירות עדכון:"
+
+#: kcm/ui/main.qml:74
+#, kde-format
+msgctxt "@title:group"
+msgid "Notification frequency:"
+msgstr "תדירות התראות:"
+
+#: kcm/ui/main.qml:79
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Daily"
+msgstr "יומית"
+
+#: kcm/ui/main.qml:80
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Weekly"
+msgstr "שבועית"
+
+#: kcm/ui/main.qml:81
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Monthly"
+msgstr "חודשית"
+
+#: kcm/ui/main.qml:82
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Never"
+msgstr "אף פעם לא"
+
+#: kcm/ui/main.qml:120
+#, kde-format
+msgid "Apply system updates:"
+msgstr "החלת עדכוני מערכת:"
+
+#: kcm/ui/main.qml:127
+#, kde-format
+msgctxt ""
+"@option:radio part of the logical sentence 'Apply system updates after "
+"rebooting'"
+msgid "After rebooting"
+msgstr "לאחר הפעלה מחדש"
+
+#: kcm/ui/main.qml:139
+#, kde-format
+msgctxt ""
+"@label The thing being recommended is to use the 'apply updates when "
+"rebooting' setting"
+msgid "Recommended to maximize system stability"
+msgstr "מומלץ כדי לשפר את יציבות המערכת"
+
+#: kcm/ui/main.qml:146
+#, kde-format
+msgctxt ""
+"@option:radio part of the logical sentence 'Apply system updates immediately'"
+msgid "Immediately"
+msgstr "מיידית"

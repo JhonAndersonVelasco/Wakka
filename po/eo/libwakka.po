@@ -1,0 +1,2955 @@
+# translation of libwakka.pot to Esperanto
+# Copyright (C) 2015 Free Software Foundation, Inc.
+# This file is distributed under the same license as the wakka package.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: wakka\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-25 03:27+0000\n"
+"PO-Revision-Date: 2025-02-23 13:36+0100\n"
+"Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
+"Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: translate-po (https://github.com/zcribe/translate-po)\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Oliver Kellogg"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "olivermkellogg@gmail.com"
+
+#: libwakka/appstream/AppStreamUtils.cpp:115
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:326
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
+#: libwakka/UpdateModel/UpdateModel.cpp:124
+#: libwakka/UpdateModel/UpdateModel.cpp:393
+#, kde-format
+msgid "Unknown"
+msgstr "Nekonata"
+
+#: libwakka/appstream/AppStreamUtils.cpp:117
+#, kde-format
+msgid "Proprietary"
+msgstr "Proprieta"
+
+#: libwakka/appstream/AppStreamUtils.cpp:121
+#, kde-format
+msgid "Public Domain"
+msgstr "Publika Domeno"
+
+#: libwakka/appstream/OdrsReviewsBackend.cpp:206
+#, kde-format
+msgid "Error while submitting usefulness: %1"
+msgstr "Eraro dum sendado de utileco: %1"
+
+#: libwakka/appstream/OdrsReviewsJob.cpp:38
+#, kde-format
+msgid "Error while submitting review: %1"
+msgstr "Eraro dum sendado de recenzo: %1"
+
+#: libwakka/appstream/OdrsReviewsJob.cpp:68
+#, kde-format
+msgid "Technical error message: %1"
+msgstr "Teknika erarmesaĝo: %1"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
+#, kde-format
+msgid "Package management"
+msgstr "Pakmastrumado"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
+#, kde-format
+msgid "Loading, please wait..."
+msgstr "Ŝargante, bonvolu atendi..."
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
+#, kde-format
+msgctxt "Root category name"
+msgid "Alpine Linux packages"
+msgstr "Pakaĵoj de Alpine Linux"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
+#, kde-format
+msgctxt "Backend plugin display name"
+msgid "Alpine APK"
+msgstr "Alpine APK"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:272
+#, kde-format
+msgid "Authorization denied"
+msgstr "Rajtigo neita"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
+#, kde-format
+msgid "Error: "
+msgstr "Eraro: "
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
+#, kde-format
+msgctxt "Adding repo"
+msgid ""
+"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+"alpine/edge/testing/"
+msgstr ""
+"Enigu Alpine-deponejan URL, ekzemple http://dl-cdn.alpinelinux.org/alpine/"
+"edge/testing/"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
+#, kde-format
+msgid "Error: Authorization denied"
+msgstr "Eraro: Rajtigo neita"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:283
+#, kde-format
+msgid "Error"
+msgstr "Eraro"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
+#, kde-format
+msgid "Failed to open APK database!"
+msgstr "Malsukcesis malfermi APK-datumbazon!"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
+#, kde-format
+msgid "Failed to get a list of packages to upgrade!"
+msgstr "Malsukcesis ekpreni liston de pakaĵoj por ĝisdatigi!"
+
+#: libwakka/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
+#, kde-format
+msgctxt "@info"
+msgid "This is a preview of an AppStream file"
+msgstr ""
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Dummy Category"
+msgstr "Dummy Kategorio"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:11
+#, kde-format
+msgctxt "Category"
+msgid "dummy"
+msgstr "dummy"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:18
+#, kde-format
+msgctxt "Category"
+msgid "dummy addons"
+msgstr "imitaj aldonaĵoj"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:26
+#, kde-format
+msgctxt "Category"
+msgid "dummy 1"
+msgstr "maniko 1"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:33
+#, kde-format
+msgctxt "Category"
+msgid "dummy with stuff"
+msgstr "manito kun aĵoj"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:40
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:55
+#, kde-format
+msgctxt "Category"
+msgid "dummy 2.1"
+msgstr "imitaĵo 2.1"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:48
+#, kde-format
+msgctxt "Category"
+msgid "dummy with quite some stuff"
+msgstr "manito kun sufiĉe da aĵoj"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:64
+#, kde-format
+msgctxt "Category"
+msgid "dummy 3"
+msgstr "maniko 3"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:74
+#, kde-format
+msgctxt "Category"
+msgid "dummy 4"
+msgstr "maniko 4"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:5
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:5
+#, kde-format
+msgctxt "Category"
+msgid "All Applications"
+msgstr "Ĉiuj Aplikoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:29
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:29
+#, kde-format
+msgctxt "Category"
+msgid "Utilities"
+msgstr "Utilaĵoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:40
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:40
+#, kde-format
+msgctxt "Category"
+msgid "Accessibility"
+msgstr "Alirebleco"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:51
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:51
+#, kde-format
+msgctxt "Category"
+msgid "Development"
+msgstr "Disvolviĝo"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:60
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:60
+#, kde-format
+msgctxt "Category"
+msgid "Debugging"
+msgstr "Sencimigado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:70
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:70
+#, kde-format
+msgctxt "Category"
+msgid "Graphic Interface Design"
+msgstr "Dezajno de Grafika Interfaco"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:80
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:80
+#, kde-format
+msgctxt "Category"
+msgid "IDEs"
+msgstr "IDEoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:89
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:89
+#, kde-format
+msgctxt "Category"
+msgid "Localization"
+msgstr "Lokigo"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:99
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:99
+#, kde-format
+msgctxt "Category"
+msgid "Profiling"
+msgstr "Profilado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:108
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:108
+#, kde-format
+msgctxt "Category"
+msgid "Web Development"
+msgstr "Reta Disvolviĝo"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:121
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:120
+#, kde-format
+msgctxt "Category"
+msgid "Education"
+msgstr "Edukado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:131
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:130
+#, kde-format
+msgctxt "Category"
+msgid "Science & Math"
+msgstr "Scienco & Matematiko"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:140
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:139
+#, kde-format
+msgctxt "Category"
+msgid "Astronomy"
+msgstr "Astronomio"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:149
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:148
+#, kde-format
+msgctxt "Category"
+msgid "Biology"
+msgstr "Biologio"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:157
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:156
+#, kde-format
+msgctxt "Category"
+msgid "Chemistry"
+msgstr "Kemio"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:166
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:165
+#, kde-format
+msgctxt "Category"
+msgid "Computer Science and Robotics"
+msgstr "Komputado kaj Robotiko"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:177
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:176
+#, kde-format
+msgctxt "Category"
+msgid "Electronics"
+msgstr "Elektroniko"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:186
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:185
+#, kde-format
+msgctxt "Category"
+msgid "Engineering"
+msgstr "Inĝenieristiko"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:195
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:194
+#, kde-format
+msgctxt "Category"
+msgid "Geography"
+msgstr "Geografio"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:204
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:203
+#, kde-format
+msgctxt "Category"
+msgid "Geology"
+msgstr "Geologio"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:213
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:212
+#, kde-format
+msgctxt "Category"
+msgid "Mathematics"
+msgstr "Matematiko"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:224
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:223
+#, kde-format
+msgctxt "Category"
+msgid "Physics"
+msgstr "Fiziko"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:235
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:234
+#, kde-format
+msgctxt "Category"
+msgid "Games"
+msgstr "Ludoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:244
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:243
+#, kde-format
+msgctxt "Category"
+msgid "Arcade"
+msgstr "Arkado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:253
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:252
+#, kde-format
+msgctxt "Category"
+msgid "Board Games"
+msgstr "Tabulludoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:262
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:261
+#, kde-format
+msgctxt "Category"
+msgid "Card Games"
+msgstr "Kartludoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:271
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:270
+#, kde-format
+msgctxt "Category"
+msgid "Puzzles"
+msgstr "Enigmoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:280
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:279
+#, kde-format
+msgctxt "Category"
+msgid "Role Playing"
+msgstr "Rolludado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:289
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:288
+#, kde-format
+msgctxt "Category"
+msgid "Simulation"
+msgstr "Simulado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:298
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:297
+#, kde-format
+msgctxt "Category"
+msgid "Strategy"
+msgstr "Strategio"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:307
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:306
+#, kde-format
+msgctxt "Category"
+msgid "Sports"
+msgstr "Sportoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:316
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:315
+#, kde-format
+msgctxt "Category"
+msgid "Action"
+msgstr "Ago"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:325
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:324
+#, kde-format
+msgctxt "Category"
+msgid "Emulators"
+msgstr "Emuliloj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:334
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:333
+#, fuzzy, kde-format
+#| msgid "Launch"
+msgctxt "Category"
+msgid "Launchers"
+msgstr "Lanĉo"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:343
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:342
+#, kde-format
+msgctxt "Category"
+msgid "Tools"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:355
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:355
+#, kde-format
+msgctxt "Category"
+msgid "Graphics"
+msgstr "Grafikoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:363
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:363
+#, kde-format
+msgctxt "Category"
+msgid "3D"
+msgstr "3D"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:372
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:372
+#, kde-format
+msgctxt "Category"
+msgid "Drawing"
+msgstr "Desegno"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:384
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:384
+#, kde-format
+msgctxt "Category"
+msgid "Painting and Editing"
+msgstr "Pentrado kaj Redaktado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:397
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:397
+#, kde-format
+msgctxt "Category"
+msgid "Photography"
+msgstr "Fotografio"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:406
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:406
+#, kde-format
+msgctxt "Category"
+msgid "Publishing"
+msgstr "Eldonado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:415
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:415
+#, kde-format
+msgctxt "Category"
+msgid "Scanning and OCR"
+msgstr "Skanado kaj OCR"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:425
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:425
+#, kde-format
+msgctxt "Category"
+msgid "Viewers"
+msgstr "Spektantoj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:437
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:437
+#, kde-format
+msgctxt "Category"
+msgid "Internet"
+msgstr "Interreto"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:445
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:445
+#, kde-format
+msgctxt "Category"
+msgid "Chat"
+msgstr "Babilado"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:455
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:455
+#, kde-format
+msgctxt "Category"
+msgid "File Sharing"
+msgstr "Dosiera Kunhavigo"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:464
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:464
+#, kde-format
+msgctxt "Category"
+msgid "Mail"
+msgstr "Poŝto"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:473
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:473
+#, kde-format
+msgctxt "Category"
+msgid "Web Browsers"
+msgstr "Retumiloj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:485
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:485
+#, kde-format
+msgctxt "Category"
+msgid "Multimedia"
+msgstr "Plurmedia"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:494
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:494
+#, kde-format
+msgctxt "Category"
+msgid "Audio and Video Editors"
+msgstr "Aŭdio kaj Video Redaktoroj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:503
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:503
+#, kde-format
+msgctxt "Category"
+msgid "Audio Players"
+msgstr "Audio-Ludiloj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:524
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:524
+#, kde-format
+msgctxt "Category"
+msgid "Video Players"
+msgstr "Videoludiloj"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:542
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:542
+#, kde-format
+msgctxt "Category"
+msgid "Disc Burning"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:554
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:554
+#, kde-format
+msgctxt "Category"
+msgid "Office"
+msgstr "Oficejo"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:564
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:564
+#, kde-format
+msgctxt "Category"
+msgid "System"
+msgstr "Sistemo"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#, kde-format
+msgctxt "user denotes this as user-scoped flatpak repo"
+msgid "%1 (user)"
+msgstr "%1 (uzanto)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:811
+#, kde-format
+msgid "Local bundle"
+msgstr "Loka pakaĵo"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:1963
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:852
+#, fuzzy, kde-format
+#| msgid "Malformed appstream url '%1'"
+msgid "Malformed appstream url “%1”"
+msgstr "Misformita appstream URL '%1'"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2077
+#, kde-format
+msgid "Source “%1” already exists"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2094
+#, fuzzy, kde-format
+#| msgid "Failed to add source '%1': %2"
+msgid "Failed to add source “%1”: %2"
+msgstr "Malsukcesis aldoni fonton '%1': %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2221
+#, kde-format
+msgid "There are no Flatpak sources."
+msgstr "Ne ekzistas Flatpak-fontoj."
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2225
+#, kde-format
+msgid "Failed to load \"%1\" source"
+msgstr "Malsukcesis ŝargi la fonton \"%1\"."
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:370
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>This application comes from \"%1\" (hosted at <link>%2</link>). Other "
+"software in this repository will also be made be available in Wakka when "
+"the application is installed.</para>"
+msgstr ""
+"<para>Ĉi tiu aplikaĵo venas de \"%1\" (gastigita ĉe <link>%2</link>). Alia "
+"programaro en ĉi tiu deponejo ankaŭ estos disponeblaj en Wakka kiam la "
+"aplikaĵo estas instalita.</para>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:468
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:417
+#, kde-format
+msgctxt "@label app size"
+msgid "Unknown"
+msgstr "Nekonata"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:524
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:467
+#: libwakka/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:70
+#, fuzzy, kde-format
+#| msgid "Failed to start '%1': %2"
+msgid "Failed to start “%1”: %2"
+msgstr "Malsukcesis komenci '%1': %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:765
+#, kde-format
+msgid "All Files"
+msgstr "Ĉiuj dosieroj"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:767
+#, kde-format
+msgid "Home"
+msgstr "Hejmo"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:769
+#, kde-format
+msgid "Downloads"
+msgstr "Elŝutoj"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:771
+#, kde-format
+msgid "Music"
+msgstr "Muziko"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:849
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:458
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:867
+#, kde-format
+msgid "Network Access"
+msgstr "Reta Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:868
+#, kde-format
+msgid "Can access the internet"
+msgstr "Povas aliri la interreton"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:877
+#, kde-format
+msgid "Sound system access"
+msgstr "Sonsistema Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:878
+#, kde-format
+msgid "Can play and record audio"
+msgstr "Eblas reprodukti kaj registri aŭdaĵon"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:882
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1026
+#, kde-format
+msgid "Session Bus Access"
+msgstr "Seancbusa Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:883
+#, kde-format
+msgid ""
+"Can communicate with all other applications and processes run in this user "
+"account"
+msgstr ""
+"Povas komuniki kun ĉiuj aliaj aplikaĵoj kaj procezoj rulataj en ĉi tiu "
+"uzantkonto"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:888
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1038
+#, kde-format
+msgid "System Bus Access"
+msgstr "Sistema Busa Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:889
+#, kde-format
+msgid "Can communicate with all other applications and processes on the system"
+msgstr "Povas komuniki kun ĉiuj aliaj aplikaĵoj kaj procezoj en la sistemo"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:894
+#, kde-format
+msgid "Remote Login Access"
+msgstr "Fora Ensaluta Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:895
+#, kde-format
+msgid "Can initiate remote login requests using the SSH protocol"
+msgstr "Povas iniciati forajn ensalutpetojn per la SSH-protokolo"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:899
+#, kde-format
+msgid "Smart Card Access"
+msgstr "Aliro al Smart Card"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:900
+#, kde-format
+msgid "Can integrate and communicate with smart cards"
+msgstr "Kapablas integri kaj komuniki per inteligentaj kartoj"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:904
+#, kde-format
+msgid "Printer Access"
+msgstr "Presilo-Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:905
+#, kde-format
+msgid "Can integrate and communicate with printers"
+msgstr "Kapablas integri kaj komuniki kun presiloj"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:909
+#, kde-format
+msgid "GPG Agent"
+msgstr "GPG-agento"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:910
+#, kde-format
+msgid ""
+"Allows access to the GPG cryptography service, generally used for signing "
+"and reading signed documents"
+msgstr ""
+"Permesas aliron al la GPG-kriptografia servo, ĝenerale uzata por subskribi "
+"kaj legi subskribitajn dokumentojn"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:916
+#, kde-format
+msgid "Bluetooth Access"
+msgstr "Bluetooth-Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:917
+#, kde-format
+msgid "Can integrate and communicate with Bluetooth devices"
+msgstr "Povas integri kaj komuniki kun Bluetooth-aparatoj"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:921
+#, kde-format
+msgid "Low-Level System Access"
+msgstr "Malaltnivela Sistema Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:922
+#, kde-format
+msgid "Can make low-level system calls (e.g. ptrace)"
+msgstr "Povas fari malaltnivelajn sistemajn vokojn (ekz. ptrace)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:928
+#, kde-format
+msgid "Device Access"
+msgstr "Aparato Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:929
+#, kde-format
+msgid "Can communicate with and control built-in or connected hardware devices"
+msgstr ""
+"Kapablas komuniki kun kaj kontroli enkonstruitajn aŭ konektitajn aparataĵojn"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:933
+#, kde-format
+msgid "Kernel-based Virtual Machine Access"
+msgstr "Kernel-bazita Virtuala Maŝina Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:934
+#, kde-format
+msgid "Allows running other operating systems as guests in virtual machines"
+msgstr "Permesas funkcii aliajn operaciumojn kiel gastoj en virtualaj maŝinoj"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:961
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:973
+#, kde-format
+msgid "%1 (read-only)"
+msgstr "%1 (nurlegebla)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:964
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:976
+#, kde-format
+msgid "%1 (can create files)"
+msgstr "%1 (povas krei dosierojn)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:967
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:985
+#, kde-format
+msgid "%1 (read & write) "
+msgstr "%1 (legi kaj skribi)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:994
+#, kde-format
+msgid "Home Folder Access"
+msgstr "Hejma Dosierujo Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:997
+#, kde-format
+msgid ""
+"Can read, write, and create files in the following locations in your home "
+"folder without asking permission first: %1"
+msgstr ""
+"Povas legi, skribi kaj krei dosierojn en la sekvaj lokoj en via hejma "
+"dosierujo sen peti permeson unue: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:999
+#, kde-format
+msgid ""
+"Can read and write files in the following locations in your home folder "
+"without asking permission first: %1"
+msgstr ""
+"Povas legi kaj skribi dosierojn en la sekvaj lokoj en via hejma dosierujo "
+"sen peti permeson unue: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1001
+#, kde-format
+msgid ""
+"Can read files in the following locations in your home folder without asking "
+"permission first: %1"
+msgstr ""
+"Povas legi dosierojn en la sekvaj lokoj en via hejma dosierujo sen peti "
+"permeson unue: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1003
+#, kde-format
+msgid ""
+"Can access files in the following locations in your home folder without "
+"asking permission first: %1"
+msgstr ""
+"Povas aliri dosierojn en la sekvaj lokoj en via hejma dosierujo sen peti "
+"permeson unue: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1009
+#, kde-format
+msgid "System Folder Access"
+msgstr "Sistema Dosierujo-Aliro"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1011
+#, kde-format
+msgid ""
+"Can read, write, and create system files in the following locations without "
+"asking permission first: %1"
+msgstr ""
+"Povas legi, skribi kaj krei sistemajn dosierojn en la sekvaj lokoj sen peti "
+"permeson unue: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1013
+#, kde-format
+msgid ""
+"Can read and write system files in the following locations without asking "
+"permission first: %1"
+msgstr ""
+"Povas legi kaj skribi sistemajn dosierojn en la sekvaj lokoj sen unue peti "
+"permeson: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1015
+#, kde-format
+msgid ""
+"Can read system files in the following locations without asking permission "
+"first: %1"
+msgstr ""
+"Povas legi sistemdosierojn en la sekvaj lokoj sen unue peti permeson: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1017
+#, kde-format
+msgid ""
+"Can access system files in the following locations without asking permission "
+"first: %1"
+msgstr ""
+"Povas aliri sistemajn dosierojn en la sekvaj lokoj sen peti permeson unue: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1028
+#, kde-format
+msgid ""
+"Can communicate with other applications and processes in the same desktop "
+"session using the following communication protocols: %1"
+msgstr ""
+"Povas komuniki kun aliaj aplikaĵoj kaj procezoj en la sama labortabla sesio "
+"uzante la jenajn komunikajn protokolojn: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1040
+#, kde-format
+msgid ""
+"Can communicate with all applications and system services using the "
+"following communication protocols: %1"
+msgstr ""
+"Povas komuniki kun ĉiuj aplikaĵoj kaj sistemaj servoj uzante la jenajn "
+"komunikajn protokolojn: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1073
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to move data for <application>%1</application> to the trash: %2"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1138
+#, kde-format
+msgid "App Verified on %1 as shipped by its author %2"
+msgstr "Apo konfirmita en %1 kiel liverata de ĝia aŭtoro %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:98
+#, kde-format
+msgid "Add Flathub"
+msgstr "Aldoni Flathub"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:99
+#, kde-format
+msgid "Apply Changes"
+msgstr "Apliki Ŝanĝojn"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:103
+#, kde-format
+msgid ""
+"Changes to the priority of Flatpak sources must be applied before they will "
+"take effect."
+msgstr ""
+"Ŝanĝoj al la prioritato de Flatpak-fontoj devas esti aplikataj antaŭ ol ili "
+"efektiviĝos."
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:107
+#, kde-format
+msgid ""
+"Makes it possible to easily install the applications listed in https://"
+"flathub.org"
+msgstr ""
+"Ebligas facile instali la aplikaĵojn listigitajn en https://flathub.org"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#, kde-format
+msgid "Could not add the source %1"
+msgstr "Ne eblis aldoni la fonton %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#, fuzzy, kde-format
+#| msgid "Removing '%1'"
+msgid "Removing “%1”"
+msgstr "Forigante '%1'"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#, kde-format
+msgid ""
+"To remove this repository, the following applications must be uninstalled:"
+"<ul><li>%1</li></ul>"
+msgstr ""
+"Por forigi ĉi tiun deponejon, la sekvaj aplikaĵoj devas esti malinstalitaj:"
+"<ul><li>%1</li></ul>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#, kde-format
+msgid "Failed to remove %1 remote repository: %2"
+msgstr "Malsukcesis forigi %1 fora deponejo: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#, kde-format
+msgid "Could not find %1"
+msgstr "Ne eblis trovi %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#, kde-format
+msgid "%1 (user)"
+msgstr "%1 (uzanto)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#, kde-format
+msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
+msgstr "Enigu Flatpak-deponejon URI (*.flatpakrepo):"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:35
+#, fuzzy, kde-format
+#| msgid "Adding remote '%1' in %2 from %3"
+msgid "Adding remote “%1” in %2 from %3"
+msgstr "Aldonante fora '%1' en %2 de %3"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:338
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Cannot create transaction for “%1”:<nl/>%2<nl/><nl/>Please report this to <a "
+"href='%3'>%3</a>"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:424
+#, kde-format
+msgctxt "fallback error message"
+msgid ""
+"An internal error occurred. Please file a report at https://bugs.kde.org/"
+"enter_bug.cgi?product=Wakka"
+msgstr ""
+"Okazis interna eraro. Bonvolu plenumi raporton ĉe https://bugs.kde.org/"
+"enter_bug.cgi?product=Wakka"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:462
+#, kde-format
+msgctxt "@title"
+msgid "Replacement Available"
+msgstr "Anstataŭigo Haveblas"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
+#, fuzzy, kde-kuit-format
+#| msgctxt ""
+#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
+#| "though)"
+#| msgid ""
+#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
+#| "it with the supported version provided by <resource>%2</resource>?"
+msgctxt ""
+"@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
+"though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace it "
+"with the supported version provided by <resource>%2</resource>?<nl/><nl/"
+">Your settings and data will be automatically transferred to the new "
+"application.<nl/><nl/>If the old application is in your panel or Application "
+"Launcher favorites, you will need to remove it and manually add the new one "
+"there."
+msgstr ""
+"<resource>%1</resource> ne plu ricevas ĝisdatigojn.<nl/><nl/>Ĉu anstataŭigi "
+"ĝin per la subtenata versio provizitade <resource>%2</resource>?"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:472
+#, kde-format
+msgctxt "@title"
+msgid "Automatic Removal"
+msgstr "Aŭtomata Forigo"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
+"given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
+msgstr ""
+"<resource>%1</resource> ne plu ricevas ĝisdatigojn.<nl/><p>La kialo donita "
+"estas: <message>%2</message></p><nl/><p>Ĉu aŭtomate forigi ĝin?</p>"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid ""
+"This development version of %1 is outdated. Using the stable version is "
+"highly recommended."
+msgstr ""
+"Ĉi tiu evoluversio de %1 estas malaktuala. Uzi la stabilan version estas tre "
+"rekomendinda."
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:31
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid "A more stable version of %1 is available."
+msgstr "Pli stabila versio de %1 disponeblas."
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:50
+#, kde-format
+msgctxt "@action: button %1 is the name of a Flatpak repo"
+msgid "View Stable Version on %1"
+msgstr "Rigardi stabilan version sur %1"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:19
+#, fuzzy, kde-format
+#| msgid "%1 is not installed but it still has data present."
+msgid "%1 is not installed but it still has user data and settings present."
+msgstr "%1 ne estas instalita sed ĝi ankoraŭ havas datumojn."
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
+#, kde-format
+msgid "Move to Trash"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:48
+#, kde-format
+msgid "Clearing settings and user data…"
+msgstr "Forigante agordojn kaj uzantdatenojn…"
+
+#: libwakka/backends/FlatpakBackend/qml/PermissionsList.qml:26
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:23
+#, kde-format
+msgctxt "Permission to access system resources and hardware devices"
+msgid "Permissions"
+msgstr "Permesoj"
+
+#: libwakka/backends/FlatpakBackend/qml/PermissionsList.qml:76
+#: libwakka/backends/SnapBackend/qml/PermissionsButton.qml:20
+#, kde-format
+msgid "Configure permissions…"
+msgstr "Agordi permesojn…"
+
+#: libwakka/backends/FwupdBackend/FwupdBackend.cpp:492
+#: libwakka/backends/FwupdBackend/FwupdResource.cpp:116
+#, kde-format
+msgid "Firmware Updates"
+msgstr "Mikroprogramaraj Ĝisdatigoj"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:38
+#, kde-format
+msgid ""
+"The remote %1 require that you accept their license:\n"
+" %2"
+msgstr ""
+"La fora %1 postulas ke vi akceptu ilian permesilon:\n"
+" %2"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:41
+#, kde-format
+msgid "Review EULA"
+msgstr "Rigardi EULA"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:137
+#, kde-format
+msgid "Could not enable remote %1: %2"
+msgstr "Ne eblis aktivigi fora %1: %2"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:71
+#, kde-format
+msgid "SteamOS"
+msgstr "SteamOS"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:73
+#, kde-format
+msgid "Holo"
+msgstr ""
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:113
+#, fuzzy, kde-format
+#| msgid "SteamOS: Unable to query atomupd for SteamOS Updates..."
+msgctxt "%1 is the pretty name of the distro e.g. Holo or SteamOS"
+msgid "Holo: Unable to query atomupd for %1 Updates..."
+msgstr "SteamOS: Ne eblas pridemandi atomupd por SteamOS-Ĝisdatigoj..."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:65
+#, kde-format
+msgid ""
+"Unsupported question:\n"
+"%1"
+msgstr ""
+"Nesubtenata demando:\n"
+"%1"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:217
+#, kde-format
+msgid "Backend %1 took too long to initialize"
+msgstr "Backend %1 daŭris tro longe por pravalorigi"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:283
+#, kde-format
+msgid "Applications"
+msgstr "Aplikoj"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Plasma Addons"
+msgstr "Plasmaj Aldonaĵoj"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Application Addons"
+msgstr "Aplikaj Aldonaĵoj"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:399
+#, kde-format
+msgid "Network error in backend %1: %2"
+msgstr "Reta eraro en backend %1: %2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:406
+#, kde-format
+msgid ""
+"Too many requests sent to the server for backend %1. Please try again in a "
+"few minutes."
+msgstr ""
+"Tro da petoj senditaj al la servilo por backend %1. Bonvolu provi denove "
+"post kelkaj minutoj."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:409
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:415
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:420
+#, kde-format
+msgid "Invalid %1 backend, contact your distributor."
+msgstr "Nevalida %1 backend, kontaktu vian distribuiston."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:439
+#, kde-format
+msgid ""
+"Unable to complete the update of %1. You can try and perform this action "
+"through the Get Hot New Stuff dialog, which grants tighter control. The "
+"reported error was:\n"
+"%2"
+msgstr ""
+"Ne eblas kompletigi la ĝisdatigon de %1. Vi povas provi fari ĉi tiun agon "
+"per la dialogo Akiri Varmajn Novaĵojn, kiu donas pli striktan kontrolon. La "
+"raportita eraro estis:\n"
+"%2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:449
+#, kde-format
+msgid "Could not fetch screenshot for the entry %1 in backend %2"
+msgstr "Ne eblis preni ekrankopio por la eniro %1 en la backend %2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:453
+#, kde-format
+msgid "Unhandled error in %1 backend. Contact your distributor."
+msgstr "Netraktita eraro en %1 backend. Kontaktu vian distribuiston."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:577
+#, kde-format
+msgid "Wrong KNewStuff URI: %1"
+msgstr "Malĝusta KNewStuff URI: %1"
+
+#: libwakka/backends/KNSBackend/KNSResource.cpp:169
+#, kde-format
+msgctxt "The name of the KDE Store"
+msgid "KDE Store"
+msgstr "KDE-vendejo"
+
+#: libwakka/backends/KNSBackend/KNSReviews.cpp:146
+#, kde-format
+msgid "Log in information for %1"
+msgstr "Ensaluta informo por %1"
+
+#: libwakka/backends/PackageKitBackend/AppPackageKitResource.cpp:256
+#, kde-format
+msgid "Cannot launch %1"
+msgstr "Ne povas lanĉi %1"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:575
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:621
+#, kde-format
+msgctxt "Category"
+msgid "Fonts"
+msgstr "Tiparoj"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:586
+#, kde-format
+msgctxt "Category"
+msgid "Hardware Drivers"
+msgstr ""
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:597
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Addons"
+msgstr "Plasmaj Aldonaĵoj"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:609
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Widgets"
+msgstr "Plasmaj Fenestraĵoj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:331
+#, kde-format
+msgid "Please make sure that Appstream is properly set up on your system"
+msgstr "Bonvolu certigi, ke Appstream estas ĝuste agordita en via sistemo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:367
+#, kde-format
+msgctxt "%1 is the date as formatted by the locale"
+msgid ""
+"Your operating system ended support on %1. Consider upgrading to a supported "
+"version."
+msgstr ""
+"Via operaciumo ĉesis subtenon je %1. Konsideru ĝisdatigi al subtenata versio."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:958
+#, fuzzy, kde-format
+#| msgid "Cannot remove '%1'"
+msgid "Cannot remove “%1”"
+msgstr "Ne povas forigi '%1'"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1042
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid ""
+"<b>%1 is now available.</b>\n"
+"To be able to upgrade to this new version, first apply all available "
+"updates, and then restart the system."
+msgstr ""
+"<b>%1 nun estas havebla.</b>\n"
+"Por povi ĝisdatigi al ĉi tiu nova versio, unue apliku ĉiujn disponeblajn "
+"ĝisdatigojn, tiam rekomencu la sistemon."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1051
+#, kde-format
+msgctxt "@action: button"
+msgid "Upgrade Now"
+msgstr "Eldonpromocii Nun"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1073
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid "%1 is now available."
+msgstr "%1 nun estas havebla."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1200
+#, kde-format
+msgctxt "@info %2 is the name of the operating system"
+msgid ""
+"The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
+"<link url='%1'>report this issue to %2</link>"
+msgstr ""
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:18
+#, kde-format
+msgid "Out of memory"
+msgstr "Sen memoro"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:20
+#, kde-format
+msgid "No network connection available"
+msgstr "Neniu retkonekto disponebla"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:22
+#, kde-format
+msgid "Operation not supported"
+msgstr "Operacio ne subtenata"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:25
+#, kde-format
+msgid "Internal error"
+msgstr "Interna eraro"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:27
+#, kde-format
+msgid "Internal error: %1"
+msgstr "Interna eraro: %1"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:31
+#, kde-format
+msgid "GPG failure"
+msgstr "GPG-malsukceso"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:33
+#, kde-format
+msgid "PackageID invalid"
+msgstr "PackageID nevalida"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:35
+#, kde-format
+msgid "Package not installed"
+msgstr "Pako ne instalita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:37
+#, kde-format
+msgid "Package not found"
+msgstr "Pako ne trovita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:39
+#, kde-format
+msgid "Package is already installed"
+msgstr "Pako jam estas instalita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:41
+#, kde-format
+msgid "Package download failed"
+msgstr "Elŝuto de pakaĵo malsukcesis"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:43
+#, kde-format
+msgid "Package group not found"
+msgstr "Pakaĵgrupo ne trovita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:45
+#, kde-format
+msgid "Package group list invalid"
+msgstr "Listo de pakaĵoj nevalidaj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:47
+#, kde-format
+msgid "Dependency resolution failed"
+msgstr "Dependeca solvado malsukcesis"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:49
+#, kde-format
+msgid "Filter invalid"
+msgstr "Filtrilo nevalida"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:51
+#, kde-format
+msgid "Failed while creating a thread"
+msgstr "Malsukcesis dum kreado de fadeno"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:53
+#, kde-format
+msgid "Transaction failure"
+msgstr "Transakcia fiasko"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:55
+#, kde-format
+msgid "Transaction canceled"
+msgstr "Transakcio nuligita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:57
+#, kde-format
+msgid "No Cache available"
+msgstr "Neniu kaŝmemoro havebla"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:59
+#, kde-format
+msgid "Cannot find repository"
+msgstr "Ne povas trovi deponejon"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:61
+#, kde-format
+msgid "Cannot remove system package"
+msgstr "Ne povas forigi sistempakaĵon"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:63
+#, kde-format
+msgid "The PackageKit daemon has crashed"
+msgstr "La PackageKit-demono paneis"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:65
+#, kde-format
+msgid "Initialization failure"
+msgstr "Malsukceso de inicialigo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:67
+#, kde-format
+msgid "Failed to finalize transaction"
+msgstr "Malsukcesis fini transakcion"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:69
+#, kde-format
+msgid "Config parsing failed"
+msgstr "Agorda analizo malsukcesis"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:71
+#, kde-format
+msgid "Cannot cancel transaction"
+msgstr "Ne povas nuligi transakcion"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:73
+#, kde-format
+msgid "Cannot obtain lock"
+msgstr "Ne povas akiri seruron"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:75
+#, kde-format
+msgid "No packages to update"
+msgstr "Neniuj pakaĵoj por ĝisdatigi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:77
+#, kde-format
+msgid "Cannot write repo config"
+msgstr "Ne povas skribi repo-agordon"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:79
+#, kde-format
+msgid "Local install failed"
+msgstr "Loka instalado malsukcesis"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:81
+#, kde-format
+msgid "Bad GPG signature found"
+msgstr "Malbona GPG-signaturo trovita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:83
+#, kde-format
+msgid "No GPG signature found"
+msgstr "Neniu GPG subskribo trovita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:85
+#, kde-format
+msgid "Cannot install source package"
+msgstr "Ne povas instali fontan pakon"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:87
+#, kde-format
+msgid "Repo configuration error"
+msgstr "Eraro pri agorda depo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:89
+#, kde-format
+msgid "No license agreement"
+msgstr "Neniu licenca interkonsento"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:91
+#, kde-format
+msgid "File conflicts found"
+msgstr "Dosieraj konfliktoj trovitaj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:93
+#, kde-format
+msgid "Package conflict found"
+msgstr "Paka konflikto trovita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:95
+#, kde-format
+msgid "Repo not available"
+msgstr "Repo ne havebla"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:97
+#, kde-format
+msgid "Invalid package file"
+msgstr "Nevalida pakaĵdosiero"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:99
+#, kde-format
+msgid "Package install blocked"
+msgstr "Paka instalo blokita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:101
+#, kde-format
+msgid "Corrupt package found"
+msgstr "Trovita korupta pako"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:103
+#, kde-format
+msgid "All packages already installed"
+msgstr "Ĉiuj pakoj jam instalitaj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:105
+#, kde-format
+msgid "File not found"
+msgstr "Dosiero ne trovita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:107
+#, kde-format
+msgid "No more mirrors available"
+msgstr "Ne plu disponeblaj speguloj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:109
+#, kde-format
+msgid "No distro upgrade data"
+msgstr "Neniuj distribuaj ĝisdatigaj datumoj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:111
+#, kde-format
+msgid "Incompatible architecture"
+msgstr "Nekongrua arkitekturo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:113
+#, kde-format
+msgid "No space on device left"
+msgstr "Ne restas spaco sur la aparato"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:115
+#, kde-format
+msgid "A media change is required"
+msgstr "Necesas datumportila ŝanĝo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:117
+#, kde-format
+msgid "You have no authorization to execute this operation"
+msgstr "Vi ne havas rajtigon por efektivigi ĉi tiun operacion"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:119
+#, kde-format
+msgid "Update not found"
+msgstr "Ĝisdatigo ne trovita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:121
+#, kde-format
+msgid "Cannot install from unsigned repo"
+msgstr "Ne povas instali de nesubskribita deponejo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:123
+#, kde-format
+msgid "Cannot update from unsigned repo"
+msgstr "Ne povas ĝisdatigi de nesubskribita deponejo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:125
+#, kde-format
+msgid "Cannot get file list"
+msgstr "Ne povas ricevi dosierliston"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:127
+#, kde-format
+msgid "Cannot get requires"
+msgstr "Ne povas ricevi postulojn"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:129
+#, kde-format
+msgid "Cannot disable repository"
+msgstr "Ne povas malŝalti deponejon"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:131
+#, kde-format
+msgid "Restricted download detected"
+msgstr "Restriktita elŝuto detektita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:133
+#, kde-format
+msgid "Package failed to configure"
+msgstr "Pako malsukcesis agordi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:135
+#, kde-format
+msgid "Package failed to build"
+msgstr "Pako malsukcesis konstrui"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:137
+#, kde-format
+msgid "Package failed to install"
+msgstr "Pako malsukcesis instali"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:139
+#, kde-format
+msgid "Package failed to remove"
+msgstr "Pako malsukcesis forigi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:141
+#, kde-format
+msgid "Update failed due to running process"
+msgstr "Ĝisdatigo malsukcesis pro funkcianta procezo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:143
+#, kde-format
+msgid "The package database changed"
+msgstr "La paka datumbazo ŝanĝiĝis"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:145
+#, kde-format
+msgid "The provided type is not supported"
+msgstr "La provizita tipo ne estas subtenata"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:147
+#, kde-format
+msgid "Install root is invalid"
+msgstr "Instalradiko ne validas"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:149
+#, kde-format
+msgctxt ""
+"Failed to sync your Linux distro repositories or other sources of packages"
+msgid "Cannot fetch sources"
+msgstr "Ne povas preni fontojn"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:151
+#, kde-format
+msgid "Canceled priority"
+msgstr "Nuligita prioritato"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:153
+#, kde-format
+msgid "Unfinished transaction"
+msgstr "Nefinita transakcio"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:155
+#, kde-format
+msgid "Lock required"
+msgstr "Seruro bezonata"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:160
+#, kde-format
+msgid "Unknown error %1."
+msgstr "Nekonata eraro %1."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:169
+#, fuzzy, kde-format
+#| msgid "'%1' was changed and suggests to be restarted."
+msgid "“%1” was changed and suggests to be restarted."
+msgstr "'%1' estis ŝanĝita kaj sugestas esti rekomencita."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:171
+#, fuzzy, kde-format
+#| msgid "A change by '%1' suggests your session to be restarted."
+msgid "A change by “%1” suggests your session to be restarted."
+msgstr "Ŝanĝo de '%1' sugestas ke via sesio estu rekomencita."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:173
+#, fuzzy, kde-format
+#| msgid ""
+#| "'%1' was updated for security reasons, a restart of the session is "
+#| "recommended."
+msgid ""
+"“%1” was updated for security reasons, a restart of the session is "
+"recommended."
+msgstr ""
+"'%1' estis ĝisdatigita pro sekurecaj kialoj, rekomenco de la sesio estas "
+"rekomendita."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:175
+#, fuzzy, kde-format
+#| msgid ""
+#| "'%1' was updated for security reasons, a restart of the system is "
+#| "recommended."
+msgid ""
+"“%1” was updated for security reasons, a restart of the system is "
+"recommended."
+msgstr ""
+"'%1' estis ĝisdatigita pro sekurecaj kialoj, oni rekomendas rekomencon de la "
+"sistemo."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:180
+#, fuzzy, kde-format
+#| msgid "A change by '%1' suggests your system to be restarted."
+msgid "A change by “%1” suggests your system to be restarted."
+msgstr "Ŝanĝo de '%1' sugestas ke via sistemo estu rekomencita."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:188
+#, kde-format
+msgid "The application will have to be restarted."
+msgstr "La aplikaĵo devos esti rekomencita."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:190
+#, kde-format
+msgid "The session will have to be restarted"
+msgstr "La sesio devos esti rekomencita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:192
+#, kde-format
+msgid "The system will have to be restarted."
+msgstr "La sistemo devos esti rekomencita."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:194
+#, kde-format
+msgid "For security, the session will have to be restarted."
+msgstr "Por sekureco, la sesio devos esti rekomencita."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:196
+#, kde-format
+msgid "For security, the system will have to be restarted."
+msgstr "Por sekureco, la sistemo devos esti rekomencita."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:208
+#, kde-format
+msgid "Waiting…"
+msgstr "Atendante…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:210
+#, kde-format
+msgid "Refreshing Cache…"
+msgstr "Refreŝigante kaŝmemoron…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:212
+#, kde-format
+msgid "Setup…"
+msgstr "Agordi…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:214
+#, kde-format
+msgid "Processing…"
+msgstr "Prilaborado…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:216
+#, kde-format
+msgid "Remove…"
+msgstr "Forigi…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:218
+#, kde-format
+msgid "Downloading…"
+msgstr "Elŝutante…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:220
+#, kde-format
+msgid "Installing…"
+msgstr "Instalante…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:222
+#, kde-format
+msgid "Updating…"
+msgstr "Ĝisdatigante…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:224
+#, kde-format
+msgid "Cleaning up…"
+msgstr "Purigado…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:227
+#, kde-format
+msgid "Resolving dependencies…"
+msgstr "Solvante dependecojn…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:229
+#, kde-format
+msgid "Checking signatures…"
+msgstr "Kontrolante subskribojn…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:231
+#, kde-format
+msgid "Test committing…"
+msgstr "Testo farante…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:233
+#, kde-format
+msgid "Committing…"
+msgstr "Farante…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:236
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:362
+#, kde-format
+msgid "Finished"
+msgstr "Finita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:238
+#, kde-format
+msgid "Canceled"
+msgstr "Nuligite"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:240
+#, kde-format
+msgid "Waiting for lock…"
+msgstr "Atendante ŝlosilon…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:242
+#, kde-format
+msgid "Waiting for authorization…"
+msgstr "Atendante rajtigon…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:247
+#, kde-format
+msgid "Copying files…"
+msgstr "Kopiante dosierojn…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:250
+#, kde-format
+msgid "Unknown Status"
+msgstr "Nekonata Statuso"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:258
+#, kde-format
+msgid "We are waiting for something."
+msgstr "Ni atendas ion."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:260
+#, kde-format
+msgid "Setting up transaction…"
+msgstr "Agordante transakcion…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:262
+#, kde-format
+msgid "The transaction is currently working…"
+msgstr "La transakcio nuntempe funkcias…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:264
+#, kde-format
+msgid "The transaction is currently removing packages…"
+msgstr "La transakcio nuntempe forigas pakaĵojn…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:266
+#, kde-format
+msgid "The transaction is currently downloading packages…"
+msgstr "La transakcio nuntempe elŝutas pakaĵojn…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:268
+#, kde-format
+msgid "The transactions is currently installing packages…"
+msgstr "La transakcioj nuntempe instalas pakaĵojn…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:270
+#, kde-format
+msgid "The transaction is currently updating packages…"
+msgstr "La transakcio nuntempe ĝisdatigas pakaĵojn…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:272
+#, kde-format
+msgid "The transaction is currently cleaning up…"
+msgstr "La transakcio nuntempe puriĝas…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:275
+#, kde-format
+msgid ""
+"The transaction is currently resolving the dependencies of the packages it "
+"will install…"
+msgstr ""
+"La transakcio nuntempe solvas la dependecojn de la pakaĵoj, kiujn ĝi "
+"instalos…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:277
+#, kde-format
+msgid "The transaction is currently checking the signatures of the packages…"
+msgstr "La transakcio nuntempe kontrolas la subskribojn de la pakaĵoj…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:279
+#, kde-format
+msgid ""
+"The transaction is currently testing the commit of this set of packages…"
+msgstr "La transakcio nuntempe testas la kompromiton de ĉi tiu aro da pakaĵoj…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:281
+#, kde-format
+msgid "The transaction is currently committing its set of packages…"
+msgstr "La transakcio nuntempe faras sian aron da pakaĵoj…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:284
+#, kde-format
+msgid "The transaction has finished!"
+msgstr "La transakcio finiĝis!"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:286
+#, kde-format
+msgid "The transaction was canceled"
+msgstr "La transakcio estis nuligita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:288
+#, kde-format
+msgid "The transaction is currently waiting for the lock…"
+msgstr "La transakcio nuntempe atendas la seruro…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:290
+#, kde-format
+msgid "Waiting for the user to authorize the transaction…"
+msgstr "Atendante ke la uzanto rajtigos la transakcion…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:295
+#, kde-format
+msgid "The transaction is currently copying files…"
+msgstr "La transakcio nuntempe kopias dosierojn…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:297
+#, kde-format
+msgid "Currently refreshing the repository cache…"
+msgstr "Nuntempe refreŝigante la deponejan kaŝmemoron…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:302
+#, kde-format
+msgid "Unknown status %1."
+msgstr "Nekonata stato %1."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:313
+#, kde-format
+msgctxt "update state"
+msgid "Stable"
+msgstr "Stalo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:315
+#, kde-format
+msgctxt "update state"
+msgid "Unstable"
+msgstr "Malstabila"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:317
+#, kde-format
+msgctxt "update state"
+msgid "Testing"
+msgstr "Testado"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:328
+#: libwakka/resources/AbstractResource.cpp:117
+#, kde-format
+msgid "Installed"
+msgstr "Instalita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:330
+#, kde-format
+msgid "Not Installed"
+msgstr "Ne Instalita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:332
+#, kde-format
+msgid "Low"
+msgstr "Malalta"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:334
+#, kde-format
+msgid "Enhancement"
+msgstr "Plibonigo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:336
+#, kde-format
+msgid "Normal"
+msgstr "Normala"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:338
+#, kde-format
+msgid "Bugfix"
+msgstr "Eraro korekto"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:340
+#, kde-format
+msgid "Important"
+msgstr "Grava"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:342
+#, kde-format
+msgid "Security"
+msgstr "Sekureco"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:344
+#, kde-format
+msgid "Blocked"
+msgstr "Blokita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:346
+#, kde-format
+msgid "Downloading"
+msgstr "Elŝutante"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:348
+#, kde-format
+msgid "Updating"
+msgstr "Ĝisdatigo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:350
+#, kde-format
+msgid "Installing"
+msgstr "Instalado"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:352
+#, kde-format
+msgid "Removing"
+msgstr "Forigante"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:354
+#, kde-format
+msgid "Cleanup"
+msgstr "Purigado"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:356
+#, kde-format
+msgid "Obsoleting"
+msgstr "Malnoviĝinta"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:358
+#, kde-format
+msgid "Collection Installed"
+msgstr "Kolekto Instalita"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:360
+#, kde-format
+msgid "Collection Available"
+msgstr "Kolekto Havebla"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:364
+#, kde-format
+msgid "Reinstalling"
+msgstr "Reinstalante"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:366
+#, kde-format
+msgid "Downgrading"
+msgstr "Malaltiĝo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:368
+#, kde-format
+msgid "Preparing"
+msgstr "Preparante"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:370
+#, kde-format
+msgid "Decompressing"
+msgstr "Malkunpremante"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:372
+#, kde-format
+msgid "Untrusted"
+msgstr "Nefidinda"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:374
+#, kde-format
+msgid "Trusted"
+msgstr "Fidinda"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:376
+#, kde-format
+msgid "Unavailable"
+msgstr "Nedisponebla"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:380
+#, kde-format
+msgid "Critical"
+msgstr "Grava"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:382
+#, kde-format
+msgid "Install"
+msgstr "Instali"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:384
+#, kde-format
+msgid "Remove"
+msgstr "Forigi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:386
+#, kde-format
+msgid "Obsolete"
+msgstr "Malnoviĝinta"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:388
+#, kde-format
+msgid "Downgrade"
+msgstr "Malaltigi"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:133
+#, kde-format
+msgid "Failed Offline Update"
+msgstr "Malsukcesa Eksterreta Ĝisdatigo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:134
+#, kde-format
+msgid ""
+"Failed to update %1 package\n"
+"%2"
+msgid_plural ""
+"Failed to update %1 packages\n"
+"%2"
+msgstr[0] ""
+"Malsukcesis ĝisdatigi %1 pakon\n"
+"%2"
+msgstr[1] ""
+"Malsukcesis ĝisdatigi %1 pakojn\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:137
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Wakka"
+msgstr "Malfermi Wakka"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:142
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair System"
+msgstr "Ripara Sistemo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:147
+#, kde-format
+msgid "Repairing failed offline update"
+msgstr "Ripari malsukcesan ĝisdatigon eksterrete"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:154
+#, kde-format
+msgid "Repair Failed"
+msgstr "Riparo Malsukcesis"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:156
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid "%1<nl/>Please report this error to your distribution."
+msgctxt ""
+"@info %1 is an error message and %3 is the name of the operating system"
+msgid "%1<nl/>Please <link url='%2'>report this error to %3</link>."
+msgstr "%1<nl/>Bonvolu raporti ĉi tiun eraron al via distribuo."
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:169
+#, kde-format
+msgid "Repaired Successfully"
+msgstr "Riparita Sukcese"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:184
+#, kde-format
+msgid "Offline Updates"
+msgstr "Senkonektaj Ĝisdatigoj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:185
+#, kde-format
+msgid "Successfully updated %1 package"
+msgid_plural "Successfully updated %1 packages"
+msgstr[0] "Sukcesis ĝisdatigi %1 pakon"
+msgstr[1] "Sukcesis ĝisdatigi %1 pakojn"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:192
+#, kde-format
+msgid "Unknown Source"
+msgstr "Nekonata Fonto"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:340
+#, kde-format
+msgctxt "package-name (version)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:343
+#, kde-format
+msgctxt "comma separating package names"
+msgid ", "
+msgstr ", "
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:358
+#, kde-format
+msgid "Software verified by %1"
+msgstr "Programaro konfirmita de %1"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:413
+#, kde-format
+msgid "Obsoletes:"
+msgstr "Malnoviĝintaj:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:414
+#, kde-format
+msgid "Release Notes:"
+msgstr "Eldonaj Notoj:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:415
+#, kde-format
+msgid "Update State:"
+msgstr "Ĝisdatigi Staton:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:416
+#, kde-format
+msgid "Restart:"
+msgstr "Rekomenci:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:419
+#, kde-format
+msgid "Vendor:"
+msgstr "Vendisto:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:105
+#, kde-format
+msgid "Repository URL:"
+msgstr "Deponejo URL:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:98
+#, kde-format
+msgctxt "distro upgrade: name version"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:100
+#, kde-format
+msgid "System upgrade"
+msgstr "Sistema ĝisdatigo"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:191
+#, kde-format
+msgid "1 package will be upgraded"
+msgid_plural "%1 packages will be upgraded"
+msgstr[0] "1 pako estos ĝisdatigata"
+msgstr[1] "%1 pakoj estos ĝisdatigataj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:203
+#, kde-format
+msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
+msgstr ""
+"<h3>%1</h3>Ĝisdatigi al nova versio %2<br/>Neniaj eldonnotoj provizitaj"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:205
+#, kde-format
+msgid ""
+"<h3>%1</h3>Upgrade to new version %2<br/>Release notes:<blockquote>%3</"
+"blockquote>"
+msgstr ""
+"<h3>%1</h3>Ĝisdatigi al nova versio %2<br/>Eldonaj notoj:<blockquote>%3</"
+"blockquote>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:231
+#, kde-format
+msgid "Present"
+msgstr "Prezenti"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:235
+#, kde-format
+msgid "Future"
+msgstr "Estonteco"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:381
+#, kde-format
+msgctxt "@info:status %1 is a formatted disk space string e.g. '240 MiB'"
+msgid "Not enough space to perform the update; only %1 of space are available."
+msgstr ""
+"Ne sufiĉa spaco por plenumi la ĝisdatigon; nur %1 de spaco estas disponebla."
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:603
+#, fuzzy, kde-format
+#| msgid ""
+#| "This update cannot be completed as it would remove the following software "
+#| "which is critical to the system's operation:<nl/><ul><li>%1</li></ul><nl/"
+#| ">If you believe this is an error, please report it as a bug to the "
+#| "packagers of your distribution."
+msgid ""
+"This update cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"Ĉi tiu ĝisdatigo ne povas esti kompletigita ĉar ĝi forigus la jenan "
+"programaron, kiu estas kritika por la funkciado de la sistemo:<nl/><ul><li>"
+"%1</li></ul><nl/>Se vi kredas, ke tio estas eraro, bonvolu raporti ĝin kiel "
+"cimon al la pakistoj de via distribuo."
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:610
+#, kde-format
+msgid "Confirm Changes"
+msgstr "Konfirmi Ŝanĝojn"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:611
+#, kde-format
+msgid ""
+"The following packages will be removed by the update:<ul><li>%1</li></ul><br/"
+">in order to install:<ul><li>%2</li></ul>"
+msgstr ""
+"La jenaj pakaĵoj estos forigitaj per la ĝisdatigo:<ul><li>%1</li></ul><br/"
+">por instali:<ul><li>%2</li></ul>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:737
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1:<nl/><nl/>%2"
+msgstr "%1:<nl/><nl/>%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:745
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:328
+#, fuzzy, kde-format
+#| msgid ""
+#| "Media Change of type '%1' is requested.\n"
+#| "%2"
+msgid ""
+"Media Change of type “%1” is requested.\n"
+"%2"
+msgstr ""
+"Datumportila Ŝanĝo de tipo '%1' estas petita.\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:778
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:305
+#, kde-format
+msgid "Accept EULA"
+msgstr "Akcepti EULA"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:779
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:306
+#, kde-format
+msgid ""
+"The package %1 and its vendor %2 require that you accept their license:\n"
+" %3"
+msgstr ""
+"La pako %1 kaj ĝia vendisto %2 postulas ke vi akceptu ilian permesilon:\n"
+" %3"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:929
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:345
+#, kde-format
+msgid "Missing signature for %1 in %2"
+msgstr "Mankas subskribo por %1 en %2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:930
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:346
+#, kde-format
+msgid ""
+"Do you trust the following key?\n"
+"\n"
+"Url: %1\n"
+"User: %2\n"
+"Key: %3\n"
+"Fingerprint: %4\n"
+"Timestamp: %4\n"
+msgstr ""
+"Ĉu vi fidas la jenan ŝlosilon?\n"
+"\n"
+"Url: %1\n"
+"Uzanto: %2\n"
+"Ŝlosilo: %3\n"
+"Fingrospuro: %4\n"
+"Tempindiko: %4\n"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:202
+#, fuzzy, kde-format
+#| msgid ""
+#| "This action cannot be completed as it would remove the following software "
+#| "which is critical to the system's operation:<nl/><ul><li>%1</li></ul><nl/"
+#| ">If you believe this is an error, please report it as a bug to the "
+#| "packagers of your distribution."
+msgid ""
+"This action cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"Ĉi tiu ago ne povas esti plenumita ĉar ĝi forigus la jenan programaron, kiu "
+"estas kritika por la funkciado de la sistemo:<nl/><ul><li>%1</li></ul><nl/"
+">Se vi kredas, ke tio estas eraro, bonvolu raporti ĝin kiel cimon al la "
+"pakistoj de via distribuo."
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:215
+#, kde-format
+msgid "Confirm package removal"
+msgstr "Konfirmi forigon de pakaĵo"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:216
+#, kde-format
+msgid ""
+"This action will also remove the following package:\n"
+"%2"
+msgid_plural ""
+"This action will also remove the following packages:\n"
+"%2"
+msgstr[0] ""
+"Tiu ago forigos ankaŭ jenan pakon:\n"
+"%2"
+msgstr[1] ""
+"Tiu ago forigos ankaŭ jenajn pakojn:\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/qml/DependenciesButton.qml:33
+#, kde-format
+msgid "Show Dependencies…"
+msgstr "Montri Dependecojn…"
+
+#: libwakka/backends/PackageKitBackend/qml/DependenciesButton.qml:43
+#, kde-format
+msgid "Dependencies for package: %1"
+msgstr "Dependecoj por pako: %1"
+
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:31
+#, kde-format
+msgid "Full Access"
+msgstr "Plena Aliro"
+
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:32
+#, kde-format
+msgid "Can access everything on the system"
+msgstr "Povas aliri ĉion en la sistemo"
+
+#: libwakka/backends/RpmOstreeBackend/rpm-ostree-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Operating System"
+msgstr "Operaciumo"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:172
+#, fuzzy, kde-format
+#| msgid "rpm-ostree: Multiple booted deployments found. Please file a bug."
+msgid ""
+"rpm-ostree backend: Multiple booted deployments found. Please file a bug."
+msgstr ""
+"rpm-ostree: Multoblaj ekfunkciigitaj deplojoj trovitaj. Bonvolu registri "
+"cimon."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:184
+#, fuzzy, kde-format
+#| msgid "rpm-ostree: No booted deployment found. Please file a bug."
+msgid "rpm-ostree backend: No booted deployment found. Please file a bug."
+msgstr "rpm-ostree: Neniu startita deplojo trovita. Bonvolu registri cimon."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
+#, kde-format
+msgctxt "@action: button"
+msgid "Begin Upgrade…"
+msgstr "Komenci Eldonpromocion…"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:518
+#, kde-format
+msgid "You have pending updates for the current version. Proceeding anyway."
+msgstr ""
+"Vi havas pritraktatajn ĝisdatigojn por la nuna versio. Procedante ĉiuokaze."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:521
+#, kde-format
+msgid "Please update to the latest version before rebasing to a major version"
+msgstr ""
+"Bonvolu ĝisdatigi al la plej nova versio antaŭ ol rebazi al grava versio"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:529
+#, kde-format
+msgid "Missing remote ref for rebase operation. Please file a bug."
+msgstr "Mankas fora ref por rebaza operacio. Bonvolu registri cimon."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:547
+#, fuzzy, kde-format
+#| msgctxt "Category"
+#| msgid "Operating System"
+msgid "Operating System"
+msgstr "Operaciumo"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:299
+#, kde-format
+msgid "GPL and other licenses"
+msgstr "GPL kaj aliaj permesiloj"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:309
+#, kde-format
+msgid "Additional packages: "
+msgstr "Pliaj pakoj:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:316
+#, kde-format
+msgid "Additional modules: "
+msgstr "Kromaj moduloj:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:323
+#, kde-format
+msgid "Local packages: "
+msgstr "Lokaj pakoj:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:330
+#, kde-format
+msgid "Replaced packages:"
+msgstr "Anstataŭigitaj pakaĵoj:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:337
+#, kde-format
+msgid "Removed packages:"
+msgstr "Forigitaj pakoj:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:344
+#, kde-format
+msgctxt "@label OS updater message"
+msgid ""
+"<br/>This version is pinned and won’t be automatically removed on updates."
+msgstr ""
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:358
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:371
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:389
+#, kde-format
+msgctxt "@label OS vendor"
+msgid "Fedora Project"
+msgstr ""
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:398
+#, kde-format
+msgid "Currently booted version (pinned)"
+msgstr "Nuntempe startita versio (alpinglita)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:400
+#, kde-format
+msgid "Currently booted version"
+msgstr "Nuntempe startita versio"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:403
+#, kde-format
+msgid "Version that will be used after reboot"
+msgstr "Versio, kiu estos uzata post rekomenco"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:405
+#, kde-format
+msgid "Fallback version (pinned)"
+msgstr "Rezerva versio (alpinglita)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:407
+#, kde-format
+msgid "Fallback version"
+msgstr "Rezerva versio"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:36
+#, fuzzy, kde-format
+#| msgid ""
+#| "rpm-ostree-backend: Error: No DBus interface provided. Please file a bug."
+msgid ""
+"rpm-ostree backend: Error: No DBus interface provided. Please file a bug."
+msgstr ""
+"rpm-ostree-backend: Eraro: Neniu DBus-interfaco provizita. Bonvolu registri "
+"cimon."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:56
+#, fuzzy, kde-format
+#| msgid ""
+#| "rpm-ostree-backend: Error: Can not start a transaction for resource with "
+#| "an invalid format. Please file a bug."
+msgid ""
+"rpm-ostree backend: Error: Can not start a transaction for resource with an "
+"invalid format. Please file a bug."
+msgstr ""
+"rpm-ostree-backend: Eraro: Ne povas komenci transakcion por remedo kun "
+"nevalida formato. Bonvolu registri cimon."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:76
+#, fuzzy, kde-format
+#| msgid ""
+#| "rpm-ostree-backend: Error: Can not rebase to an empty ref. Please file a "
+#| "bug."
+msgid ""
+"rpm-ostree backend: Error: Can not rebase to an empty ref. Please file a bug."
+msgstr ""
+"rpm-ostree-backend: Eraro: Ne povas rebazi al malplena ref. Bonvolu registri "
+"cimon."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:94
+#, fuzzy, kde-format
+#| msgid ""
+#| "rpm-ostree-backend: Error: Unknown operation requested. Please file a bug."
+msgid ""
+"rpm-ostree backend: Error: Unknown operation requested. Please file a bug."
+msgstr ""
+"rpm-ostree-backend: Eraro: Nekonata operacio alpetita. Bonvolu registri "
+"cimon."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:156
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:179
+#, kde-format
+msgid ""
+"rpm-ostree transaction failed with:\n"
+"%1"
+msgstr ""
+"rpm-ostree-transakcio malsukcesis kun:\n"
+"%1"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:240
+#, fuzzy, kde-format
+#| msgid ""
+#| "rpm-ostree-backend: Error: Unknown resource format. Please file a bug."
+msgid "rpm-ostree backend: Error: Unknown resource format. Please file a bug."
+msgstr ""
+"rpm-ostree-backend: Eraro: Nekonata rimedoformato. Bonvolu registri cimon."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:362
+#, kde-format
+msgid ""
+"Cancelling rpm-ostree transaction. This may take some time. Please wait."
+msgstr ""
+"Nuligi rpm-ostree-transakcion. Ĉi tio povas preni iom da tempo. Bonvolu "
+"atendi."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:391
+#, kde-format
+msgid "Checking for a system update"
+msgstr "Kontrolante sisteman ĝisdatigon"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:394
+#, kde-format
+msgid ""
+"Downloading system update. Please be patient as progress is not reported."
+msgstr ""
+"Elŝutante sisteman ĝisdatigon. Bonvolu pacienci ĉar progreso ne estas "
+"raportata."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:397
+#, kde-format
+msgid "Updating the system. Please be patient as progress is not reported."
+msgstr ""
+"Ĝisdatigante sistemon. Bonvolu pacienci ĉar progreso ne estas raportata."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:400
+#, kde-format
+msgid ""
+"Updating to the next major version. Please be patient as progress is not "
+"reported."
+msgstr ""
+"Ĝisdatigante al sekva maĵora versio. Bonvolu pacienci ĉar progreso ne estas "
+"raportata."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:403
+#, kde-format
+msgid "Operation in progress (started outside of Wakka)"
+msgstr "Operacio en progreso (komencita ekster Wakka)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:409
+#, kde-format
+msgid "Unknown transaction type"
+msgstr "Nekonata transakcia tipo"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:22
+#, kde-format
+msgid "Channel: %1"
+msgstr "Kanalo: %1"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:31
+#, kde-format
+msgid "Channels for %1"
+msgstr "Kanaloj por %1"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:45
+#: libwakka/backends/SnapBackend/SnapResource.cpp:384
+#, kde-format
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:57
+#, kde-format
+msgid "Switch"
+msgstr "Ŝalti"
+
+#: libwakka/backends/SnapBackend/qml/PermissionsButton.qml:28
+#, kde-format
+msgid "Permissions for %1"
+msgstr "Permesoj por %1"
+
+#: libwakka/backends/SnapBackend/SnapBackend.cpp:42
+#, kde-format
+msgid "Snap"
+msgstr "Klaki"
+
+#: libwakka/backends/SnapBackend/SnapResource.cpp:579
+#, kde-format
+msgid "Verified Publisher on snapcraft.io"
+msgstr "Konfirmita Eldonisto en snapcraft.io"
+
+#: libwakka/backends/SnapBackend/SnapResource.cpp:581
+#, kde-format
+msgid "Starred Publisher on snapcraft.io"
+msgstr "Stelita Eldonisto en snapcraft.io"
+
+#: libwakka/backends/SnapBackend/SnapTransaction.cpp:57
+#, fuzzy, kde-format
+#| msgid ""
+#| "This Snap application is not compatible with security sandboxing and will "
+#| "have full access to this computer. Install it anyway?"
+msgid ""
+"This Snap application is not compatible with security sandboxing and will "
+"have full access to this system. Install it anyway?"
+msgstr ""
+"Ĉi tiu Snap-aplikaĵo ne kongruas kun sekureca sandboxing kaj havos plenan "
+"aliron al ĉi tiu komputilo. Ĉu instali ĝin ĉiukaze?"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:149
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2"
+msgstr ""
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:154
+#, kde-format
+msgctxt "@info:status"
+msgid "No appstream URLs found for target “%1”"
+msgstr ""
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:165
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Failed to fetch the updates from <a href='%1'>%1</a>.<nl/><nl/>Error "
+"message: %2"
+msgstr ""
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:178
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to parse update metadata.<nl/><nl/>Error message: %1"
+msgstr ""
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:187
+#, kde-format
+msgctxt "@info:status"
+msgid "No components found in appstream metadata for target “%1”"
+msgstr ""
+
+#: libwakka/WakkaBackendsFactory.cpp:128
+#, fuzzy, kde-format
+#| msgid ""
+#| "List all the backends we'll want to have loaded, separated by comma ','."
+msgid ""
+"List all the backends we’ll want to have loaded, separated by comma “,”."
+msgstr ""
+"Listigu ĉiujn backends kiujn ni volos esti ŝargitaj, apartigitaj per komo "
+"','."
+
+#: libwakka/resources/AbstractResource.cpp:113
+#, kde-format
+msgid "Broken"
+msgstr "Rompita"
+
+#: libwakka/resources/AbstractResource.cpp:115
+#, kde-format
+msgid "Available"
+msgstr "Disponebla"
+
+#: libwakka/resources/AbstractResource.cpp:119
+#, kde-format
+msgid "Upgradeable"
+msgstr "Ĝisdatigebla"
+
+#: libwakka/resources/AbstractResource.cpp:259
+#, kde-format
+msgid "Launch"
+msgstr "Lanĉo"
+
+#: libwakka/resources/AbstractResource.cpp:270
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@info 'Refresh' is used as a noun here, and %1 is an app's version number"
+#| msgid "Refresh of version %1"
+msgctxt ""
+"@info 'Refresh' is used as a noun here. An app or runtime got updated "
+"without changing the user-facing version number %1"
+msgid "Refresh of version %1"
+msgstr "Refreŝigo de versio %1"
+
+#: libwakka/resources/AbstractResource.cpp:280
+#, kde-format
+msgctxt "Do not translate or alter \\u009C"
+msgid "%1 → %2%1 → %2%2"
+msgstr "%1 → %2%1 → %2%2"
+
+#: libwakka/resources/AbstractResourcesBackend.cpp:160
+#, kde-format
+msgid "Please verify Internet connectivity"
+msgstr "Bonvolu kontroli interretan konekteblecon"
+
+#: libwakka/resources/ResourcesModel.cpp:104
+#, kde-format
+msgid "Refresh"
+msgstr "Refreŝigi"
+
+#: libwakka/resources/ResourcesModel.cpp:392
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@info 'Refresh' is used as a noun here, and %1 is an app's version number"
+#| msgid "Refresh of version %1"
+msgctxt "@info:status %1 is the name of a source of updates"
+msgid "Refreshing %1"
+msgstr "Refreŝigo de versio %1"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:561
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt "@label"
+msgid "Applications"
+msgstr "Aplikoj"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:563
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox"
+#| msgid "Addons"
+msgctxt "@label"
+msgid "Addons"
+msgstr "Aldonaĵoj"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:565
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox"
+#| msgid "Application Support"
+msgctxt "@label"
+msgid "Application Support"
+msgstr "Subteno de Aplikoj"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:567
+#, fuzzy, kde-format
+#| msgctxt "Category"
+#| msgid "System"
+msgctxt "@label"
+msgid "System"
+msgstr "Sistemo"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:809
+#, kde-format
+msgctxt "an approximation number, like 3000+"
+msgid "%1+"
+msgstr "%1+"
+
+#: libwakka/resources/ResourcesUpdatesModel.cpp:111
+#, kde-format
+msgid "Updates"
+msgstr "Ĝisdatigoj"
+
+#: libwakka/Transaction/Transaction.cpp:126
+#, kde-format
+msgctxt "@label Download rate"
+msgid "%1/s"
+msgstr "%1/s"
+
+#: libwakka/Transaction/TransactionModel.cpp:79
+#, kde-format
+msgctxt "@info:status"
+msgid "Waiting"
+msgstr "Atendante"
+
+#: libwakka/Transaction/TransactionModel.cpp:81
+#, kde-format
+msgctxt "@info:status"
+msgid "Downloading"
+msgstr "Elŝutante"
+
+#: libwakka/Transaction/TransactionModel.cpp:85
+#, kde-format
+msgctxt "@info:status"
+msgid "Installing"
+msgstr "Instalado"
+
+#: libwakka/Transaction/TransactionModel.cpp:87
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing"
+msgstr "Forigante"
+
+#: libwakka/Transaction/TransactionModel.cpp:89
+#, kde-format
+msgctxt "@info:status"
+msgid "Changing Addons"
+msgstr "Ŝanĝante Aldonaĵojn"
+
+#: libwakka/Transaction/TransactionModel.cpp:93
+#, kde-format
+msgctxt "@info:status"
+msgid "Done"
+msgstr "Farita"
+
+#: libwakka/Transaction/TransactionModel.cpp:95
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed"
+msgstr "Malsukcesis"
+
+#: libwakka/Transaction/TransactionModel.cpp:97
+#, kde-format
+msgctxt "@info:status"
+msgid "Cancelled"
+msgstr "Nuligite"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:138
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Applications"
+msgstr "Aplikoj"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:139
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Application Support"
+msgstr "Subteno de Aplikoj"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:140
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "System Software"
+msgstr "Sistema Programaro"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:141
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Addons"
+msgstr "Aldonaĵoj"
+
+#~ msgctxt "Category"
+#~ msgid "CD and DVD"
+#~ msgstr "KD kaj DVD"
+
+#~ msgctxt "@info:status"
+#~ msgid "Starting"
+#~ msgstr "Komencante"
+
+#~ msgid "Delete settings and user data"
+#~ msgstr "Forigi agordojn kaj uzantajn datumojn"
+
+#~ msgid "Retrieving size information"
+#~ msgstr "Prenante grandecon informojn"
+
+#~ msgid "%2 (plus %1 dependency)"
+#~ msgid_plural "%2 (plus %1 dependencies)"
+#~ msgstr[0] "%2 (plus %1 dependeco)"
+#~ msgstr[1] "%2 (plus %1 dependecoj)"
+
+#~ msgid "ostree remotes"
+#~ msgstr "ostree remotes"
+
+#~ msgctxt "@action:button %1 is the distro name"
+#~ msgid "Report This Issue to %1"
+#~ msgstr "Raporti Ĉi Problemon al %1"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The background service (PackageKit) stopped unexpectedly. It may have "
+#~ "crashed."
+#~ msgstr "La fonservo (PackageKit) haltis neatendite. Ĝi eble paneis."

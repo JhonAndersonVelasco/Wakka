@@ -1,0 +1,151 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(wakka)
+set(PROJECT_VERSION "2.0.0")
+
+set(QT_MIN_VERSION "6.11.0")
+set(KF6_MIN_VERSION "6.30.0")
+set(KDE_COMPILERSETTINGS_LEVEL "5.85")
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+find_package(ECM ${KF6_MIN_VERSION} REQUIRED NO_MODULE)
+
+set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH}  "${CMAKE_SOURCE_DIR}/cmake")
+
+include(KDEInstallDirs)
+include(KDECMakeSettings)
+include(KDECompilerSettings NO_POLICY_SCOPE)
+include(ECMInstallIcons)
+include(ECMMarkAsTest)
+include(ECMAddTests)
+include(GenerateExportHeader)
+include(ECMQtDeclareLoggingCategory)
+include(KDEClangFormat)
+include(KDEGitCommitHooks)
+include(ECMFindQmlModule)
+include(ECMDeprecationSettings)
+include(ECMSourceVersionControl)
+
+find_package(Qt6 ${QT_MIN_VERSION} REQUIRED CONFIG COMPONENTS Widgets Test Network Concurrent DBus Quick QuickControls2)
+find_package(Qt6 ${QT_MIN_VERSION} CONFIG OPTIONAL_COMPONENTS WebView)
+
+find_package(PkgConfig REQUIRED)
+
+find_package(KF6 ${KF6_MIN_VERSION} REQUIRED Kirigami CoreAddons Config Crash DBusAddons I18n Archive XmlGui KIO KCMUtils IdleTime Notifications Purpose StatusNotifierItem IconThemes)
+find_package(KF6 ${KF6_MIN_VERSION} OPTIONAL_COMPONENTS UserFeedback)
+
+find_package(packagekitqt6 1.0.1 CONFIG)
+find_package(AppStreamQt 1.0.4 CONFIG REQUIRED)
+find_package(KF6Attica ${KF6_MIN_VERSION} CONFIG)
+find_package(KF6NewStuff ${KF6_MIN_VERSION} CONFIG)
+
+find_package(KF6KirigamiAddons 1.10.0 REQUIRED)
+set_package_properties(KF6KirigamiAddons PROPERTIES
+    TYPE REQUIRED
+    PURPOSE "Provides additional visual components"
+)
+
+pkg_check_modules(Flatpak IMPORTED_TARGET flatpak>=0.11.8)
+pkg_check_modules(Fwupd IMPORTED_TARGET fwupd>=2.1.1)
+pkg_check_modules(Markdown IMPORTED_TARGET libmarkdown)
+if(Markdown_FOUND AND Markdown_VERSION VERSION_GREATER_EQUAL 3)
+    add_definitions(-DMARKDOWN3)
+endif()
+pkg_check_modules(Ostree IMPORTED_TARGET ostree-1)
+pkg_check_modules(RpmOstree IMPORTED_TARGET rpm-ostree-1)
+
+find_package(QCoro6 REQUIRED COMPONENTS Core DBus Network)
+
+qcoro_enable_coroutines()
+
+ecm_find_qmlmodule(org.kde.kitemmodels 1.0 REQUIRED)
+
+list(APPEND CMAKE_AUTOMOC_MACRO_NAMES "WAKKA_BACKEND_PLUGIN")
+
+ecm_set_disabled_deprecation_versions(QT 6.8.1
+    KF 6.9.0
+)
+
+# TODO add -DQT_ENABLE_STRICT_MODE_UP_TO=0x060A00
+# once we depennd on https://github.com/qcoro/qcoro/commit/600ea5529886f1993450f06e58bcd0a111f71252
+add_definitions(-DQT_NO_SIGNALS_SLOTS_KEYWORDS -DQT_NO_URL_CAST_FROM_STRING)
+
+# Use a stable, Wakka-specific IID so the application and backend plugins keep
+# matching when CMake reconfigures an existing build directory.
+set(WAKKA_PLUGIN_IID ${PROJECT_VERSION})
+string(PREPEND WAKKA_PLUGIN_IID "org.javos.wakka.")
+string(APPEND WAKKA_PLUGIN_IID ".AbstractResourcesBackendFactory")
+
+configure_file(WakkaConfig.h.in WakkaConfig.h)
+configure_file(WakkaVersion.h.in WakkaVersion.h)
+include_directories(${CMAKE_CURRENT_BINARY_DIR})
+
+if(BUILD_TESTING AND CMAKE_SYSTEM_NAME MATCHES "Linux")
+    add_subdirectory(appiumtests)
+endif()
+add_subdirectory(libwakka)
+add_subdirectory(wakka)
+add_subdirectory(exporter)
+add_subdirectory(helper)
+
+option(WITH_KCM "Build and install the updates KCM" ON)
+if(WITH_KCM)
+    add_subdirectory(kcm)
+endif()
+
+
+set_package_properties(KF6Attica PROPERTIES
+    DESCRIPTION "KDE Framework that implements the Open Collaboration Services API"
+    PURPOSE "Required to build the KNewStuff3 backend"
+    TYPE OPTIONAL)
+set_package_properties(KF6Kirigami2 PROPERTIES
+    DESCRIPTION "KDE's lightweight user interface framework for mobile and convergent applications"
+    URL "https://techbase.kde.org/Kirigami"
+    PURPOSE "Required by wakka qml components"
+    TYPE RUNTIME)
+set_package_properties(KF6NewStuff PROPERTIES
+    DESCRIPTION "Qt library that allows to interact with KNewStuff implementations"
+    PURPOSE "Required to build the KNS backend"
+    TYPE OPTIONAL)
+set_package_properties(KF6UserFeedback PROPERTIES
+    DESCRIPTION "Framework for collecting feedback from application users via telemetry and targeted surveys"
+    URL "https://invent.kde.org/frameworks/kuserfeedback"
+    PURPOSE "Required for submission of telemetry data"
+    TYPE OPTIONAL)
+set_package_properties(packagekitqt6 PROPERTIES
+    DESCRIPTION "Library that exposes PackageKit resources"
+    URL "https://www.freedesktop.org/software/PackageKit/"
+    PURPOSE "Required to build the PackageKit backend"
+    TYPE OPTIONAL)
+set_package_properties(AppStreamQt PROPERTIES
+    DESCRIPTION "Library that lists Appstream resources"
+    URL "https://www.freedesktop.org"
+    PURPOSE "Required to build the PackageKit, Flatpak and Snap backends"
+    TYPE OPTIONAL)
+add_feature_info(Flatpak Flatpak_FOUND
+                "Library that exposes flatpak repositories. Required to build the Flatpak backend"
+)
+add_feature_info(Fwupd Fwupd_FOUND "Exposes fwupd")
+add_feature_info(Ostree Ostree_FOUND
+                "Library to manage ostree repository. Required to build the rpm-ostree backend"
+)
+add_feature_info(RpmOstree RpmOstree_FOUND
+                "rpm-ostree binary to manage the system. Required to build the rpm-ostree backend"
+)
+
+feature_summary(WHAT ALL FATAL_ON_MISSING_REQUIRED_PACKAGES)
+
+# add clang-format target for all our real source files
+file(GLOB_RECURSE ALL_CLANG_FORMAT_SOURCE_FILES *.cpp *.h)
+kde_clang_format(${ALL_CLANG_FORMAT_SOURCE_FILES})
+kde_configure_git_pre_commit_hook(CHECKS CLANG_FORMAT)
+
+ecm_qt_install_logging_categories(
+    EXPORT WAKKA
+    FILE wakka.categories
+    DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR}
+)
+
+ki18n_install(po)

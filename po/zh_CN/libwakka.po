@@ -1,0 +1,2787 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kdeorg\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-25 03:27+0000\n"
+"PO-Revision-Date: 2024-04-23 19:24\n"
+"Last-Translator: \n"
+"Language-Team: Chinese Simplified\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /kf6-stable/messages/wakka/libwakka.pot\n"
+"X-Crowdin-File-ID: 51814\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+"KDE China, Charles Dong, Fang Zheng, fusionfuture, Guo Yunhe, Honghao Li, Li "
+"Yulin, tang142857, Tyson Tan"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+"kde-china@kde.org, charles.dong@kde.org, fang.zheng@kde.org, "
+"fusionfuture@kde.org, i@guoyunhe.me, honghao.li@kde.org, LiYulin@kde.org, "
+"tang142857@kde.org, tds00@qq.com"
+
+#: libwakka/appstream/AppStreamUtils.cpp:115
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:326
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
+#: libwakka/UpdateModel/UpdateModel.cpp:124
+#: libwakka/UpdateModel/UpdateModel.cpp:393
+#, kde-format
+msgid "Unknown"
+msgstr "未知"
+
+#: libwakka/appstream/AppStreamUtils.cpp:117
+#, kde-format
+msgid "Proprietary"
+msgstr "专有软件"
+
+#: libwakka/appstream/AppStreamUtils.cpp:121
+#, kde-format
+msgid "Public Domain"
+msgstr "公共领域"
+
+#: libwakka/appstream/OdrsReviewsBackend.cpp:206
+#, kde-format
+msgid "Error while submitting usefulness: %1"
+msgstr "提交有用时出错：%1"
+
+#: libwakka/appstream/OdrsReviewsJob.cpp:38
+#, kde-format
+msgid "Error while submitting review: %1"
+msgstr "提交评论时出错：%1"
+
+#: libwakka/appstream/OdrsReviewsJob.cpp:68
+#, kde-format
+msgid "Technical error message: %1"
+msgstr "技术错误消息：%1"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
+#, kde-format
+msgid "Package management"
+msgstr "软件包管理"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
+#, kde-format
+msgid "Loading, please wait..."
+msgstr "正在加载，请稍候..."
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
+#, kde-format
+msgctxt "Root category name"
+msgid "Alpine Linux packages"
+msgstr "Alpine Linux 软件包"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
+#, kde-format
+msgctxt "Backend plugin display name"
+msgid "Alpine APK"
+msgstr "Alpine APK"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:272
+#, kde-format
+msgid "Authorization denied"
+msgstr "授权被拒绝"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
+#, kde-format
+msgid "Error: "
+msgstr "错误："
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
+#, kde-format
+msgctxt "Adding repo"
+msgid ""
+"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+"alpine/edge/testing/"
+msgstr ""
+"请输入 Alpine 软件仓库的 URL，例如：http://dl-cdn.alpinelinux.org/alpine/"
+"edge/testing/"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
+#, kde-format
+msgid "Error: Authorization denied"
+msgstr "错误：授权被拒绝"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:283
+#, kde-format
+msgid "Error"
+msgstr "错误"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
+#, kde-format
+msgid "Failed to open APK database!"
+msgstr "打开 APK 数据库失败！"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
+#, kde-format
+msgid "Failed to get a list of packages to upgrade!"
+msgstr "获取用于升级的软件包列表失败！"
+
+#: libwakka/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
+#, kde-format
+msgctxt "@info"
+msgid "This is a preview of an AppStream file"
+msgstr "这是一个 AppStream 文件的预览"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Dummy Category"
+msgstr "虚设分类"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:11
+#, kde-format
+msgctxt "Category"
+msgid "dummy"
+msgstr "虚设项"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:18
+#, kde-format
+msgctxt "Category"
+msgid "dummy addons"
+msgstr "虚设附加组件"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:26
+#, kde-format
+msgctxt "Category"
+msgid "dummy 1"
+msgstr "虚设项 1"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:33
+#, kde-format
+msgctxt "Category"
+msgid "dummy with stuff"
+msgstr "有内容的虚设项"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:40
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:55
+#, kde-format
+msgctxt "Category"
+msgid "dummy 2.1"
+msgstr "虚设项 2.1"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:48
+#, kde-format
+msgctxt "Category"
+msgid "dummy with quite some stuff"
+msgstr "有不少内容的虚设项"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:64
+#, kde-format
+msgctxt "Category"
+msgid "dummy 3"
+msgstr "虚设项 3"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:74
+#, kde-format
+msgctxt "Category"
+msgid "dummy 4"
+msgstr "虚设项 4"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:5
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:5
+#, kde-format
+msgctxt "Category"
+msgid "All Applications"
+msgstr "全部应用程序"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:29
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:29
+#, kde-format
+msgctxt "Category"
+msgid "Utilities"
+msgstr "工具"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:40
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:40
+#, kde-format
+msgctxt "Category"
+msgid "Accessibility"
+msgstr "无障碍辅助"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:51
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:51
+#, kde-format
+msgctxt "Category"
+msgid "Development"
+msgstr "开发"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:60
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:60
+#, kde-format
+msgctxt "Category"
+msgid "Debugging"
+msgstr "调试"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:70
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:70
+#, kde-format
+msgctxt "Category"
+msgid "Graphic Interface Design"
+msgstr "图形界面设计"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:80
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:80
+#, kde-format
+msgctxt "Category"
+msgid "IDEs"
+msgstr "集成开发环境"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:89
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:89
+#, kde-format
+msgctxt "Category"
+msgid "Localization"
+msgstr "本地化"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:99
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:99
+#, kde-format
+msgctxt "Category"
+msgid "Profiling"
+msgstr "分析"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:108
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:108
+#, kde-format
+msgctxt "Category"
+msgid "Web Development"
+msgstr "网络开发"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:121
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:120
+#, kde-format
+msgctxt "Category"
+msgid "Education"
+msgstr "教育"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:131
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:130
+#, kde-format
+msgctxt "Category"
+msgid "Science & Math"
+msgstr "科学和数学"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:140
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:139
+#, kde-format
+msgctxt "Category"
+msgid "Astronomy"
+msgstr "天文"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:149
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:148
+#, kde-format
+msgctxt "Category"
+msgid "Biology"
+msgstr "生物"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:157
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:156
+#, kde-format
+msgctxt "Category"
+msgid "Chemistry"
+msgstr "化学"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:166
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:165
+#, kde-format
+msgctxt "Category"
+msgid "Computer Science and Robotics"
+msgstr "计算机科学和机器人学"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:177
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:176
+#, kde-format
+msgctxt "Category"
+msgid "Electronics"
+msgstr "电子"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:186
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:185
+#, kde-format
+msgctxt "Category"
+msgid "Engineering"
+msgstr "工程"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:195
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:194
+#, kde-format
+msgctxt "Category"
+msgid "Geography"
+msgstr "地理"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:204
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:203
+#, kde-format
+msgctxt "Category"
+msgid "Geology"
+msgstr "地质"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:213
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:212
+#, kde-format
+msgctxt "Category"
+msgid "Mathematics"
+msgstr "数学"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:224
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:223
+#, kde-format
+msgctxt "Category"
+msgid "Physics"
+msgstr "物理"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:235
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:234
+#, kde-format
+msgctxt "Category"
+msgid "Games"
+msgstr "游戏"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:244
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:243
+#, kde-format
+msgctxt "Category"
+msgid "Arcade"
+msgstr "街机风格"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:253
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:252
+#, kde-format
+msgctxt "Category"
+msgid "Board Games"
+msgstr "棋类"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:262
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:261
+#, kde-format
+msgctxt "Category"
+msgid "Card Games"
+msgstr "卡牌"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:271
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:270
+#, kde-format
+msgctxt "Category"
+msgid "Puzzles"
+msgstr "解谜"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:280
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:279
+#, kde-format
+msgctxt "Category"
+msgid "Role Playing"
+msgstr "角色扮演"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:289
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:288
+#, kde-format
+msgctxt "Category"
+msgid "Simulation"
+msgstr "仿真"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:298
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:297
+#, kde-format
+msgctxt "Category"
+msgid "Strategy"
+msgstr "策略"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:307
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:306
+#, kde-format
+msgctxt "Category"
+msgid "Sports"
+msgstr "运动"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:316
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:315
+#, kde-format
+msgctxt "Category"
+msgid "Action"
+msgstr "操作"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:325
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:324
+#, kde-format
+msgctxt "Category"
+msgid "Emulators"
+msgstr "模拟器"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:334
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:333
+#, kde-format
+msgctxt "Category"
+msgid "Launchers"
+msgstr "启动器"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:343
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:342
+#, kde-format
+msgctxt "Category"
+msgid "Tools"
+msgstr "工具"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:355
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:355
+#, kde-format
+msgctxt "Category"
+msgid "Graphics"
+msgstr "图形图像处理"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:363
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:363
+#, kde-format
+msgctxt "Category"
+msgid "3D"
+msgstr "3D"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:372
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:372
+#, kde-format
+msgctxt "Category"
+msgid "Drawing"
+msgstr "作图"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:384
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:384
+#, kde-format
+msgctxt "Category"
+msgid "Painting and Editing"
+msgstr "绘画和编辑"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:397
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:397
+#, kde-format
+msgctxt "Category"
+msgid "Photography"
+msgstr "摄影"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:406
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:406
+#, kde-format
+msgctxt "Category"
+msgid "Publishing"
+msgstr "出版"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:415
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:415
+#, kde-format
+msgctxt "Category"
+msgid "Scanning and OCR"
+msgstr "扫描和文本识别"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:425
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:425
+#, kde-format
+msgctxt "Category"
+msgid "Viewers"
+msgstr "看图"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:437
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:437
+#, kde-format
+msgctxt "Category"
+msgid "Internet"
+msgstr "互联网"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:445
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:445
+#, kde-format
+msgctxt "Category"
+msgid "Chat"
+msgstr "聊天"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:455
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:455
+#, kde-format
+msgctxt "Category"
+msgid "File Sharing"
+msgstr "文件分享"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:464
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:464
+#, kde-format
+msgctxt "Category"
+msgid "Mail"
+msgstr "电子邮件"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:473
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:473
+#, kde-format
+msgctxt "Category"
+msgid "Web Browsers"
+msgstr "网页浏览器"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:485
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:485
+#, kde-format
+msgctxt "Category"
+msgid "Multimedia"
+msgstr "多媒体"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:494
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:494
+#, kde-format
+msgctxt "Category"
+msgid "Audio and Video Editors"
+msgstr "音频和视频编辑器"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:503
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:503
+#, kde-format
+msgctxt "Category"
+msgid "Audio Players"
+msgstr "音频播放器"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:524
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:524
+#, kde-format
+msgctxt "Category"
+msgid "Video Players"
+msgstr "视频播放器"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:542
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:542
+#, kde-format
+msgctxt "Category"
+msgid "Disc Burning"
+msgstr "光盘刻录"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:554
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:554
+#, kde-format
+msgctxt "Category"
+msgid "Office"
+msgstr "办公"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:564
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:564
+#, kde-format
+msgctxt "Category"
+msgid "System"
+msgstr "系统"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#, kde-format
+msgctxt "user denotes this as user-scoped flatpak repo"
+msgid "%1 (user)"
+msgstr "%1 (用户)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:811
+#, kde-format
+msgid "Local bundle"
+msgstr "本地包"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:1963
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:852
+#, kde-format
+msgid "Malformed appstream url “%1”"
+msgstr "错误的 AppStream URL“%1”"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2077
+#, kde-format
+msgid "Source “%1” already exists"
+msgstr "来源“%1”已存在"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2094
+#, kde-format
+msgid "Failed to add source “%1”: %2"
+msgstr "无法添加来源“%1”：%2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2221
+#, kde-format
+msgid "There are no Flatpak sources."
+msgstr "没有 Flatpak 来源。"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2225
+#, kde-format
+msgid "Failed to load \"%1\" source"
+msgstr "加载“%1”来源失败"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:370
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>This application comes from \"%1\" (hosted at <link>%2</link>). Other "
+"software in this repository will also be made be available in Wakka when "
+"the application is installed.</para>"
+msgstr ""
+"<para>此应用程序来自“%1”(托管于 <link>%2</link>)。安装此应用程序后，该仓库中"
+"的其他软件也将在 Wakka 中可用。</para>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:468
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:417
+#, kde-format
+msgctxt "@label app size"
+msgid "Unknown"
+msgstr "未知"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:524
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:467
+#: libwakka/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:70
+#, kde-format
+msgid "Failed to start “%1”: %2"
+msgstr "启动“%1”失败：%2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:765
+#, kde-format
+msgid "All Files"
+msgstr "所有文件"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:767
+#, kde-format
+msgid "Home"
+msgstr "主文件夹"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:769
+#, kde-format
+msgid "Downloads"
+msgstr "下载"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:771
+#, kde-format
+msgid "Music"
+msgstr "音乐"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:849
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:458
+#, kde-format
+msgid "%1: %2"
+msgstr "%1：%2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:867
+#, kde-format
+msgid "Network Access"
+msgstr "网络访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:868
+#, kde-format
+msgid "Can access the internet"
+msgstr "允许访问网络"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:877
+#, kde-format
+msgid "Sound system access"
+msgstr "声音系统访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:878
+#, kde-format
+msgid "Can play and record audio"
+msgstr "能够播放和录制音频"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:882
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1026
+#, kde-format
+msgid "Session Bus Access"
+msgstr "会话总线访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:883
+#, kde-format
+msgid ""
+"Can communicate with all other applications and processes run in this user "
+"account"
+msgstr "能够与此用户账户中运行的所有其他应用程序和进程进行通信"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:888
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1038
+#, kde-format
+msgid "System Bus Access"
+msgstr "系统总线访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:889
+#, kde-format
+msgid "Can communicate with all other applications and processes on the system"
+msgstr "能够与系统上的所有其他应用程序和进程进行通信"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:894
+#, kde-format
+msgid "Remote Login Access"
+msgstr "远程登录访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:895
+#, kde-format
+msgid "Can initiate remote login requests using the SSH protocol"
+msgstr "允许使用 SSH 协议启动远程登录请求"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:899
+#, kde-format
+msgid "Smart Card Access"
+msgstr "智能卡访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:900
+#, kde-format
+msgid "Can integrate and communicate with smart cards"
+msgstr "允许集成智能卡功能并与智能卡通信"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:904
+#, kde-format
+msgid "Printer Access"
+msgstr "打印机访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:905
+#, kde-format
+msgid "Can integrate and communicate with printers"
+msgstr "允许与打印机集成和通信"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:909
+#, kde-format
+msgid "GPG Agent"
+msgstr "GPG 代理"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:910
+#, kde-format
+msgid ""
+"Allows access to the GPG cryptography service, generally used for signing "
+"and reading signed documents"
+msgstr "允许访问 GPG 加密服务，通常用于签名和读取已签名文档"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:916
+#, kde-format
+msgid "Bluetooth Access"
+msgstr "蓝牙访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:917
+#, kde-format
+msgid "Can integrate and communicate with Bluetooth devices"
+msgstr "允许与蓝牙设备集成和通信"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:921
+#, kde-format
+msgid "Low-Level System Access"
+msgstr "底层系统访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:922
+#, kde-format
+msgid "Can make low-level system calls (e.g. ptrace)"
+msgstr "允许进行底层系统调用 (例如 ptrace)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:928
+#, kde-format
+msgid "Device Access"
+msgstr "设备访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:929
+#, kde-format
+msgid "Can communicate with and control built-in or connected hardware devices"
+msgstr "允许与内置或外接的硬件设备通信并控制它们"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:933
+#, kde-format
+msgid "Kernel-based Virtual Machine Access"
+msgstr "基于内核的虚拟机访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:934
+#, kde-format
+msgid "Allows running other operating systems as guests in virtual machines"
+msgstr "允许在虚拟机中以访客身份运行其他操作系统"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:961
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:973
+#, kde-format
+msgid "%1 (read-only)"
+msgstr "%1 (只读)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:964
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:976
+#, kde-format
+msgid "%1 (can create files)"
+msgstr "%1 (可创建文件)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:967
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:985
+#, kde-format
+msgid "%1 (read & write) "
+msgstr "%1 (读取和写入) "
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:994
+#, kde-format
+msgid "Home Folder Access"
+msgstr "主文件夹访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:997
+#, kde-format
+msgid ""
+"Can read, write, and create files in the following locations in your home "
+"folder without asking permission first: %1"
+msgstr "允许在您的主文件夹中读取、写入和创建文件，而无需先请求权限：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:999
+#, kde-format
+msgid ""
+"Can read and write files in the following locations in your home folder "
+"without asking permission first: %1"
+msgstr "允许在您的主文件夹中读取和写入以下位置的文件，而无需先请求权限：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1001
+#, kde-format
+msgid ""
+"Can read files in the following locations in your home folder without asking "
+"permission first: %1"
+msgstr "允许在您的主文件夹中读取以下位置的文件，而无需先请求权限：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1003
+#, kde-format
+msgid ""
+"Can access files in the following locations in your home folder without "
+"asking permission first: %1"
+msgstr "允许在您的主文件夹中访问以下位置的文件，而无需先请求权限：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1009
+#, kde-format
+msgid "System Folder Access"
+msgstr "系统文件夹访问"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1011
+#, kde-format
+msgid ""
+"Can read, write, and create system files in the following locations without "
+"asking permission first: %1"
+msgstr "允许在以下位置读取、写入和创建系统文件，而无需先请求权限：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1013
+#, kde-format
+msgid ""
+"Can read and write system files in the following locations without asking "
+"permission first: %1"
+msgstr "允许在以下位置读取和写入系统文件，而无需先请求权限：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1015
+#, kde-format
+msgid ""
+"Can read system files in the following locations without asking permission "
+"first: %1"
+msgstr "允许在以下位置读取系统文件，而无需先请求权限：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1017
+#, kde-format
+msgid ""
+"Can access system files in the following locations without asking permission "
+"first: %1"
+msgstr "允许在以下位置访问系统文件，而无需先请求权限：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1028
+#, kde-format
+msgid ""
+"Can communicate with other applications and processes in the same desktop "
+"session using the following communication protocols: %1"
+msgstr "允许使用以下通信协议在同一桌面会话中与其他应用程序和进程进行通信：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1040
+#, kde-format
+msgid ""
+"Can communicate with all applications and system services using the "
+"following communication protocols: %1"
+msgstr "允许使用以下通信协议与所有应用程序和系统服务进行通信：%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1073
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to move data for <application>%1</application> to the trash: %2"
+msgstr "移动 <application>%1</application> 的数据到回收站失败：%2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1138
+#, kde-format
+msgid "App Verified on %1 as shipped by its author %2"
+msgstr "应用在 %1 上被验证为由其作者 %2 发布"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:98
+#, kde-format
+msgid "Add Flathub"
+msgstr "添加 Flathub"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:99
+#, kde-format
+msgid "Apply Changes"
+msgstr "应用更改"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:103
+#, kde-format
+msgid ""
+"Changes to the priority of Flatpak sources must be applied before they will "
+"take effect."
+msgstr "更改 Flatpak 来源的优先级后必须先应用更改才能生效。"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:107
+#, kde-format
+msgid ""
+"Makes it possible to easily install the applications listed in https://"
+"flathub.org"
+msgstr "轻松安装来自 https://flathub.org 的应用"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#, kde-format
+msgid "Could not add the source %1"
+msgstr "无法添加源 %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#, kde-format
+msgid "Removing “%1”"
+msgstr "正在移除“%1”"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#, kde-format
+msgid ""
+"To remove this repository, the following applications must be uninstalled:"
+"<ul><li>%1</li></ul>"
+msgstr ""
+"要移除此仓库，您必须卸载以下应用：\n"
+"<ul><li>%1</li></ul>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#, kde-format
+msgid "Failed to remove %1 remote repository: %2"
+msgstr "移除 %1 远程仓库失败：%2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#, kde-format
+msgid "Could not find %1"
+msgstr "找不到 %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#, kde-format
+msgid "%1 (user)"
+msgstr "%1 (用户)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#, kde-format
+msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
+msgstr "请输入 Flatpak 仓库 URI (*.flatpakrepo)："
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:35
+#, kde-format
+msgid "Adding remote “%1” in %2 from %3"
+msgstr "在“%2”中添加来自“%3”的远程“%1”"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:338
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Cannot create transaction for “%1”:<nl/>%2<nl/><nl/>Please report this to <a "
+"href='%3'>%3</a>"
+msgstr ""
+"无法为“%1“创建事务：<nl/>%2<nl/><nl/>请报告此问题到 <a href='%3'>%3</a>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:424
+#, kde-format
+msgctxt "fallback error message"
+msgid ""
+"An internal error occurred. Please file a report at https://bugs.kde.org/"
+"enter_bug.cgi?product=Wakka"
+msgstr ""
+"发生内部错误。请在 https://bugs.kde.org/enter_bug.cgi?product=Wakka 网站提"
+"交程序缺陷报告。"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:462
+#, kde-format
+msgctxt "@title"
+msgid "Replacement Available"
+msgstr "有可用的替代软件包"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
+#, kde-kuit-format
+msgctxt ""
+"@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
+"though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace it "
+"with the supported version provided by <resource>%2</resource>?<nl/><nl/"
+">Your settings and data will be automatically transferred to the new "
+"application.<nl/><nl/>If the old application is in your panel or Application "
+"Launcher favorites, you will need to remove it and manually add the new one "
+"there."
+msgstr ""
+"<resource>%1</resource> 已不再获得更新。<nl/><nl/>您想要将它替换为 <resource>"
+"%2</resource>提供的受支持版本吗？<nl/><nl/>您的设置和数据将自动转移到新应用程"
+"序中。<nl/><nl/>如果旧应用程序仍显示在您的面板或应用程序启动器的常用应用中，"
+"您需要将其移除，并手动添加新应用程序。"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:472
+#, kde-format
+msgctxt "@title"
+msgid "Automatic Removal"
+msgstr "自动移除"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
+"given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
+msgstr ""
+"<resource>%1</resource> 已不再获得更新。<nl/><p>原因：<message>%2</message></"
+"p><nl/><p>您想要自动移除它吗？</p>"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid ""
+"This development version of %1 is outdated. Using the stable version is "
+"highly recommended."
+msgstr "%1 的这个开发版本已经过时。强烈建议使用稳定版本。"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:31
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid "A more stable version of %1 is available."
+msgstr "%1 已有更稳定的版本可供升级。"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:50
+#, kde-format
+msgctxt "@action: button %1 is the name of a Flatpak repo"
+msgid "View Stable Version on %1"
+msgstr "查看 %1 上的稳定版本"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:19
+#, kde-format
+msgid "%1 is not installed but it still has user data and settings present."
+msgstr "%1 在本机上没有安装，但它在本机上存有用户数据与设置预设。"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
+#, kde-format
+msgid "Move to Trash"
+msgstr "移动到回收站"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:48
+#, kde-format
+msgid "Clearing settings and user data…"
+msgstr "清除设置和用户数据…"
+
+#: libwakka/backends/FlatpakBackend/qml/PermissionsList.qml:26
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:23
+#, kde-format
+msgctxt "Permission to access system resources and hardware devices"
+msgid "Permissions"
+msgstr "权限"
+
+#: libwakka/backends/FlatpakBackend/qml/PermissionsList.qml:76
+#: libwakka/backends/SnapBackend/qml/PermissionsButton.qml:20
+#, kde-format
+msgid "Configure permissions…"
+msgstr "配置权限…"
+
+#: libwakka/backends/FwupdBackend/FwupdBackend.cpp:492
+#: libwakka/backends/FwupdBackend/FwupdResource.cpp:116
+#, kde-format
+msgid "Firmware Updates"
+msgstr "固件升级"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:38
+#, kde-format
+msgid ""
+"The remote %1 require that you accept their license:\n"
+" %2"
+msgstr ""
+"远程 %1 需要您接受他们的许可证：\n"
+"%2"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:41
+#, kde-format
+msgid "Review EULA"
+msgstr "查看最终用户许可协议"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:137
+#, kde-format
+msgid "Could not enable remote %1: %2"
+msgstr "无法启用远程 %1：%2"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:71
+#, kde-format
+msgid "SteamOS"
+msgstr "SteamOS"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:73
+#, kde-format
+msgid "Holo"
+msgstr "Holo"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:113
+#, kde-format
+msgctxt "%1 is the pretty name of the distro e.g. Holo or SteamOS"
+msgid "Holo: Unable to query atomupd for %1 Updates..."
+msgstr "Holo：无法查询为 %1 个更新查询 atomupd..."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:65
+#, kde-format
+msgid ""
+"Unsupported question:\n"
+"%1"
+msgstr ""
+"不支持的问题：\n"
+"%1"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:217
+#, kde-format
+msgid "Backend %1 took too long to initialize"
+msgstr "后端 %1 初始化时间过长"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:283
+#, kde-format
+msgid "Applications"
+msgstr "应用程序"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Plasma Addons"
+msgstr "Plasma 附加组件"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Application Addons"
+msgstr "应用程序附加组件"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:399
+#, kde-format
+msgid "Network error in backend %1: %2"
+msgstr "%1 后端网络错误：%2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:406
+#, kde-format
+msgid ""
+"Too many requests sent to the server for backend %1. Please try again in a "
+"few minutes."
+msgstr "%1 后端的服务器请求发送过多。请过几分钟之后再试。"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:409
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:415
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:420
+#, kde-format
+msgid "Invalid %1 backend, contact your distributor."
+msgstr "无效的 %1 后端。请联系您的发行版。"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:439
+#, kde-format
+msgid ""
+"Unable to complete the update of %1. You can try and perform this action "
+"through the Get Hot New Stuff dialog, which grants tighter control. The "
+"reported error was:\n"
+"%2"
+msgstr ""
+"无法完成更新 %1。您可以在获取更新对话框重新操作，并进行更详细的设置。错误消息"
+"为：\n"
+"%2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:449
+#, kde-format
+msgid "Could not fetch screenshot for the entry %1 in backend %2"
+msgstr "无法从 %2 后端获取 %1 的屏幕截图"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:453
+#, kde-format
+msgid "Unhandled error in %1 backend. Contact your distributor."
+msgstr "%1 后端出现无法处理的错误。请联系您的发行版。"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:577
+#, kde-format
+msgid "Wrong KNewStuff URI: %1"
+msgstr "错误的 KNewStuff URI：%1"
+
+#: libwakka/backends/KNSBackend/KNSResource.cpp:169
+#, kde-format
+msgctxt "The name of the KDE Store"
+msgid "KDE Store"
+msgstr "KDE 商店"
+
+#: libwakka/backends/KNSBackend/KNSReviews.cpp:146
+#, kde-format
+msgid "Log in information for %1"
+msgstr "%1 的登录信息"
+
+#: libwakka/backends/PackageKitBackend/AppPackageKitResource.cpp:256
+#, kde-format
+msgid "Cannot launch %1"
+msgstr "无法启动 %1"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:575
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:621
+#, kde-format
+msgctxt "Category"
+msgid "Fonts"
+msgstr "字体"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:586
+#, kde-format
+msgctxt "Category"
+msgid "Hardware Drivers"
+msgstr "硬件驱动程序"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:597
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Addons"
+msgstr "Plasma 附加组件"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:609
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Widgets"
+msgstr "Plasma 小部件"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:331
+#, kde-format
+msgid "Please make sure that Appstream is properly set up on your system"
+msgstr "请确保本机系统已正确安装并配置 AppStream"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:367
+#, kde-format
+msgctxt "%1 is the date as formatted by the locale"
+msgid ""
+"Your operating system ended support on %1. Consider upgrading to a supported "
+"version."
+msgstr ""
+"本机安装的操作系统已于 %1 结束支持。请考虑升级到仍受支持的新版操作系统。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:958
+#, kde-format
+msgid "Cannot remove “%1”"
+msgstr "无法移除“%1”"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1042
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid ""
+"<b>%1 is now available.</b>\n"
+"To be able to upgrade to this new version, first apply all available "
+"updates, and then restart the system."
+msgstr ""
+"<b>%1 已经推出，可以升级。</b>\n"
+"如需升级到此新版本，请先安装所有可用更新，然后重新启动您的系统。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1051
+#, kde-format
+msgctxt "@action: button"
+msgid "Upgrade Now"
+msgstr "立即升级"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1073
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid "%1 is now available."
+msgstr "%1 已经推出，可以升级。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1200
+#, kde-format
+msgctxt "@info %2 is the name of the operating system"
+msgid ""
+"The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
+"<link url='%1'>report this issue to %2</link>"
+msgstr ""
+"PackageKit 后台服务意外停止。<nl/></nl/>请将此问题 <link url='%1'>报告给 %2</"
+"link>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:18
+#, kde-format
+msgid "Out of memory"
+msgstr "内存不足"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:20
+#, kde-format
+msgid "No network connection available"
+msgstr "没有可用的网络连接"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:22
+#, kde-format
+msgid "Operation not supported"
+msgstr "不支持此操作"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:25
+#, kde-format
+msgid "Internal error"
+msgstr "内部错误"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:27
+#, kde-format
+msgid "Internal error: %1"
+msgstr "内部错误：%1"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:31
+#, kde-format
+msgid "GPG failure"
+msgstr "GPG 验证失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:33
+#, kde-format
+msgid "PackageID invalid"
+msgstr "PackageID 无效"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:35
+#, kde-format
+msgid "Package not installed"
+msgstr "软件包未安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:37
+#, kde-format
+msgid "Package not found"
+msgstr "软件包未找到"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:39
+#, kde-format
+msgid "Package is already installed"
+msgstr "软件包已安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:41
+#, kde-format
+msgid "Package download failed"
+msgstr "软件包下载失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:43
+#, kde-format
+msgid "Package group not found"
+msgstr "未找到软件包组合"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:45
+#, kde-format
+msgid "Package group list invalid"
+msgstr "软件包组合列表无效"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:47
+#, kde-format
+msgid "Dependency resolution failed"
+msgstr "依赖关系解决失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:49
+#, kde-format
+msgid "Filter invalid"
+msgstr "过滤条件无效"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:51
+#, kde-format
+msgid "Failed while creating a thread"
+msgstr "创建线程失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:53
+#, kde-format
+msgid "Transaction failure"
+msgstr "软件管理事务失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:55
+#, kde-format
+msgid "Transaction canceled"
+msgstr "软件管理事务已取消"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:57
+#, kde-format
+msgid "No Cache available"
+msgstr "没有可用的缓存"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:59
+#, kde-format
+msgid "Cannot find repository"
+msgstr "无法找到软件仓库"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:61
+#, kde-format
+msgid "Cannot remove system package"
+msgstr "无法移除系统软件包"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:63
+#, kde-format
+msgid "The PackageKit daemon has crashed"
+msgstr "PackageKit 守护进程已崩溃"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:65
+#, kde-format
+msgid "Initialization failure"
+msgstr "初始化失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:67
+#, kde-format
+msgid "Failed to finalize transaction"
+msgstr "无法完成软件管理事务"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:69
+#, kde-format
+msgid "Config parsing failed"
+msgstr "解析配置失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:71
+#, kde-format
+msgid "Cannot cancel transaction"
+msgstr "无法取消软件管理事务"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:73
+#, kde-format
+msgid "Cannot obtain lock"
+msgstr "无法进行锁定"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:75
+#, kde-format
+msgid "No packages to update"
+msgstr "没有可更新的软件包"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:77
+#, kde-format
+msgid "Cannot write repo config"
+msgstr "无法写入软件仓库配置"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:79
+#, kde-format
+msgid "Local install failed"
+msgstr "本地安装失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:81
+#, kde-format
+msgid "Bad GPG signature found"
+msgstr "发现错误的 GPG 签名"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:83
+#, kde-format
+msgid "No GPG signature found"
+msgstr "未发现 GPG 签名"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:85
+#, kde-format
+msgid "Cannot install source package"
+msgstr "无法安装源代码包"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:87
+#, kde-format
+msgid "Repo configuration error"
+msgstr "软件仓库配置错误"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:89
+#, kde-format
+msgid "No license agreement"
+msgstr "没有许可证协议"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:91
+#, kde-format
+msgid "File conflicts found"
+msgstr "发现文件冲突"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:93
+#, kde-format
+msgid "Package conflict found"
+msgstr "发现软件包冲突"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:95
+#, kde-format
+msgid "Repo not available"
+msgstr "软件仓库不可用"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:97
+#, kde-format
+msgid "Invalid package file"
+msgstr "软件包文件无效"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:99
+#, kde-format
+msgid "Package install blocked"
+msgstr "软件包安装已被阻止"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:101
+#, kde-format
+msgid "Corrupt package found"
+msgstr "发现损坏软件包"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:103
+#, kde-format
+msgid "All packages already installed"
+msgstr "所有软件包已经安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:105
+#, kde-format
+msgid "File not found"
+msgstr "找不到文件"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:107
+#, kde-format
+msgid "No more mirrors available"
+msgstr "没有其他可用的镜像"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:109
+#, kde-format
+msgid "No distro upgrade data"
+msgstr "没有发行版升级数据"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:111
+#, kde-format
+msgid "Incompatible architecture"
+msgstr "系统架构不兼容"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:113
+#, kde-format
+msgid "No space on device left"
+msgstr "设备存储空间不足"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:115
+#, kde-format
+msgid "A media change is required"
+msgstr "需要更换安装介质"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:117
+#, kde-format
+msgid "You have no authorization to execute this operation"
+msgstr "您没有足够的权限来执行此操作"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:119
+#, kde-format
+msgid "Update not found"
+msgstr "找不到更新"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:121
+#, kde-format
+msgid "Cannot install from unsigned repo"
+msgstr "无法从未签名的软件仓库安装程序"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:123
+#, kde-format
+msgid "Cannot update from unsigned repo"
+msgstr "无法从未签名的软件仓库更新程序"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:125
+#, kde-format
+msgid "Cannot get file list"
+msgstr "无法获取文件列表"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:127
+#, kde-format
+msgid "Cannot get requires"
+msgstr "无法获取依赖信息"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:129
+#, kde-format
+msgid "Cannot disable repository"
+msgstr "无法禁用软件仓库"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:131
+#, kde-format
+msgid "Restricted download detected"
+msgstr "检测到下载受限"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:133
+#, kde-format
+msgid "Package failed to configure"
+msgstr "软件包配置失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:135
+#, kde-format
+msgid "Package failed to build"
+msgstr "软件包构建失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:137
+#, kde-format
+msgid "Package failed to install"
+msgstr "软件包安装失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:139
+#, kde-format
+msgid "Package failed to remove"
+msgstr "软件包移除失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:141
+#, kde-format
+msgid "Update failed due to running process"
+msgstr "更新失败，因为安装进程正在运行"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:143
+#, kde-format
+msgid "The package database changed"
+msgstr "软件包数据库已更改"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:145
+#, kde-format
+msgid "The provided type is not supported"
+msgstr "不支持指定的类型"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:147
+#, kde-format
+msgid "Install root is invalid"
+msgstr "安装根目录无效"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:149
+#, kde-format
+msgctxt ""
+"Failed to sync your Linux distro repositories or other sources of packages"
+msgid "Cannot fetch sources"
+msgstr "无法获取源代码"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:151
+#, kde-format
+msgid "Canceled priority"
+msgstr "已取消的优先级"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:153
+#, kde-format
+msgid "Unfinished transaction"
+msgstr "未完成的软件管理事务"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:155
+#, kde-format
+msgid "Lock required"
+msgstr "需要锁定"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:160
+#, kde-format
+msgid "Unknown error %1."
+msgstr "未知错误 %1。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:169
+#, kde-format
+msgid "“%1” was changed and suggests to be restarted."
+msgstr "“%1”已被更改，建议重新启动。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:171
+#, kde-format
+msgid "A change by “%1” suggests your session to be restarted."
+msgstr "“%1”的更改建议您重新启动会话。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:173
+#, kde-format
+msgid ""
+"“%1” was updated for security reasons, a restart of the session is "
+"recommended."
+msgstr "“%1”已更新以修复安全问题，建议重新启动会话。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:175
+#, kde-format
+msgid ""
+"“%1” was updated for security reasons, a restart of the system is "
+"recommended."
+msgstr "“%1”已更新以修复安全问题，建议重新启动系统。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:180
+#, kde-format
+msgid "A change by “%1” suggests your system to be restarted."
+msgstr "来自“%1”的变更提示您重启系统。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:188
+#, kde-format
+msgid "The application will have to be restarted."
+msgstr "应用程序必须重新启动。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:190
+#, kde-format
+msgid "The session will have to be restarted"
+msgstr "当前会话必须重新启动"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:192
+#, kde-format
+msgid "The system will have to be restarted."
+msgstr "系统将会重启。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:194
+#, kde-format
+msgid "For security, the session will have to be restarted."
+msgstr "出于安全考虑，会话必须重新启动。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:196
+#, kde-format
+msgid "For security, the system will have to be restarted."
+msgstr "出于安全考虑，系统必须重新启动。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:208
+#, kde-format
+msgid "Waiting…"
+msgstr "正在等待…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:210
+#, kde-format
+msgid "Refreshing Cache…"
+msgstr "正在刷新缓存…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:212
+#, kde-format
+msgid "Setup…"
+msgstr "设置…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:214
+#, kde-format
+msgid "Processing…"
+msgstr "正在处理…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:216
+#, kde-format
+msgid "Remove…"
+msgstr "移除…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:218
+#, kde-format
+msgid "Downloading…"
+msgstr "正在下载…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:220
+#, kde-format
+msgid "Installing…"
+msgstr "正在安装…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:222
+#, kde-format
+msgid "Updating…"
+msgstr "正在更新…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:224
+#, kde-format
+msgid "Cleaning up…"
+msgstr "正在清理…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:227
+#, kde-format
+msgid "Resolving dependencies…"
+msgstr "正在解决依赖关系…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:229
+#, kde-format
+msgid "Checking signatures…"
+msgstr "正在检查签名…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:231
+#, kde-format
+msgid "Test committing…"
+msgstr "测试提交…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:233
+#, kde-format
+msgid "Committing…"
+msgstr "正在提交…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:236
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:362
+#, kde-format
+msgid "Finished"
+msgstr "已完成"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:238
+#, kde-format
+msgid "Canceled"
+msgstr "已取消"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:240
+#, kde-format
+msgid "Waiting for lock…"
+msgstr "正在等待锁定…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:242
+#, kde-format
+msgid "Waiting for authorization…"
+msgstr "正在等待身份验证…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:247
+#, kde-format
+msgid "Copying files…"
+msgstr "正在复制文件…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:250
+#, kde-format
+msgid "Unknown Status"
+msgstr "未知状态"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:258
+#, kde-format
+msgid "We are waiting for something."
+msgstr "程序正在等待处理。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:260
+#, kde-format
+msgid "Setting up transaction…"
+msgstr "正在准备软件管理事务…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:262
+#, kde-format
+msgid "The transaction is currently working…"
+msgstr "软件管理事务正在进行…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:264
+#, kde-format
+msgid "The transaction is currently removing packages…"
+msgstr "软件管理事务正在移除软件包…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:266
+#, kde-format
+msgid "The transaction is currently downloading packages…"
+msgstr "软件管理事务正在下载软件包…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:268
+#, kde-format
+msgid "The transactions is currently installing packages…"
+msgstr "软件管理事务正在安装软件包…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:270
+#, kde-format
+msgid "The transaction is currently updating packages…"
+msgstr "软件管理事务正在更新软件包…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:272
+#, kde-format
+msgid "The transaction is currently cleaning up…"
+msgstr "软件管理事务正在清理…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:275
+#, kde-format
+msgid ""
+"The transaction is currently resolving the dependencies of the packages it "
+"will install…"
+msgstr "软件管理事务正在处理将要安装软件包的依赖关系…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:277
+#, kde-format
+msgid "The transaction is currently checking the signatures of the packages…"
+msgstr "软件管理事务正在校验软件包的签名…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:279
+#, kde-format
+msgid ""
+"The transaction is currently testing the commit of this set of packages…"
+msgstr "软件管理事务正在测试软件包的提交…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:281
+#, kde-format
+msgid "The transaction is currently committing its set of packages…"
+msgstr "软件管理事务正在提交软件包…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:284
+#, kde-format
+msgid "The transaction has finished!"
+msgstr "软件管理事务已完成"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:286
+#, kde-format
+msgid "The transaction was canceled"
+msgstr "软件管理事务已取消"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:288
+#, kde-format
+msgid "The transaction is currently waiting for the lock…"
+msgstr "软件管理事务正在等待锁定…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:290
+#, kde-format
+msgid "Waiting for the user to authorize the transaction…"
+msgstr "正在等待用户对软件管理事务进行授权…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:295
+#, kde-format
+msgid "The transaction is currently copying files…"
+msgstr "软件管理事务正在复制文件…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:297
+#, kde-format
+msgid "Currently refreshing the repository cache…"
+msgstr "正在更新软件仓库缓存…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:302
+#, kde-format
+msgid "Unknown status %1."
+msgstr "未知状态 %1。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:313
+#, kde-format
+msgctxt "update state"
+msgid "Stable"
+msgstr "稳定"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:315
+#, kde-format
+msgctxt "update state"
+msgid "Unstable"
+msgstr "非稳定"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:317
+#, kde-format
+msgctxt "update state"
+msgid "Testing"
+msgstr "测试"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:328
+#: libwakka/resources/AbstractResource.cpp:117
+#, kde-format
+msgid "Installed"
+msgstr "已安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:330
+#, kde-format
+msgid "Not Installed"
+msgstr "未安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:332
+#, kde-format
+msgid "Low"
+msgstr "低"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:334
+#, kde-format
+msgid "Enhancement"
+msgstr "增强"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:336
+#, kde-format
+msgid "Normal"
+msgstr "一般"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:338
+#, kde-format
+msgid "Bugfix"
+msgstr "错误修正"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:340
+#, kde-format
+msgid "Important"
+msgstr "重要"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:342
+#, kde-format
+msgid "Security"
+msgstr "安全"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:344
+#, kde-format
+msgid "Blocked"
+msgstr "已阻止"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:346
+#, kde-format
+msgid "Downloading"
+msgstr "正在下载"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:348
+#, kde-format
+msgid "Updating"
+msgstr "正在更新"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:350
+#, kde-format
+msgid "Installing"
+msgstr "正在安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:352
+#, kde-format
+msgid "Removing"
+msgstr "正在移除"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:354
+#, kde-format
+msgid "Cleanup"
+msgstr "清理"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:356
+#, kde-format
+msgid "Obsoleting"
+msgstr "废弃"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:358
+#, kde-format
+msgid "Collection Installed"
+msgstr "软件集合已安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:360
+#, kde-format
+msgid "Collection Available"
+msgstr "软件集合可用"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:364
+#, kde-format
+msgid "Reinstalling"
+msgstr "正在重新安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:366
+#, kde-format
+msgid "Downgrading"
+msgstr "正在降级"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:368
+#, kde-format
+msgid "Preparing"
+msgstr "正在准备"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:370
+#, kde-format
+msgid "Decompressing"
+msgstr "正在解压"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:372
+#, kde-format
+msgid "Untrusted"
+msgstr "不信任"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:374
+#, kde-format
+msgid "Trusted"
+msgstr "已信任"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:376
+#, kde-format
+msgid "Unavailable"
+msgstr "不可用"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:380
+#, kde-format
+msgid "Critical"
+msgstr "紧急"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:382
+#, kde-format
+msgid "Install"
+msgstr "安装"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:384
+#, kde-format
+msgid "Remove"
+msgstr "移除"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:386
+#, kde-format
+msgid "Obsolete"
+msgstr "已过期"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:388
+#, kde-format
+msgid "Downgrade"
+msgstr "降级"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:133
+#, kde-format
+msgid "Failed Offline Update"
+msgstr "离线更新失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:134
+#, kde-format
+msgid ""
+"Failed to update %1 package\n"
+"%2"
+msgid_plural ""
+"Failed to update %1 packages\n"
+"%2"
+msgstr[0] ""
+"%1 个软件包更新失败\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:137
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Wakka"
+msgstr "打开 Wakka"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:142
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair System"
+msgstr "修复系统"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:147
+#, kde-format
+msgid "Repairing failed offline update"
+msgstr "正在修复失败的离线更新"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:154
+#, kde-format
+msgid "Repair Failed"
+msgstr "修复失败"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:156
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is an error message and %3 is the name of the operating system"
+msgid "%1<nl/>Please <link url='%2'>report this error to %3</link>."
+msgstr "%1<nl/>请将此错误 <link url='%2'>报告给 %3</link>。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:169
+#, kde-format
+msgid "Repaired Successfully"
+msgstr "修复成功"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:184
+#, kde-format
+msgid "Offline Updates"
+msgstr "离线更新"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:185
+#, kde-format
+msgid "Successfully updated %1 package"
+msgid_plural "Successfully updated %1 packages"
+msgstr[0] "成功更新了 %1 个软件包"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:192
+#, kde-format
+msgid "Unknown Source"
+msgstr "未知来源"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:340
+#, kde-format
+msgctxt "package-name (version)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:343
+#, kde-format
+msgctxt "comma separating package names"
+msgid ", "
+msgstr "，"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:358
+#, kde-format
+msgid "Software verified by %1"
+msgstr "由 %1 验证的软件"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:413
+#, kde-format
+msgid "Obsoletes:"
+msgstr "已废弃："
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:414
+#, kde-format
+msgid "Release Notes:"
+msgstr "发行说明："
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:415
+#, kde-format
+msgid "Update State:"
+msgstr "更新状态："
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:416
+#, kde-format
+msgid "Restart:"
+msgstr "重新启动："
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:419
+#, kde-format
+msgid "Vendor:"
+msgstr "发行者："
+
+#: libwakka/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:105
+#, kde-format
+msgid "Repository URL:"
+msgstr "仓库 URL："
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:98
+#, kde-format
+msgctxt "distro upgrade: name version"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:100
+#, kde-format
+msgid "System upgrade"
+msgstr "系统升级"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:191
+#, kde-format
+msgid "1 package will be upgraded"
+msgid_plural "%1 packages will be upgraded"
+msgstr[0] "将要升级 %1 个软件包"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:203
+#, kde-format
+msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
+msgstr "<h3>%1</h3>升级到新版本 %2<br/>没有提供发行说明"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:205
+#, kde-format
+msgid ""
+"<h3>%1</h3>Upgrade to new version %2<br/>Release notes:<blockquote>%3</"
+"blockquote>"
+msgstr "<h3>%1</h3>升级到新版本 %2<br/>发行说明：<blockquote>%3</blockquote>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:231
+#, kde-format
+msgid "Present"
+msgstr "当前"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:235
+#, kde-format
+msgid "Future"
+msgstr "今后"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:381
+#, kde-format
+msgctxt "@info:status %1 is a formatted disk space string e.g. '240 MiB'"
+msgid "Not enough space to perform the update; only %1 of space are available."
+msgstr "没有足够的空间进行更新；只有 %1 可用空间。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:603
+#, kde-format
+msgid ""
+"This update cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"此更新无法完成，因为它会移除对系统运行至关重要的下列软件：<nl/><ul><li>%1</"
+"li></ul><nl/>如果您认为这是一个错误，请将它作为一个程序缺陷报告给发行版的打包"
+"人员。"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:610
+#, kde-format
+msgid "Confirm Changes"
+msgstr "确认更改"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:611
+#, kde-format
+msgid ""
+"The following packages will be removed by the update:<ul><li>%1</li></ul><br/"
+">in order to install:<ul><li>%2</li></ul>"
+msgstr ""
+"更新将删除以下软件包：<ul><li>%1</li></ul><br/>以安装：<ul><li>%2</li></ul>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:737
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1:<nl/><nl/>%2"
+msgstr "%1:<nl/><nl/>%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:745
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:328
+#, kde-format
+msgid ""
+"Media Change of type “%1” is requested.\n"
+"%2"
+msgstr ""
+"需要更换类型“%1”的安装介质。\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:778
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:305
+#, kde-format
+msgid "Accept EULA"
+msgstr "接受最终用户许可协议"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:779
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:306
+#, kde-format
+msgid ""
+"The package %1 and its vendor %2 require that you accept their license:\n"
+" %3"
+msgstr ""
+"软件包 %1 和它的发行者 %2 要求您必须接受他们的许可证：\n"
+" %3"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:929
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:345
+#, kde-format
+msgid "Missing signature for %1 in %2"
+msgstr "缺少 %2 中 %1 的签名"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:930
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:346
+#, kde-format
+msgid ""
+"Do you trust the following key?\n"
+"\n"
+"Url: %1\n"
+"User: %2\n"
+"Key: %3\n"
+"Fingerprint: %4\n"
+"Timestamp: %4\n"
+msgstr ""
+"您信任以下密钥吗？\n"
+"\n"
+"URL：%1\n"
+"用户：%2\n"
+"密钥：%3\n"
+"指纹：%4\n"
+"时间戳：%4\n"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:202
+#, kde-format
+msgid ""
+"This action cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"此操作无法完成，因为它会移除对系统运行至关重要的下列软件：<nl/><ul><li>%1</"
+"li></ul><nl/>如果您认为这是一个错误，请将它作为一个程序缺陷报告给发行版的打包"
+"人员。"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:215
+#, kde-format
+msgid "Confirm package removal"
+msgstr "确认移除软件包"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:216
+#, kde-format
+msgid ""
+"This action will also remove the following package:\n"
+"%2"
+msgid_plural ""
+"This action will also remove the following packages:\n"
+"%2"
+msgstr[0] ""
+"此操作还将移除以下软件包：\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/qml/DependenciesButton.qml:33
+#, kde-format
+msgid "Show Dependencies…"
+msgstr "显示依赖关系…"
+
+#: libwakka/backends/PackageKitBackend/qml/DependenciesButton.qml:43
+#, kde-format
+msgid "Dependencies for package: %1"
+msgstr "%1 软件包的依赖关系"
+
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:31
+#, kde-format
+msgid "Full Access"
+msgstr "完全访问"
+
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:32
+#, kde-format
+msgid "Can access everything on the system"
+msgstr "允许访问系统中的所有内容"
+
+#: libwakka/backends/RpmOstreeBackend/rpm-ostree-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Operating System"
+msgstr "操作系统"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:172
+#, kde-format
+msgid ""
+"rpm-ostree backend: Multiple booted deployments found. Please file a bug."
+msgstr "rpm-ostree 后端程序：发现多个已启动的部署。请报告此程序缺陷。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:184
+#, kde-format
+msgid "rpm-ostree backend: No booted deployment found. Please file a bug."
+msgstr "rpm-ostree 后端程序：没有发现已启动的部署。请报告此程序缺陷。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
+#, kde-format
+msgctxt "@action: button"
+msgid "Begin Upgrade…"
+msgstr "开始升级…"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:518
+#, kde-format
+msgid "You have pending updates for the current version. Proceeding anyway."
+msgstr "当前版本有待处理的更新。将无视它们继续进行操作。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:521
+#, kde-format
+msgid "Please update to the latest version before rebasing to a major version"
+msgstr "在重新定位到一个主要版本之前，请更新到最新版本"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:529
+#, kde-format
+msgid "Missing remote ref for rebase operation. Please file a bug."
+msgstr "缺少重新定位操作所需的远程参考源。请提交一个程序缺陷报告。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:547
+#, kde-format
+msgid "Operating System"
+msgstr "操作系统"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:299
+#, kde-format
+msgid "GPL and other licenses"
+msgstr "GPL 和其他许可证"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:309
+#, kde-format
+msgid "Additional packages: "
+msgstr "额外软件包："
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:316
+#, kde-format
+msgid "Additional modules: "
+msgstr "额外模块："
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:323
+#, kde-format
+msgid "Local packages: "
+msgstr "本地软件包："
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:330
+#, kde-format
+msgid "Replaced packages:"
+msgstr "已替换软件包："
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:337
+#, kde-format
+msgid "Removed packages:"
+msgstr "已移除软件包："
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:344
+#, kde-format
+msgctxt "@label OS updater message"
+msgid ""
+"<br/>This version is pinned and won’t be automatically removed on updates."
+msgstr "<br/>此版本已被固定，不会在更新时被自动移除。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:358
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:371
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:389
+#, kde-format
+msgctxt "@label OS vendor"
+msgid "Fedora Project"
+msgstr "Fedora 项目"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:398
+#, kde-format
+msgid "Currently booted version (pinned)"
+msgstr "当前的已启动版本 (已固定)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:400
+#, kde-format
+msgid "Currently booted version"
+msgstr "当前的已启动版本"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:403
+#, kde-format
+msgid "Version that will be used after reboot"
+msgstr "重启后将使用的版本"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:405
+#, kde-format
+msgid "Fallback version (pinned)"
+msgstr "备用版本 (已固定)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:407
+#, kde-format
+msgid "Fallback version"
+msgstr "备用版本"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:36
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: No DBus interface provided. Please file a bug."
+msgstr "rpm-ostree 后端程序：错误：没有提供 DBus 接口。请报告此程序缺陷。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:56
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Can not start a transaction for resource with an "
+"invalid format. Please file a bug."
+msgstr ""
+"rpm-ostree 后端程序：错误：无法为格式无效的资源启动软件部署。请报告此程序缺"
+"陷。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:76
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Can not rebase to an empty ref. Please file a bug."
+msgstr ""
+"rpm-ostree 后端程序：错误：无法基于空引用进行 rebase。请报告此程序缺陷。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:94
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Unknown operation requested. Please file a bug."
+msgstr "rpm-ostree 后端程序：错误：请求的操作未知。请报告此程序缺陷。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:156
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:179
+#, kde-format
+msgid ""
+"rpm-ostree transaction failed with:\n"
+"%1"
+msgstr ""
+"rpm-ostree 软件管理事务失败：\n"
+"%1"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:240
+#, kde-format
+msgid "rpm-ostree backend: Error: Unknown resource format. Please file a bug."
+msgstr "rpm-ostree 后端程序：错误：未知资源格式。请报告此程序缺陷。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:362
+#, kde-format
+msgid ""
+"Cancelling rpm-ostree transaction. This may take some time. Please wait."
+msgstr "正在取消 rpm-ostree 的软件管理事务。这可能需要一些时间。请稍候。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:391
+#, kde-format
+msgid "Checking for a system update"
+msgstr "正在检查系统更新"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:394
+#, kde-format
+msgid ""
+"Downloading system update. Please be patient as progress is not reported."
+msgstr "正在下载系统更新。请耐心等待，因为系统不会报告更新的进度。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:397
+#, kde-format
+msgid "Updating the system. Please be patient as progress is not reported."
+msgstr "正在更新系统。请耐心等待，因为系统不会报告更新的进度。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:400
+#, kde-format
+msgid ""
+"Updating to the next major version. Please be patient as progress is not "
+"reported."
+msgstr ""
+"正在升级到系统的下一个主要版本。请耐心等待，因为系统不会报告更新的进度。"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:403
+#, kde-format
+msgid "Operation in progress (started outside of Wakka)"
+msgstr "操作正在进行中 (在 Wakka 外部启动)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:409
+#, kde-format
+msgid "Unknown transaction type"
+msgstr "未知的软件管理事务类型"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:22
+#, kde-format
+msgid "Channel: %1"
+msgstr "频道：%1"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:31
+#, kde-format
+msgid "Channels for %1"
+msgstr "%1 的频道"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:45
+#: libwakka/backends/SnapBackend/SnapResource.cpp:384
+#, kde-format
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:57
+#, kde-format
+msgid "Switch"
+msgstr "切换"
+
+#: libwakka/backends/SnapBackend/qml/PermissionsButton.qml:28
+#, kde-format
+msgid "Permissions for %1"
+msgstr "%1 的权限"
+
+#: libwakka/backends/SnapBackend/SnapBackend.cpp:42
+#, kde-format
+msgid "Snap"
+msgstr "Snap"
+
+#: libwakka/backends/SnapBackend/SnapResource.cpp:579
+#, kde-format
+msgid "Verified Publisher on snapcraft.io"
+msgstr "snapcraft.io 的验证发布者"
+
+#: libwakka/backends/SnapBackend/SnapResource.cpp:581
+#, kde-format
+msgid "Starred Publisher on snapcraft.io"
+msgstr "snapcraft.io 的星标发布者"
+
+#: libwakka/backends/SnapBackend/SnapTransaction.cpp:57
+#, kde-format
+msgid ""
+"This Snap application is not compatible with security sandboxing and will "
+"have full access to this system. Install it anyway?"
+msgstr ""
+"此 Snap 应用程序不兼容安全沙箱，它将获取此系统的完整访问权限。仍然要安装它"
+"吗？"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:149
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2"
+msgstr "获取“%1”的 appstream 数据失败。<nl/><nl/>错误消息：%2"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:154
+#, kde-format
+msgctxt "@info:status"
+msgid "No appstream URLs found for target “%1”"
+msgstr "没有找到目标“%1”的 appstream URL"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:165
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Failed to fetch the updates from <a href='%1'>%1</a>.<nl/><nl/>Error "
+"message: %2"
+msgstr "获取来自 <a href='%1'>%1</a> 的更新失败。<nl/><nl/>错误消息：%2"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:178
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to parse update metadata.<nl/><nl/>Error message: %1"
+msgstr "解析更新元数据失败。<nl/><nl/>错误消息：%1"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:187
+#, kde-format
+msgctxt "@info:status"
+msgid "No components found in appstream metadata for target “%1”"
+msgstr "没有在“%1”的 appstream 元数据中找到组件"
+
+#: libwakka/WakkaBackendsFactory.cpp:128
+#, kde-format
+msgid ""
+"List all the backends we’ll want to have loaded, separated by comma “,”."
+msgstr "列出所有需要加载的后端程序，以半角逗号“,”分隔。"
+
+#: libwakka/resources/AbstractResource.cpp:113
+#, kde-format
+msgid "Broken"
+msgstr "已损坏"
+
+#: libwakka/resources/AbstractResource.cpp:115
+#, kde-format
+msgid "Available"
+msgstr "可用"
+
+#: libwakka/resources/AbstractResource.cpp:119
+#, kde-format
+msgid "Upgradeable"
+msgstr "可升级"
+
+#: libwakka/resources/AbstractResource.cpp:259
+#, kde-format
+msgid "Launch"
+msgstr "启动"
+
+#: libwakka/resources/AbstractResource.cpp:270
+#, kde-format
+msgctxt ""
+"@info 'Refresh' is used as a noun here. An app or runtime got updated "
+"without changing the user-facing version number %1"
+msgid "Refresh of version %1"
+msgstr "%1 的更新版本"
+
+#: libwakka/resources/AbstractResource.cpp:280
+#, kde-format
+msgctxt "Do not translate or alter \\u009C"
+msgid "%1 → %2%1 → %2%2"
+msgstr "%1 → %2%1 → %2%2"
+
+#: libwakka/resources/AbstractResourcesBackend.cpp:160
+#, kde-format
+msgid "Please verify Internet connectivity"
+msgstr "请检查网络连接"
+
+#: libwakka/resources/ResourcesModel.cpp:104
+#, kde-format
+msgid "Refresh"
+msgstr "刷新"
+
+#: libwakka/resources/ResourcesModel.cpp:392
+#, kde-format
+msgctxt "@info:status %1 is the name of a source of updates"
+msgid "Refreshing %1"
+msgstr "正在刷新 %1"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:561
+#, kde-format
+msgctxt "@label"
+msgid "Applications"
+msgstr "应用程序"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:563
+#, kde-format
+msgctxt "@label"
+msgid "Addons"
+msgstr "附加组件"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:565
+#, kde-format
+msgctxt "@label"
+msgid "Application Support"
+msgstr "应用程序支持"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:567
+#, kde-format
+msgctxt "@label"
+msgid "System"
+msgstr "系统"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:809
+#, kde-format
+msgctxt "an approximation number, like 3000+"
+msgid "%1+"
+msgstr "%1+"
+
+#: libwakka/resources/ResourcesUpdatesModel.cpp:111
+#, kde-format
+msgid "Updates"
+msgstr "更新"
+
+#: libwakka/Transaction/Transaction.cpp:126
+#, kde-format
+msgctxt "@label Download rate"
+msgid "%1/s"
+msgstr "%1/s"
+
+#: libwakka/Transaction/TransactionModel.cpp:79
+#, kde-format
+msgctxt "@info:status"
+msgid "Waiting"
+msgstr "正在等待"
+
+#: libwakka/Transaction/TransactionModel.cpp:81
+#, kde-format
+msgctxt "@info:status"
+msgid "Downloading"
+msgstr "正在下载"
+
+#: libwakka/Transaction/TransactionModel.cpp:85
+#, kde-format
+msgctxt "@info:status"
+msgid "Installing"
+msgstr "正在安装"
+
+#: libwakka/Transaction/TransactionModel.cpp:87
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing"
+msgstr "正在移除"
+
+#: libwakka/Transaction/TransactionModel.cpp:89
+#, kde-format
+msgctxt "@info:status"
+msgid "Changing Addons"
+msgstr "更改附加组件"
+
+#: libwakka/Transaction/TransactionModel.cpp:93
+#, kde-format
+msgctxt "@info:status"
+msgid "Done"
+msgstr "完成"
+
+#: libwakka/Transaction/TransactionModel.cpp:95
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed"
+msgstr "已失败"
+
+#: libwakka/Transaction/TransactionModel.cpp:97
+#, kde-format
+msgctxt "@info:status"
+msgid "Cancelled"
+msgstr "已取消"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:138
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Applications"
+msgstr "应用程序"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:139
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Application Support"
+msgstr "应用程序支持"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:140
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "System Software"
+msgstr "系统软件"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:141
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Addons"
+msgstr "插件"

@@ -1,0 +1,3547 @@
+# Uyghur translation for libmuon.
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sahran <sahran.ug@gmail.com>, 2011.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libmuon\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-25 03:27+0000\n"
+"PO-Revision-Date: 2026-05-29 17:22-0400\n"
+"Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
+"Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
+"Language: ug\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.9\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "ئابدۇقادىر ئابلىز، غەيرەت كەنجى"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "sahranbay@gmail.com, gheyret@gmail.com"
+
+#: libwakka/appstream/AppStreamUtils.cpp:115
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:326
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
+#: libwakka/UpdateModel/UpdateModel.cpp:124
+#: libwakka/UpdateModel/UpdateModel.cpp:393
+#, kde-format
+msgid "Unknown"
+msgstr "يوچۇن"
+
+#: libwakka/appstream/AppStreamUtils.cpp:117
+#, kde-format
+msgid "Proprietary"
+msgstr "مەخسۇس ئىجازەتلىك"
+
+#: libwakka/appstream/AppStreamUtils.cpp:121
+#, kde-format
+msgid "Public Domain"
+msgstr "ئاممىۋى دائىرە"
+
+#: libwakka/appstream/OdrsReviewsBackend.cpp:206
+#, kde-format
+msgid "Error while submitting usefulness: %1"
+msgstr "ئىشلىتىلىشچانلىقىنى تاپشۇرۇۋاتقاندا خاتالىق كۆرۈلدى: %1"
+
+#: libwakka/appstream/OdrsReviewsJob.cpp:38
+#, kde-format
+msgid "Error while submitting review: %1"
+msgstr "تەكشۈرۈشنى تاپشۇرۇۋاتقاندا خاتالىق كۆرۈلدى: %1"
+
+#: libwakka/appstream/OdrsReviewsJob.cpp:68
+#, kde-format
+msgid "Technical error message: %1"
+msgstr "تېخنىكىلىق خاتالىق ئۇچۇرى: %1"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
+#, kde-format
+msgid "Package management"
+msgstr "بوغچا باشقۇرغۇچ"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
+#, kde-format
+msgid "Loading, please wait..."
+msgstr "يۈكلەۋاتىدۇ، سەل كۈتۈڭ…"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
+#, kde-format
+msgctxt "Root category name"
+msgid "Alpine Linux packages"
+msgstr "Alpine Linux بوغچىسى"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
+#, kde-format
+msgctxt "Backend plugin display name"
+msgid "Alpine APK"
+msgstr "Alpine APK"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:272
+#, kde-format
+msgid "Authorization denied"
+msgstr "دەلىللەش رەت قىلىندى"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
+#, kde-format
+msgid "Error: "
+msgstr "خاتالىق: "
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
+#, kde-format
+msgctxt "Adding repo"
+msgid ""
+"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+"alpine/edge/testing/"
+msgstr ""
+"Alpine خەزىنە تور ئادرېسى كىرگۈزۈلىدۇ، مەسىلەن، http://dl-cdn.alpinelinux."
+"org/alpine/edge/testing/"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
+#, kde-format
+msgid "Error: Authorization denied"
+msgstr "خاتالىق: دەلىللەش رەت قىلىندى"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:283
+#, kde-format
+msgid "Error"
+msgstr "خاتالىق"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
+#, kde-format
+msgid "Failed to open APK database!"
+msgstr "APK سانداننى ئاچالمىدى!"
+
+#: libwakka/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
+#, kde-format
+msgid "Failed to get a list of packages to upgrade!"
+msgstr "يۈكسەلدۈرىدىغان بوغچا تىزىمىغا ئېرىشەلمىدى!"
+
+#: libwakka/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
+#, kde-format
+msgctxt "@info"
+msgid "This is a preview of an AppStream file"
+msgstr ""
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Dummy Category"
+msgstr "مەۋھۇم سەھىپە"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:11
+#, kde-format
+msgctxt "Category"
+msgid "dummy"
+msgstr "مەۋھۇم"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:18
+#, kde-format
+msgctxt "Category"
+msgid "dummy addons"
+msgstr "مەۋھۇم قوشۇلما"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:26
+#, kde-format
+msgctxt "Category"
+msgid "dummy 1"
+msgstr "1-مەۋھۇم"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:33
+#, kde-format
+msgctxt "Category"
+msgid "dummy with stuff"
+msgstr "مەزمۇنى بار مەۋھۇم"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:40
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:55
+#, kde-format
+msgctxt "Category"
+msgid "dummy 2.1"
+msgstr "مەۋھۇم 2.1"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:48
+#, kde-format
+msgctxt "Category"
+msgid "dummy with quite some stuff"
+msgstr "كۆپرەك مەزمۇنى بار مەۋھۇم"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:64
+#, kde-format
+msgctxt "Category"
+msgid "dummy 3"
+msgstr "3-مەۋھۇم"
+
+#: libwakka/backends/DummyBackend/dummy-backend-categories.xml:74
+#, kde-format
+msgctxt "Category"
+msgid "dummy 4"
+msgstr "4-مەۋھۇم"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:5
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:5
+#, kde-format
+msgctxt "Category"
+msgid "All Applications"
+msgstr "بارلىق پىروگرامما"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:29
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:29
+#, kde-format
+msgctxt "Category"
+msgid "Utilities"
+msgstr "قورال"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:40
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:40
+#, kde-format
+msgctxt "Category"
+msgid "Accessibility"
+msgstr "قولايلىق"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:51
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:51
+#, kde-format
+msgctxt "Category"
+msgid "Development"
+msgstr "ئىجادىيەت"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:60
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:60
+#, kde-format
+msgctxt "Category"
+msgid "Debugging"
+msgstr "سازلاش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:70
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:70
+#, kde-format
+msgctxt "Category"
+msgid "Graphic Interface Design"
+msgstr "گىرافىكىلىق ئارايۈز لايىھەسى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:80
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:80
+#, kde-format
+msgctxt "Category"
+msgid "IDEs"
+msgstr "يۈرۈشلەشتۈرۈلگەن ئىجادىيەت مۇھىتى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:89
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:89
+#, kde-format
+msgctxt "Category"
+msgid "Localization"
+msgstr "يەرلىكلەشتۈرۈش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:99
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:99
+#, kde-format
+msgctxt "Category"
+msgid "Profiling"
+msgstr "ئۈنۈم تەھلىلى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:108
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:108
+#, kde-format
+msgctxt "Category"
+msgid "Web Development"
+msgstr "تور بېكەت ئىجادىيىتى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:121
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:120
+#, kde-format
+msgctxt "Category"
+msgid "Education"
+msgstr "مائارىپ"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:131
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:130
+#, kde-format
+msgctxt "Category"
+msgid "Science & Math"
+msgstr "پەن ۋە ماتېماتىكا"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:140
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:139
+#, kde-format
+msgctxt "Category"
+msgid "Astronomy"
+msgstr "ئاسترونومىيە"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:149
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:148
+#, kde-format
+msgctxt "Category"
+msgid "Biology"
+msgstr "بىيولوگىيە"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:157
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:156
+#, kde-format
+msgctxt "Category"
+msgid "Chemistry"
+msgstr "خىمىيە"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:166
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:165
+#, kde-format
+msgctxt "Category"
+msgid "Computer Science and Robotics"
+msgstr "كومپيۇتېر ئىلمى ۋە ماشىنا ئادەم"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:177
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:176
+#, kde-format
+msgctxt "Category"
+msgid "Electronics"
+msgstr "ئېلېكتىرون ئىلمى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:186
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:185
+#, kde-format
+msgctxt "Category"
+msgid "Engineering"
+msgstr "ئىنژېنېرلىق ئىلمى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:195
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:194
+#, kde-format
+msgctxt "Category"
+msgid "Geography"
+msgstr "جۇغراپىيە"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:204
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:203
+#, kde-format
+msgctxt "Category"
+msgid "Geology"
+msgstr "گېئولوگىيە"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:213
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:212
+#, kde-format
+msgctxt "Category"
+msgid "Mathematics"
+msgstr "ماتېماتىكا"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:224
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:223
+#, kde-format
+msgctxt "Category"
+msgid "Physics"
+msgstr "فىزىكا"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:235
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:234
+#, kde-format
+msgctxt "Category"
+msgid "Games"
+msgstr "ئويۇن"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:244
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:243
+#, kde-format
+msgctxt "Category"
+msgid "Arcade"
+msgstr "كوچا ئويۇنى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:253
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:252
+#, kde-format
+msgctxt "Category"
+msgid "Board Games"
+msgstr "تاختاي ئويۇنى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:262
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:261
+#, kde-format
+msgctxt "Category"
+msgid "Card Games"
+msgstr "قارتا ئويۇنى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:271
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:270
+#, kde-format
+msgctxt "Category"
+msgid "Puzzles"
+msgstr "رەسىم جىپسىلاش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:280
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:279
+#, kde-format
+msgctxt "Category"
+msgid "Role Playing"
+msgstr "رول ئېلىش ئويۇنى"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:289
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:288
+#, kde-format
+msgctxt "Category"
+msgid "Simulation"
+msgstr "تەقلىدلەش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:298
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:297
+#, kde-format
+msgctxt "Category"
+msgid "Strategy"
+msgstr "تەدبىر"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:307
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:306
+#, kde-format
+msgctxt "Category"
+msgid "Sports"
+msgstr "تەنتەربىيە"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:316
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:315
+#, kde-format
+msgctxt "Category"
+msgid "Action"
+msgstr "مەشغۇلات"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:325
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:324
+#, kde-format
+msgctxt "Category"
+msgid "Emulators"
+msgstr "تەقلىدلەشتۈرگۈچ"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:334
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:333
+#, kde-format
+msgctxt "Category"
+msgid "Launchers"
+msgstr "قوزغاتقۇچ"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:343
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:342
+#, kde-format
+msgctxt "Category"
+msgid "Tools"
+msgstr "قورال"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:355
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:355
+#, kde-format
+msgctxt "Category"
+msgid "Graphics"
+msgstr "گىرافىك"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:363
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:363
+#, kde-format
+msgctxt "Category"
+msgid "3D"
+msgstr "3D"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:372
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:372
+#, kde-format
+msgctxt "Category"
+msgid "Drawing"
+msgstr "سىزمىچىلىق"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:384
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:384
+#, kde-format
+msgctxt "Category"
+msgid "Painting and Editing"
+msgstr "سىزىش ۋە تەھرىرلەش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:397
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:397
+#, kde-format
+msgctxt "Category"
+msgid "Photography"
+msgstr "سۈرەتچىلىك"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:406
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:406
+#, kde-format
+msgctxt "Category"
+msgid "Publishing"
+msgstr "تارقىتىش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:415
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:415
+#, kde-format
+msgctxt "Category"
+msgid "Scanning and OCR"
+msgstr "تاراش ۋە ئوپتىكىلىق ھەرپ تونۇش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:425
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:425
+#, kde-format
+msgctxt "Category"
+msgid "Viewers"
+msgstr "كۆرگۈچ"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:437
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:437
+#, kde-format
+msgctxt "Category"
+msgid "Internet"
+msgstr "ئىنتېرنېت"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:445
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:445
+#, kde-format
+msgctxt "Category"
+msgid "Chat"
+msgstr "سۆھبەت"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:455
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:455
+#, kde-format
+msgctxt "Category"
+msgid "File Sharing"
+msgstr "ھۆججەت ھەمبەھىرلەش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:464
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:464
+#, kde-format
+msgctxt "Category"
+msgid "Mail"
+msgstr "خەت"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:473
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:473
+#, kde-format
+msgctxt "Category"
+msgid "Web Browsers"
+msgstr "توركۆرگۈ"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:485
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:485
+#, kde-format
+msgctxt "Category"
+msgid "Multimedia"
+msgstr "كۆپ ۋاسىتە"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:494
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:494
+#, kde-format
+msgctxt "Category"
+msgid "Audio and Video Editors"
+msgstr "ئۈن ۋە سىن تەھرىرلەش"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:503
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:503
+#, kde-format
+msgctxt "Category"
+msgid "Audio Players"
+msgstr "ئۈن قويغۇچ"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:524
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:524
+#, kde-format
+msgctxt "Category"
+msgid "Video Players"
+msgstr "سىن  قويغۇچ"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:542
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:542
+#, kde-format
+msgctxt "Category"
+msgid "Disc Burning"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:554
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:554
+#, kde-format
+msgctxt "Category"
+msgid "Office"
+msgstr "ئىشخانا"
+
+#: libwakka/backends/FlatpakBackend/flatpak-backend-categories.xml:564
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:564
+#, kde-format
+msgctxt "Category"
+msgid "System"
+msgstr "سىستېما"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#, kde-format
+msgctxt "user denotes this as user-scoped flatpak repo"
+msgid "%1 (user)"
+msgstr "%1 (ئىشلەتكۈچى)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:811
+#, kde-format
+msgid "Local bundle"
+msgstr "يەرلىك بوغچا"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:1963
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:852
+#, fuzzy, kde-format
+#| msgid "Malformed appstream url '%1'"
+msgid "Malformed appstream url “%1”"
+msgstr "خاتا appstream تور ئادرېسى «%1»"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2077
+#, kde-format
+msgid "Source “%1” already exists"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2094
+#, fuzzy, kde-format
+#| msgid "Failed to add source '%1': %2"
+msgid "Failed to add source “%1”: %2"
+msgstr "«%1» مەنبەنى قوشالمىدى: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2221
+#, kde-format
+msgid "There are no Flatpak sources."
+msgstr "ھېچقانداق Flatpak مەنبەسى يوق."
+
+#: libwakka/backends/FlatpakBackend/FlatpakBackend.cpp:2225
+#, kde-format
+msgid "Failed to load \"%1\" source"
+msgstr "«%1» مەنبەنى يۈكلىيەلمىدى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:370
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>This application comes from \"%1\" (hosted at <link>%2</link>). Other "
+"software in this repository will also be made be available in Wakka when "
+"the application is installed.</para>"
+msgstr ""
+"<para>بۇ پىروگراممىنىڭ مەنبەسى «%1» (<link>%2</link> دىكى مۇلازىمېتىردا). بۇ "
+"پىروگرامما ئورنىتىلغاندىن كېيىن، شۇ خەزىنەدىكى باشقا يۇمشاق دېتاللارنىمۇ "
+"Wakka دا ئىشلەتكىلى بولىدۇ.</para>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:468
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:417
+#, kde-format
+msgctxt "@label app size"
+msgid "Unknown"
+msgstr "يوچۇن"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:524
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:467
+#: libwakka/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:70
+#, fuzzy, kde-format
+#| msgid "Failed to start '%1': %2"
+msgid "Failed to start “%1”: %2"
+msgstr "«%1» نى قوزغىتالمىدى: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:765
+#, kde-format
+msgid "All Files"
+msgstr "بارلىق ھۆججەت"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:767
+#, kde-format
+msgid "Home"
+msgstr "باش بەت"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:769
+#, kde-format
+msgid "Downloads"
+msgstr "چۈشۈرۈلمە"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:771
+#, kde-format
+msgid "Music"
+msgstr "نەغمە"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:849
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:458
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:867
+#, kde-format
+msgid "Network Access"
+msgstr "تور زىيارەت ئىجازىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:868
+#, kde-format
+msgid "Can access the internet"
+msgstr "ئىنتېرنېتنى زىيارەت قىلالايدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:877
+#, kde-format
+msgid "Sound system access"
+msgstr "ئاۋاز سىستېما زىيارەت ئىجازىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:878
+#, kde-format
+msgid "Can play and record audio"
+msgstr "ئۈن ياڭرىتىپ ۋە خاتىرىلىيەلەيدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:882
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1026
+#, kde-format
+msgid "Session Bus Access"
+msgstr "جەريانچاق باش لىنىيەسى زىيارەت ئىجازىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:883
+#, kde-format
+msgid ""
+"Can communicate with all other applications and processes run in this user "
+"account"
+msgstr ""
+"بۇ ھېسابتا ئىجرا قىلىنىدىغان بارلىق باشقا پىروگرامما ۋە جەريان بىلەن ئالاقە "
+"قىلالايدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:888
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1038
+#, kde-format
+msgid "System Bus Access"
+msgstr "سىستېما باش لىنىيەسى زىيارەت ئىجازىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:889
+#, kde-format
+msgid "Can communicate with all other applications and processes on the system"
+msgstr "سىستېمىدىكى بارلىق باشقا پىروگرامما ۋە جەريان بىلەن ئالاقە قىلالايدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:894
+#, kde-format
+msgid "Remote Login Access"
+msgstr "يىراقتىن تىزىمغا كىرىش زىيارەت ئىجازىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:895
+#, kde-format
+msgid "Can initiate remote login requests using the SSH protocol"
+msgstr "SSH كېلىشىمى ئارقىلىق يىراقتىن تىزىمغا كىرىش ئىلتىماسىنى قوزغىتالايدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:899
+#, kde-format
+msgid "Smart Card Access"
+msgstr "ئىدراكلىق كارتا زىيارەت ئىجازىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:900
+#, kde-format
+msgid "Can integrate and communicate with smart cards"
+msgstr "ئىدراكلىق كارتىنى توپلاشتۇرۇپ ۋە ئالاقە قىلالايدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:904
+#, kde-format
+msgid "Printer Access"
+msgstr "باسقۇ زىيارىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:905
+#, kde-format
+msgid "Can integrate and communicate with printers"
+msgstr "باسقۇنى توپلاشتۇرۇپ ۋە ئالاقە قىلالايدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:909
+#, kde-format
+msgid "GPG Agent"
+msgstr "GPG ۋاكالەتچىسى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:910
+#, kde-format
+msgid ""
+"Allows access to the GPG cryptography service, generally used for signing "
+"and reading signed documents"
+msgstr ""
+"GPG شىفىرلاش مۇلازىمىتىنى زىيارەت قىلىشقا يول قويىدۇ، ئادەتتە ئىمزا قويۇش ۋە "
+"ئىمزالىق پۈتۈكنى ئوقۇشقا ئىشلىتىلىدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:916
+#, kde-format
+msgid "Bluetooth Access"
+msgstr "كۆكچىش زىيارىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:917
+#, kde-format
+msgid "Can integrate and communicate with Bluetooth devices"
+msgstr "كۆكچىش ئۈسكۈنىسىنى توپلاشتۇرۇپ ۋە ئالاقە قىلالايدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:921
+#, kde-format
+msgid "Low-Level System Access"
+msgstr "تۆۋەن دەرىجىلىك سىستېما زىيارىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:922
+#, kde-format
+msgid "Can make low-level system calls (e.g. ptrace)"
+msgstr "تۆۋەن دەرىجىلىك سىستېما چاقىرىشنى ئىجرا قىلالايدۇ (مەسىلەن، ptrace)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:928
+#, kde-format
+msgid "Device Access"
+msgstr "ئۈسكۈنە زىيارىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:929
+#, kde-format
+msgid "Can communicate with and control built-in or connected hardware devices"
+msgstr ""
+"ئىچكى ياكى باغلانغان سىرتقى ئۈسكۈنىلەر بىلەن ئالاقە قىلىپ ۋە ئۇلارنى "
+"تىزگىنلىيەلەيدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:933
+#, kde-format
+msgid "Kernel-based Virtual Machine Access"
+msgstr "يادرو ئاساسىدىكى مەۋھۇم ماشىنا زىيارىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:934
+#, kde-format
+msgid "Allows running other operating systems as guests in virtual machines"
+msgstr ""
+"مەۋھۇم ماشىنىدا مېھمان سالاھىيىتىدە باشقا مەشغۇلات سىستېمىسىنى ئىجرا قىلىشقا "
+"يول قويىدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:961
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:973
+#, kde-format
+msgid "%1 (read-only)"
+msgstr "%1 (ئوقۇشقىلا بولىدۇ)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:964
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:976
+#, kde-format
+msgid "%1 (can create files)"
+msgstr "%1 (ھۆججەت قۇرالايدۇ)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:967
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:985
+#, kde-format
+msgid "%1 (read & write) "
+msgstr "%1 (ئوقۇش ۋە يېزىش) "
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:994
+#, kde-format
+msgid "Home Folder Access"
+msgstr "باش قىسقۇچ زىيارىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:997
+#, kde-format
+msgid ""
+"Can read, write, and create files in the following locations in your home "
+"folder without asking permission first: %1"
+msgstr ""
+"تۆۋەندىكى ئورۇندىكى باش قىسقۇچتا ئىجازەت سورىماي ھۆججەتنى ئوقۇپ، يېزىپ ۋە "
+"ھۆججەت قۇرالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:999
+#, kde-format
+msgid ""
+"Can read and write files in the following locations in your home folder "
+"without asking permission first: %1"
+msgstr ""
+"تۆۋەندىكى ئورۇندىكى باش قىسقۇچتا ئىجازەت سورىماي ھۆججەتكە ئوقۇپ ۋە "
+"يازالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1001
+#, kde-format
+msgid ""
+"Can read files in the following locations in your home folder without asking "
+"permission first: %1"
+msgstr ""
+"تۆۋەندىكى ئورۇندىكى باش قىسقۇچتا ئىجازەت سورىماي ھۆججەتنى ئوقۇيالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1003
+#, kde-format
+msgid ""
+"Can access files in the following locations in your home folder without "
+"asking permission first: %1"
+msgstr ""
+"تۆۋەندىكى ئورۇندىكى باش قىسقۇچتا ئىجازەت سورىماي ھۆججەتنى زىيارەت قىلالايدۇ: "
+"%1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1009
+#, kde-format
+msgid "System Folder Access"
+msgstr "سىستېما قىسقۇچ زىيارەت ئىجازىتى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1011
+#, kde-format
+msgid ""
+"Can read, write, and create system files in the following locations without "
+"asking permission first: %1"
+msgstr ""
+"تۆۋەندىكى ئورۇندا ئىجازەت سورىماي سىستېما ھۆججەتنى ئوقۇپ، يېزىپ ۋە "
+"قۇرالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1013
+#, kde-format
+msgid ""
+"Can read and write system files in the following locations without asking "
+"permission first: %1"
+msgstr ""
+"تۆۋەندىكى ئورۇندا ئىجازەت سورىماي سىستېما ھۆججەتنى ئوقۇپ، يازالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1015
+#, kde-format
+msgid ""
+"Can read system files in the following locations without asking permission "
+"first: %1"
+msgstr "تۆۋەندىكى ئورۇندا ئىجازەت سورىماي سىستېما ھۆججەتنى ئوقۇيالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1017
+#, kde-format
+msgid ""
+"Can access system files in the following locations without asking permission "
+"first: %1"
+msgstr ""
+"تۆۋەندىكى ئورۇندا ئىجازەت سورىماي سىستېما ھۆججەتنى زىيارەت قىلالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1028
+#, kde-format
+msgid ""
+"Can communicate with other applications and processes in the same desktop "
+"session using the following communication protocols: %1"
+msgstr ""
+"تۆۋەندىكى ئالاقە كېلىشىمى ئارقىلىق باشقا پىروگرامما ۋە جەريان بىلەن ئوخشاش "
+"ئۈستەلئۈستى جەريانچاقتا ئالاقە قىلالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1040
+#, kde-format
+msgid ""
+"Can communicate with all applications and system services using the "
+"following communication protocols: %1"
+msgstr ""
+"تۆۋەندىكى ئالاقە كېلىشىمى ئارقىلىق بارلىق پىروگرامما ۋە سىستېما مۇلازىمىتى "
+"بىلەن ئالاقە قىلالايدۇ: %1"
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1073
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to move data for <application>%1</application> to the trash: %2"
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/FlatpakResource.cpp:1138
+#, kde-format
+msgid "App Verified on %1 as shipped by its author %2"
+msgstr "ئەپنى %2 يازغۇچى تارقاتقاندەك %1 دا دەلىللەندى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:98
+#, kde-format
+msgid "Add Flathub"
+msgstr "Flathub قوش"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:99
+#, kde-format
+msgid "Apply Changes"
+msgstr "ئۆزگەرتىشنى قوللان"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:103
+#, kde-format
+msgid ""
+"Changes to the priority of Flatpak sources must be applied before they will "
+"take effect."
+msgstr ""
+"Flatpak مەنبەسىنىڭ ئالدىنلىقىنى ئۆزگەرتكەندىن كېيىن چوقۇم قوللانغاندىن كېيىن "
+"ئاندىن ئۈنۈمى كۆرۈلىدۇ."
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:107
+#, kde-format
+msgid ""
+"Makes it possible to easily install the applications listed in https://"
+"flathub.org"
+msgstr "https://flathub.org دىكى پىروگراممىنى ئورنىتىشنى تېخىمۇ قولايلاشتۇرىدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#, kde-format
+msgid "Could not add the source %1"
+msgstr "%1 مەنبەنى قوشالمايدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#, fuzzy, kde-format
+#| msgid "Removing '%1'"
+msgid "Removing “%1”"
+msgstr "«%1» چىقىرىۋېتىۋاتىدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#, kde-format
+msgid ""
+"To remove this repository, the following applications must be uninstalled:"
+"<ul><li>%1</li></ul>"
+msgstr ""
+"بۇ خەزىنەنى چىقىرىۋېتىشتە، تۆۋەندىكى پىروگرامما سۆكۈۋېتىلىشى كېرەك: <ul><li>"
+"%1</li></ul>"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#, kde-format
+msgid "Failed to remove %1 remote repository: %2"
+msgstr "يىراقتىكى خەزىنە %1 نى چىقىرىۋېتەلمىدى: %2"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#, kde-format
+msgid "Could not find %1"
+msgstr "%1 نى تاپالمىدى"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#, kde-format
+msgid "%1 (user)"
+msgstr "%1 (ئىشلەتكۈچى)"
+
+#: libwakka/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#, kde-format
+msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
+msgstr "Flatpak خەزىنە URI (*.flatpakrepo) كىرگۈزۈلىدۇ:"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:35
+#, fuzzy, kde-format
+#| msgid "Adding remote '%1' in %2 from %3"
+msgid "Adding remote “%1” in %2 from %3"
+msgstr "%2 غا %3 دىن يىراقتىكى «%1» نى قوشۇۋاتىدۇ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:338
+#, fuzzy, kde-format
+#| msgctxt "@info:status"
+#| msgid ""
+#| "Cannot create transaction for '%1':<nl/>%2<nl/><nl/>Please report this to "
+#| "<a href='%3'>%3</a>"
+msgctxt "@info:status"
+msgid ""
+"Cannot create transaction for “%1”:<nl/>%2<nl/><nl/>Please report this to <a "
+"href='%3'>%3</a>"
+msgstr ""
+"«%1» ئۈچۈن ئالماشتۇرۇش قۇرالمايدۇ: <nl/>%2<nl/><nl/>بۇنى <a href='%3'>%3</a> "
+"غا مەلۇم قىلىڭ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:424
+#, kde-format
+msgctxt "fallback error message"
+msgid ""
+"An internal error occurred. Please file a report at https://bugs.kde.org/"
+"enter_bug.cgi?product=Wakka"
+msgstr ""
+"ئىچكى خاتالىق كۆرۈلدى. https://bugs.kde.org/enter_bug.cgi?product=Wakka "
+"دا پىروگرامما كەمتۈكلۈك دوكلاتى يوللاڭ"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:462
+#, kde-format
+msgctxt "@title"
+msgid "Replacement Available"
+msgstr "ئالماشتۇرغىلى بولىدىغىنى بار"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
+#, kde-kuit-format
+msgctxt ""
+"@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
+"though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace it "
+"with the supported version provided by <resource>%2</resource>?<nl/><nl/"
+">Your settings and data will be automatically transferred to the new "
+"application.<nl/><nl/>If the old application is in your panel or Application "
+"Launcher favorites, you will need to remove it and manually add the new one "
+"there."
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:472
+#, kde-format
+msgctxt "@title"
+msgid "Automatic Removal"
+msgstr "ئۆزلۈكىدىن چىقىرىۋەت"
+
+#: libwakka/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
+"given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
+msgstr ""
+"<resource>%1</resource> ئەمدى يېڭىلاشنى تاپشۇرۇۋالمايدۇ.<nl/><p>سەۋەبى:"
+"<message>%2</message></p><nl/><p>ئۇنى ئۆزلۈكىدىن چىقىرىۋېتەمدۇ؟</p>"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid ""
+"This development version of %1 is outdated. Using the stable version is "
+"highly recommended."
+msgstr ""
+"بۇ %1 ئىجادىيەت نەشرىنىڭ ۋاقتى ئۆتكەن. مۇقىم نەشرىنى ئىشلىتىش كۈچلۈك تەۋسىيە "
+"قىلىنىدۇ."
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:31
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid "A more stable version of %1 is available."
+msgstr "%1 نىڭ نۇرغۇن مۇقىم نەشرى بار."
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:50
+#, kde-format
+msgctxt "@action: button %1 is the name of a Flatpak repo"
+msgid "View Stable Version on %1"
+msgstr "%1 دىكى مۇقىم نەشرىنى كۆرسەت"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:19
+#, kde-format
+msgid "%1 is not installed but it still has user data and settings present."
+msgstr ""
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
+#, kde-format
+msgid "Move to Trash"
+msgstr "ئەخلەتخانىغا يۆتكە"
+
+#: libwakka/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:48
+#, kde-format
+msgid "Clearing settings and user data…"
+msgstr "تەڭشەك ۋە ئىشلەتكۈچى سانلىق مەلۇماتىنى تازىلاۋاتىدۇ…"
+
+#: libwakka/backends/FlatpakBackend/qml/PermissionsList.qml:26
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:23
+#, kde-format
+msgctxt "Permission to access system resources and hardware devices"
+msgid "Permissions"
+msgstr "ئىجازەت"
+
+#: libwakka/backends/FlatpakBackend/qml/PermissionsList.qml:76
+#: libwakka/backends/SnapBackend/qml/PermissionsButton.qml:20
+#, kde-format
+msgid "Configure permissions…"
+msgstr "ئىجازەت سەپلە…"
+
+#: libwakka/backends/FwupdBackend/FwupdBackend.cpp:492
+#: libwakka/backends/FwupdBackend/FwupdResource.cpp:116
+#, kde-format
+msgid "Firmware Updates"
+msgstr "مۇقىم دېتال يېڭىلاش"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:38
+#, kde-format
+msgid ""
+"The remote %1 require that you accept their license:\n"
+" %2"
+msgstr ""
+"يىراقتىكى %1 ئۇلارنىڭ ئىجازەتنامىسىنى قوبۇل قىلىشنى تەلەپ قىلىدۇ:\n"
+"%2"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:41
+#, kde-format
+msgid "Review EULA"
+msgstr "ئاخىرقى ئىشلەتكۈچى ئىجازەت كېلىشىمىنى تەكشۈرۈش"
+
+#: libwakka/backends/FwupdBackend/FwupdSourcesBackend.cpp:137
+#, kde-format
+msgid "Could not enable remote %1: %2"
+msgstr "يىراقتىكى %1 نى قوزغىتالمايدۇ: %2"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:71
+#, kde-format
+msgid "SteamOS"
+msgstr "SteamOS"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:73
+#, kde-format
+msgid "Holo"
+msgstr "Holo"
+
+#: libwakka/backends/HoloBackend/HoloBackend.cpp:113
+#, kde-format
+msgctxt "%1 is the pretty name of the distro e.g. Holo or SteamOS"
+msgid "Holo: Unable to query atomupd for %1 Updates..."
+msgstr "Holo: %1 يېڭىلىنىشىنىڭ atomupd نى سۈرۈشتۈرەلمەيدۇ…"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:65
+#, kde-format
+msgid ""
+"Unsupported question:\n"
+"%1"
+msgstr ""
+"قوللىمايدىغان مەسىلە:\n"
+"%1"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:217
+#, kde-format
+msgid "Backend %1 took too long to initialize"
+msgstr "ئارقا ئۇچ %1 نى دەسلەپلەشتۈرۈش ۋاقتى بەك ئۇزۇن"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:283
+#, kde-format
+msgid "Applications"
+msgstr "پىروگرامما"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Plasma Addons"
+msgstr "Plasma قوشۇلما"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Application Addons"
+msgstr "پىروگرامما قوشۇلما"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:399
+#, kde-format
+msgid "Network error in backend %1: %2"
+msgstr "ئارقا ئۇچ %1 دا تور خاتالىقى كۆرۈلدى: %2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:406
+#, kde-format
+msgid ""
+"Too many requests sent to the server for backend %1. Please try again in a "
+"few minutes."
+msgstr ""
+"مۇلازىمېتىرغا ئارقا ئۇچ %1 ئۈچۈن بەك كۆپ ئىلتىماس يوللاندى. بىر قانچە "
+"مىنۇتتىن كېيىن قايتا سىناڭ."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:409
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:415
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:420
+#, kde-format
+msgid "Invalid %1 backend, contact your distributor."
+msgstr "ئىناۋەتسىز %1 ئارقا ئۇچ، تارقاتقۇچى بىلەن ئالاقىلىشىڭ."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:439
+#, kde-format
+msgid ""
+"Unable to complete the update of %1. You can try and perform this action "
+"through the Get Hot New Stuff dialog, which grants tighter control. The "
+"reported error was:\n"
+"%2"
+msgstr ""
+"%1 نىڭ يېڭىلىنىشىنى تاماملىيالمايدۇ. يېڭىلاشقا ئېرىشىش سۆزلەشكۈدە  بۇ "
+"مەشغۇلاتنى ئىجرا قىلالايسىز ھەمدە  تېخىمۇ تەپسىلىي تەڭشىيەلەيسىز. خاتالىق "
+"ئۇچۇرى:\n"
+"%2"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:449
+#, kde-format
+msgid "Could not fetch screenshot for the entry %1 in backend %2"
+msgstr "%2 ئارقا ئۇچتىن %1 نىڭ ئېكران كۆرۈنۈشىگە ئېرىشەلمەيدۇ"
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:453
+#, kde-format
+msgid "Unhandled error in %1 backend. Contact your distributor."
+msgstr ""
+"%1 ئارقا ئۇچتا بىر تەرەپ قىلغىلى بولمايدىغان خاتالىق كۆرۈلدى. تارقاتقۇچى "
+"بىلەن ئالاقىلىشىڭ."
+
+#: libwakka/backends/KNSBackend/KNSBackend.cpp:577
+#, kde-format
+msgid "Wrong KNewStuff URI: %1"
+msgstr "KNewStuff URI خاتا: %1"
+
+#: libwakka/backends/KNSBackend/KNSResource.cpp:169
+#, kde-format
+msgctxt "The name of the KDE Store"
+msgid "KDE Store"
+msgstr "KDE دۇكىنى"
+
+#: libwakka/backends/KNSBackend/KNSReviews.cpp:146
+#, kde-format
+msgid "Log in information for %1"
+msgstr "%1 نىڭ تىزىمغا كىرىش ئۇچۇرى"
+
+#: libwakka/backends/PackageKitBackend/AppPackageKitResource.cpp:256
+#, kde-format
+msgid "Cannot launch %1"
+msgstr "%1 نى قوزغىتالمايدۇ"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:575
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:621
+#, kde-format
+msgctxt "Category"
+msgid "Fonts"
+msgstr "خەت نۇسخا"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:586
+#, kde-format
+msgctxt "Category"
+msgid "Hardware Drivers"
+msgstr "قاتتىق دېتال قوزغاتقۇ"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:597
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Addons"
+msgstr "Plasma قوشۇلما"
+
+#: libwakka/backends/PackageKitBackend/packagekit-backend-categories.xml:609
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Widgets"
+msgstr "Plasma ئەپچە"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:331
+#, kde-format
+msgid "Please make sure that Appstream is properly set up on your system"
+msgstr "سىستېمىڭىزدا Appstream نىڭ توغرا تەڭشەلگەنلىكىنى جەزملەڭ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:367
+#, kde-format
+msgctxt "%1 is the date as formatted by the locale"
+msgid ""
+"Your operating system ended support on %1. Consider upgrading to a supported "
+"version."
+msgstr ""
+"مەشغۇلات سىستېمىڭىزنى قوللاش %1 دا ئاخىرلىشىدۇ. ئەڭ يېڭى قوللايدىغان نەشرىگە "
+"يۈكسەلدۈرۈشنى ئويلىشىڭ."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:958
+#, fuzzy, kde-format
+#| msgid "Cannot remove '%1'"
+msgid "Cannot remove “%1”"
+msgstr "«%1» نى چىقىرىۋېتەلمەيدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1042
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid ""
+"<b>%1 is now available.</b>\n"
+"To be able to upgrade to this new version, first apply all available "
+"updates, and then restart the system."
+msgstr ""
+"<b>ھازىر %1  نى ئىشلەتكىلى بولىدۇ.</b>\n"
+"بۇ يېڭى نەشرىگە يۈكسەلدۈرۈش ئۈچۈن، ئالدى بىلەن ئىشلەتكىلى بولىدىغان ھەممە "
+"يېڭىلاشنى قوللىنىپ، ئاندىن سىستېمىنى قايتا قوزغىتىش كېرەك."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1051
+#, kde-format
+msgctxt "@action: button"
+msgid "Upgrade Now"
+msgstr "ھازىر يۈكسەلدۈر"
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1073
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid "%1 is now available."
+msgstr "ھازىر %1 بار."
+
+#: libwakka/backends/PackageKitBackend/PackageKitBackend.cpp:1200
+#, kde-format
+msgctxt "@info %2 is the name of the operating system"
+msgid ""
+"The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
+"<link url='%1'>report this issue to %2</link>"
+msgstr ""
+"PackageKit ئارقا سۇپا مۇلازىمىتى تاسادىپىي توختىدى.<nl/></nl/><link "
+"url='%1'>بۇ مەسىلىنى %2 غا مەلۇم قىلىڭ</link>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:18
+#, kde-format
+msgid "Out of memory"
+msgstr "ئەسلەك يېتىشمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:20
+#, kde-format
+msgid "No network connection available"
+msgstr "ئىشلەتكىلى بولىدىغان تور باغلىنىشى يوق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:22
+#, kde-format
+msgid "Operation not supported"
+msgstr "مەشغۇلاتنى قوللىمايدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:25
+#, kde-format
+msgid "Internal error"
+msgstr "ئىچكى خاتالىق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:27
+#, kde-format
+msgid "Internal error: %1"
+msgstr "ئىچكى خاتالىق: %1"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:31
+#, kde-format
+msgid "GPG failure"
+msgstr "GPG مەغلۇپ بولدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:33
+#, kde-format
+msgid "PackageID invalid"
+msgstr "PackageID ئىناۋەتسىز"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:35
+#, kde-format
+msgid "Package not installed"
+msgstr "بوغچا ئورنىتىلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:37
+#, kde-format
+msgid "Package not found"
+msgstr "بوغچا تېپىلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:39
+#, kde-format
+msgid "Package is already installed"
+msgstr "بوغچا ئاللىقاچان ئورنىتىلغان"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:41
+#, kde-format
+msgid "Package download failed"
+msgstr "بوغچىنى چۈشۈرەلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:43
+#, kde-format
+msgid "Package group not found"
+msgstr "بوغچا گۇرۇپپىسىنى تاپالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:45
+#, kde-format
+msgid "Package group list invalid"
+msgstr "بوغچا گۇرۇپپا تىزىمى ئىناۋەتسىز"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:47
+#, kde-format
+msgid "Dependency resolution failed"
+msgstr "تايىنىشچانلىقنى ھەل قىلالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:49
+#, kde-format
+msgid "Filter invalid"
+msgstr "سۈزگۈچ ئىناۋەتسىز"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:51
+#, kde-format
+msgid "Failed while creating a thread"
+msgstr "جەريانچاق قۇرالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:53
+#, kde-format
+msgid "Transaction failure"
+msgstr "بېجىرەلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:55
+#, kde-format
+msgid "Transaction canceled"
+msgstr "بېجىرىشتىن ۋاز كەچتى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:57
+#, kde-format
+msgid "No Cache available"
+msgstr "ھېچقانداق غەملەك يوق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:59
+#, kde-format
+msgid "Cannot find repository"
+msgstr "خەزىنە تاپالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:61
+#, kde-format
+msgid "Cannot remove system package"
+msgstr "سىستېما بوغچىسىنى چىقىرىۋېتەلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:63
+#, kde-format
+msgid "The PackageKit daemon has crashed"
+msgstr "PackageKit نازارەتچى يىمىرىلدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:65
+#, kde-format
+msgid "Initialization failure"
+msgstr "دەسلەپلەشتۈرەلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:67
+#, kde-format
+msgid "Failed to finalize transaction"
+msgstr "بېجىرىدىغان ئىشنى تاماملىيالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:69
+#, kde-format
+msgid "Config parsing failed"
+msgstr "تەھلىل قىلىشنى سەپلىيەلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:71
+#, kde-format
+msgid "Cannot cancel transaction"
+msgstr "بېجىرىدىغان ئىشنى بىكار قىلالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:73
+#, kde-format
+msgid "Cannot obtain lock"
+msgstr "قۇلۇپلىيالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:75
+#, kde-format
+msgid "No packages to update"
+msgstr "يېڭىلايدىغان بوغچا يوق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:77
+#, kde-format
+msgid "Cannot write repo config"
+msgstr "خەزىنە سەپلىمىسىنى يازالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:79
+#, kde-format
+msgid "Local install failed"
+msgstr "يەرلىك ئورنىتىش مەغلۇپ بولدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:81
+#, kde-format
+msgid "Bad GPG signature found"
+msgstr "ناچار GPG ئىمزا بايقالدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:83
+#, kde-format
+msgid "No GPG signature found"
+msgstr "ھېچقانداق GPG ئىمزا بايقالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:85
+#, kde-format
+msgid "Cannot install source package"
+msgstr "مەنبە بوغچىنى ئورنىتالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:87
+#, kde-format
+msgid "Repo configuration error"
+msgstr "خەزىنە سەپلىمە خاتالىقى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:89
+#, kde-format
+msgid "No license agreement"
+msgstr "ئىجازەتنامە كېلىشىمى يوق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:91
+#, kde-format
+msgid "File conflicts found"
+msgstr "ھۆججەت توقۇنۇشى بايقالدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:93
+#, kde-format
+msgid "Package conflict found"
+msgstr "بوغچا توقۇنۇشى بايقالدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:95
+#, kde-format
+msgid "Repo not available"
+msgstr "خەزىنىنى ئىشلەتكىلى بولمايدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:97
+#, kde-format
+msgid "Invalid package file"
+msgstr "ئىناۋەتسىز بوغچا ھۆججىتى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:99
+#, kde-format
+msgid "Package install blocked"
+msgstr "بوغچا ئورنىتىش توسۇلدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:101
+#, kde-format
+msgid "Corrupt package found"
+msgstr "بۇزۇلغان بوغچا بايقالدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:103
+#, kde-format
+msgid "All packages already installed"
+msgstr "بارلىق بوغچا ئاللىقاچان ئورنىتىلىپتۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:105
+#, kde-format
+msgid "File not found"
+msgstr "ھۆججەت تېپىلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:107
+#, kde-format
+msgid "No more mirrors available"
+msgstr "تېخىمۇ كۆپ ئىشلەتكۈدەك تەسۋىر يوق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:109
+#, kde-format
+msgid "No distro upgrade data"
+msgstr "تارقىتىلغان نەشرىنىڭ يۈكسەلدۈرىدىغان سانلىق مەلۇماتى يوق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:111
+#, kde-format
+msgid "Incompatible architecture"
+msgstr "ماسلاشمايدىغان قۇرۇلما"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:113
+#, kde-format
+msgid "No space on device left"
+msgstr "ئۈسكۈنىدە بوشلۇق قالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:115
+#, kde-format
+msgid "A media change is required"
+msgstr "ۋاسىتە ئالماشتۇرۇشقا ئېھتىياجلىق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:117
+#, kde-format
+msgid "You have no authorization to execute this operation"
+msgstr "بۇ مەشغۇلاتنى ئىجرا قىلىشقا يېتەرلىك ئىجازىتىڭىز يوق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:119
+#, kde-format
+msgid "Update not found"
+msgstr "يېڭىلانما تېپىلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:121
+#, kde-format
+msgid "Cannot install from unsigned repo"
+msgstr "ئىمزا قويۇلمىغان خەزىنەدىن ئورنىتالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:123
+#, kde-format
+msgid "Cannot update from unsigned repo"
+msgstr "ئىمزا قويۇلمىغان خەزىنەدىن يېڭىلىيالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:125
+#, kde-format
+msgid "Cannot get file list"
+msgstr "ھۆججەت تىزىمغا ئېرىشكىلى بولمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:127
+#, kde-format
+msgid "Cannot get requires"
+msgstr "تايىنىشچانلىق ئۇچۇرىغا ئېرىشەلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:129
+#, kde-format
+msgid "Cannot disable repository"
+msgstr "خەزىنەنى چەكلىيەلمەيدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:131
+#, kde-format
+msgid "Restricted download detected"
+msgstr "چەكلىمىلىك چۈشۈرۈش بايقالدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:133
+#, kde-format
+msgid "Package failed to configure"
+msgstr "بوغچىنى سەپلىيەلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:135
+#, kde-format
+msgid "Package failed to build"
+msgstr "بوغچىنى قۇرالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:137
+#, kde-format
+msgid "Package failed to install"
+msgstr "بوغچىنى ئورنىتالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:139
+#, kde-format
+msgid "Package failed to remove"
+msgstr "بوغچىنى چىقىرىۋېتەلمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:141
+#, kde-format
+msgid "Update failed due to running process"
+msgstr "جەريان ئىجرا بولۇۋاتقانلىقتىن يېڭىلاش مەغلۇپ بولدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:143
+#, kde-format
+msgid "The package database changed"
+msgstr "بوغچا ساندان ئۆزگەردى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:145
+#, kde-format
+msgid "The provided type is not supported"
+msgstr "تەمىنلەنگەن تۈرنى قوللىمايدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:147
+#, kde-format
+msgid "Install root is invalid"
+msgstr "ئورنىتىدىغان غول مۇندەرىجە ئىناۋەتسىز"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:149
+#, kde-format
+msgctxt ""
+"Failed to sync your Linux distro repositories or other sources of packages"
+msgid "Cannot fetch sources"
+msgstr "ئەسلى كودقا ئېرىشەلمەيدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:151
+#, kde-format
+msgid "Canceled priority"
+msgstr "ئالدىنلىق بىكار قىلىندى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:153
+#, kde-format
+msgid "Unfinished transaction"
+msgstr "تاماملانمىغان بېجىرىدىغان ئىش"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:155
+#, kde-format
+msgid "Lock required"
+msgstr "قۇلۇپلاش زۆرۈر"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:160
+#, kde-format
+msgid "Unknown error %1."
+msgstr "يوچۇن خاتالىق %1."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:169
+#, fuzzy, kde-format
+#| msgid "'%1' was changed and suggests to be restarted."
+msgid "“%1” was changed and suggests to be restarted."
+msgstr "«%1» ئۆزگەرگەن قايتا قوزغىتىش تەۋسىيە قىلىنىدۇ."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:171
+#, fuzzy, kde-format
+#| msgid "A change by '%1' suggests your session to be restarted."
+msgid "A change by “%1” suggests your session to be restarted."
+msgstr "«%1» نىڭ ئۆزگىرىشى جەريانچاقنى قايتا قوزغىتىش تەكلىپى بەردى."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:173
+#, fuzzy, kde-format
+#| msgid ""
+#| "'%1' was updated for security reasons, a restart of the session is "
+#| "recommended."
+msgid ""
+"“%1” was updated for security reasons, a restart of the session is "
+"recommended."
+msgstr ""
+"بىخەتەرلىك سەۋەبىدىن «%1» يېڭىلانغان، جەريانچاقنى قايتا قوزغىتىش تەۋسىيە "
+"قىلىنىدۇ."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:175
+#, fuzzy, kde-format
+#| msgid ""
+#| "'%1' was updated for security reasons, a restart of the system is "
+#| "recommended."
+msgid ""
+"“%1” was updated for security reasons, a restart of the system is "
+"recommended."
+msgstr ""
+"بىخەتەرلىك سەۋەبىدىن «%1» يېڭىلانغان، سىستېمىنى قايتا قوزغىتىش تەۋسىيە "
+"قىلىنىدۇ."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:180
+#, fuzzy, kde-format
+#| msgid "A change by '%1' suggests your system to be restarted."
+msgid "A change by “%1” suggests your system to be restarted."
+msgstr "«%1» نىڭ ئۆزگىرىشى سىستېمىنى قايتا قوزغىتىش تەكلىپى بەردى."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:188
+#, kde-format
+msgid "The application will have to be restarted."
+msgstr "پىروگرامما قايتا قوزغىتىلىشى زۆرۈر."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:190
+#, kde-format
+msgid "The session will have to be restarted"
+msgstr "جەريانچاق قايتا قوزغىتىلىشى زۆرۈر"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:192
+#, kde-format
+msgid "The system will have to be restarted."
+msgstr "سىستېما قايتا قوزغىتىلىشى زۆرۈر."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:194
+#, kde-format
+msgid "For security, the session will have to be restarted."
+msgstr "بىخەتەرلىك سەۋەبىدىن جەريانچاق قايتا قوزغىتىلىشى زۆرۈر."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:196
+#, kde-format
+msgid "For security, the system will have to be restarted."
+msgstr "بىخەتەرلىك سەۋەبىدىن سىستېما قايتا قوزغىتىلىشى زۆرۈر."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:208
+#, kde-format
+msgid "Waiting…"
+msgstr "كۈتۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:210
+#, kde-format
+msgid "Refreshing Cache…"
+msgstr "غەملەكنى يېڭىلاۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:212
+#, kde-format
+msgid "Setup…"
+msgstr "تەڭشەك…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:214
+#, kde-format
+msgid "Processing…"
+msgstr "بىر تەرەپ قىلىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:216
+#, kde-format
+msgid "Remove…"
+msgstr "چىقىرىۋەت…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:218
+#, kde-format
+msgid "Downloading…"
+msgstr "چۈشۈرۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:220
+#, kde-format
+msgid "Installing…"
+msgstr "ئورنىتىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:222
+#, kde-format
+msgid "Updating…"
+msgstr "يېڭىلىنىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:224
+#, kde-format
+msgid "Cleaning up…"
+msgstr "تازىلاۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:227
+#, kde-format
+msgid "Resolving dependencies…"
+msgstr "بېقىندىلىق مۇناسىۋەتنى ھەل قىلىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:229
+#, kde-format
+msgid "Checking signatures…"
+msgstr "ئىمزانى تەكشۈرۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:231
+#, kde-format
+msgid "Test committing…"
+msgstr "تاپشۇرۇشنى سىناۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:233
+#, kde-format
+msgid "Committing…"
+msgstr "تاپشۇرۇۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:236
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:362
+#, kde-format
+msgid "Finished"
+msgstr "تاماملاندى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:238
+#, kde-format
+msgid "Canceled"
+msgstr "ۋاز كەچتى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:240
+#, kde-format
+msgid "Waiting for lock…"
+msgstr "قۇلۇپلاشنى كۈتۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:242
+#, kde-format
+msgid "Waiting for authorization…"
+msgstr "كىملىك دەلىللەشنى كۈتۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:247
+#, kde-format
+msgid "Copying files…"
+msgstr "ھۆججەت كۆچۈرۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:250
+#, kde-format
+msgid "Unknown Status"
+msgstr "يوچۇن ھالەت"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:258
+#, kde-format
+msgid "We are waiting for something."
+msgstr "بىر تەرەپ قىلىشنى كۈتۈۋاتىدۇ."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:260
+#, kde-format
+msgid "Setting up transaction…"
+msgstr "بېجىرىدىغان ئىشنى تەڭشەۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:262
+#, kde-format
+msgid "The transaction is currently working…"
+msgstr "ھازىر بېجىرىدىغان ئىشنى قىلىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:264
+#, kde-format
+msgid "The transaction is currently removing packages…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش بوغچىنى چىقىرىۋېتىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:266
+#, kde-format
+msgid "The transaction is currently downloading packages…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش بوغچىنى چۈشۈرۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:268
+#, kde-format
+msgid "The transactions is currently installing packages…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش بوغچا ئورنىتىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:270
+#, kde-format
+msgid "The transaction is currently updating packages…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش بوغچىنى يېڭىلاۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:272
+#, kde-format
+msgid "The transaction is currently cleaning up…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش تازىلاۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:275
+#, kde-format
+msgid ""
+"The transaction is currently resolving the dependencies of the packages it "
+"will install…"
+msgstr ""
+"نۆۋەتتە بېجىرىۋاتقان ئىش ئورنىتىدىغان يۇمشاق دېتالنىڭ تايىنىشچانلىق "
+"مەسىلىسىنى ھەل قىلىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:277
+#, kde-format
+msgid "The transaction is currently checking the signatures of the packages…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش بوغچىنىڭ ئىمزاسىنى ئۆزگەرتىۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:279
+#, kde-format
+msgid ""
+"The transaction is currently testing the commit of this set of packages…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش بۇ بوغچا توپلىمىنى تاپشۇرۇشنى سىناۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:281
+#, kde-format
+msgid "The transaction is currently committing its set of packages…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش بۇ بوغچا توپلىمىنى تاپشۇرۇۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:284
+#, kde-format
+msgid "The transaction has finished!"
+msgstr "بېجىرىدىغان ئىش تاماملاندى!"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:286
+#, kde-format
+msgid "The transaction was canceled"
+msgstr "بېجىرىدىغان ئىش قالدۇرۇلدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:288
+#, kde-format
+msgid "The transaction is currently waiting for the lock…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش قۇلۇپلاشنى كۈتۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:290
+#, kde-format
+msgid "Waiting for the user to authorize the transaction…"
+msgstr "بېجىرىدىغان ئىشقا ئىشلەتكۈچىنىڭ ئىجازىتىنى كۈتۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:295
+#, kde-format
+msgid "The transaction is currently copying files…"
+msgstr "نۆۋەتتە بېجىرىۋاتقان ئىش ھۆججەت كۆچۈرۈۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:297
+#, kde-format
+msgid "Currently refreshing the repository cache…"
+msgstr "نۆۋەتتە خەزىنە غەملەكنى يېڭىلاۋاتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:302
+#, kde-format
+msgid "Unknown status %1."
+msgstr "يوچۇن ھالەت %1."
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:313
+#, kde-format
+msgctxt "update state"
+msgid "Stable"
+msgstr "مۇقىم"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:315
+#, kde-format
+msgctxt "update state"
+msgid "Unstable"
+msgstr "مۇقىمسىز"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:317
+#, kde-format
+msgctxt "update state"
+msgid "Testing"
+msgstr "سىناق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:328
+#: libwakka/resources/AbstractResource.cpp:117
+#, kde-format
+msgid "Installed"
+msgstr "ئورنىتىلغان"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:330
+#, kde-format
+msgid "Not Installed"
+msgstr "ئورنىتىلمىغان"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:332
+#, kde-format
+msgid "Low"
+msgstr "تۆۋەن"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:334
+#, kde-format
+msgid "Enhancement"
+msgstr "كۈچەيتىلگەن"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:336
+#, kde-format
+msgid "Normal"
+msgstr "ئادەتتىكى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:338
+#, kde-format
+msgid "Bugfix"
+msgstr "كەمتۈك تۈزىتىش"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:340
+#, kde-format
+msgid "Important"
+msgstr "مۇھىم"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:342
+#, kde-format
+msgid "Security"
+msgstr "بىخەتەرلىك"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:344
+#, kde-format
+msgid "Blocked"
+msgstr "توسۇلدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:346
+#, kde-format
+msgid "Downloading"
+msgstr "چۈشۈرۈۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:348
+#, kde-format
+msgid "Updating"
+msgstr "يېڭىلاۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:350
+#, kde-format
+msgid "Installing"
+msgstr "ئورنىتىۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:352
+#, kde-format
+msgid "Removing"
+msgstr "چىقىرىۋېتىۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:354
+#, kde-format
+msgid "Cleanup"
+msgstr "تازىلا"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:356
+#, kde-format
+msgid "Obsoleting"
+msgstr "كېرەكسىز قىلىۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:358
+#, kde-format
+msgid "Collection Installed"
+msgstr "توپلام ئورنىتىلدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:360
+#, kde-format
+msgid "Collection Available"
+msgstr "توپلام بار"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:364
+#, kde-format
+msgid "Reinstalling"
+msgstr "قايتا ئورنىتىۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:366
+#, kde-format
+msgid "Downgrading"
+msgstr "نەشرىنى تۆۋەنلىتىۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:368
+#, kde-format
+msgid "Preparing"
+msgstr "تەييارلاۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:370
+#, kde-format
+msgid "Decompressing"
+msgstr "يېشىۋاتىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:372
+#, kde-format
+msgid "Untrusted"
+msgstr "ئىشەنچسىز"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:374
+#, kde-format
+msgid "Trusted"
+msgstr "ئىشەنچلىك"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:376
+#, kde-format
+msgid "Unavailable"
+msgstr "ئىشلەتكىلى بولمايدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:380
+#, kde-format
+msgid "Critical"
+msgstr "ئاچقۇچلۇق"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:382
+#, kde-format
+msgid "Install"
+msgstr "ئورنات"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:384
+#, kde-format
+msgid "Remove"
+msgstr "چىقىرىۋەت"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:386
+#, kde-format
+msgid "Obsolete"
+msgstr "كېرەكسىز"
+
+#: libwakka/backends/PackageKitBackend/PackageKitMessages.cpp:388
+#, kde-format
+msgid "Downgrade"
+msgstr "نەشرىنى تۆۋەنلەت"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:133
+#, kde-format
+msgid "Failed Offline Update"
+msgstr "تورسىز يېڭىلىيالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:134
+#, kde-format
+msgid ""
+"Failed to update %1 package\n"
+"%2"
+msgid_plural ""
+"Failed to update %1 packages\n"
+"%2"
+msgstr[0] ""
+"%1 بوغچىنى يېڭىلىيالمىدى\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:137
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Wakka"
+msgstr "Wakka نى ئاچ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:142
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair System"
+msgstr "سىستېما ئوڭشا"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:147
+#, kde-format
+msgid "Repairing failed offline update"
+msgstr "تورسىز يېڭىلانمىنى ئوڭشىيالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:154
+#, kde-format
+msgid "Repair Failed"
+msgstr "ئوڭشىيالمىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:156
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is an error message and %3 is the name of the operating system"
+msgid "%1<nl/>Please <link url='%2'>report this error to %3</link>."
+msgstr "%1<nl/><link url='%2'>بۇ خاتالىقنى %3 غا مەلۇم قىلىڭ</link>."
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:169
+#, kde-format
+msgid "Repaired Successfully"
+msgstr "مۇۋەپپەقىيەتلىك ئوڭشىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:184
+#, kde-format
+msgid "Offline Updates"
+msgstr "تورسىز يېڭىلانما"
+
+#: libwakka/backends/PackageKitBackend/PackageKitNotifier.cpp:185
+#, kde-format
+msgid "Successfully updated %1 package"
+msgid_plural "Successfully updated %1 packages"
+msgstr[0] "%1 بوغچا مۇۋەپپەقىيەتلىك يېڭىلاندى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:192
+#, kde-format
+msgid "Unknown Source"
+msgstr "يوچۇن مەنبە"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:340
+#, kde-format
+msgctxt "package-name (version)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:343
+#, kde-format
+msgctxt "comma separating package names"
+msgid ", "
+msgstr "، "
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:358
+#, kde-format
+msgid "Software verified by %1"
+msgstr "يۇمشاق دېتالنى %1 دەلىللىدى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:413
+#, kde-format
+msgid "Obsoletes:"
+msgstr "كېرەكسىز:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:414
+#, kde-format
+msgid "Release Notes:"
+msgstr "تارقىتىش چۈشەندۈرۈشى:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:415
+#, kde-format
+msgid "Update State:"
+msgstr "يېڭىلاش ھالىتى:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:416
+#, kde-format
+msgid "Restart:"
+msgstr "قايتا قوزغات:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitResource.cpp:419
+#, kde-format
+msgid "Vendor:"
+msgstr "تەمىنلىگۈچى:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:105
+#, kde-format
+msgid "Repository URL:"
+msgstr "خەزىنە تور ئادرېسى:"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:98
+#, kde-format
+msgctxt "distro upgrade: name version"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:100
+#, kde-format
+msgid "System upgrade"
+msgstr "سىستېما يۈكسەلدۈرۈش"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:191
+#, kde-format
+msgid "1 package will be upgraded"
+msgid_plural "%1 packages will be upgraded"
+msgstr[0] "%1 بوغچا يۈكسەلدۈرۈلىدۇ"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:203
+#, kde-format
+msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
+msgstr ""
+"<h3>%1</h3>يېڭى نەشرى %2 گە يۈكسەلدۈرىدۇ<br/>ھېچقانداق تارقىتىش چۈشەندۈرۈشى "
+"تەمىنلەنمىگەن"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:205
+#, kde-format
+msgid ""
+"<h3>%1</h3>Upgrade to new version %2<br/>Release notes:<blockquote>%3</"
+"blockquote>"
+msgstr ""
+"<h3>%1</h3>يېڭى نەشرى %2 گە يۈكسەلدۈرىدۇ<br/>تارقىتىش چۈشەندۈرۈشى: "
+"<blockquote>%3</blockquote>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:231
+#, kde-format
+msgid "Present"
+msgstr "ھازىر"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:235
+#, kde-format
+msgid "Future"
+msgstr "كەلگۈسى"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:381
+#, kde-format
+msgctxt "@info:status %1 is a formatted disk space string e.g. '240 MiB'"
+msgid "Not enough space to perform the update; only %1 of space are available."
+msgstr "يېڭىلاشقا يېتەرلىك بوشلۇق يوق؛ پەقەت %1 بوشلۇقنى ئىشلەتكىلى بولىدۇ."
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:603
+#, fuzzy, kde-format
+#| msgid ""
+#| "This update cannot be completed as it would remove the following software "
+#| "which is critical to the system's operation:<nl/><ul><li>%1</li></ul><nl/"
+#| ">If you believe this is an error, please report it as a bug to the "
+#| "packagers of your distribution."
+msgid ""
+"This update cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"بۇ يېڭىلاشنى تاماملىيالمايدۇ چۈنكى ئۇ سىستېما ئىجرا قىلىشقا زۆرۈر بولغان "
+"تۆۋەندىكى يۇمشاق دېتالنى چىقىرىۋېتىدۇ:<nl/><ul><li>%1</li></ul><nl/>ئەگەر "
+"بۇنى بىر خاتالىق دەپ قارىسىڭىز، ئۇنى پىروگرامما كەمتۈكلۈكى سۈپىتىدە تارقىتىش "
+"نەشرىنى بوغچىلىغانلارغا مەلۇم قىلىڭ."
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:610
+#, kde-format
+msgid "Confirm Changes"
+msgstr "ئۆزگەرتىشنى جەزملە"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:611
+#, kde-format
+msgid ""
+"The following packages will be removed by the update:<ul><li>%1</li></ul><br/"
+">in order to install:<ul><li>%2</li></ul>"
+msgstr ""
+"يېڭىلاش تۆۋەندىكى بوغچىنى چىقىرىۋېتىدۇ:<ul><li>%1</li></ul><br/"
+">ئورنىتىدىغىنى:<ul><li>%2</li></ul>"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:737
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1:<nl/><nl/>%2"
+msgstr "%1:<nl/><nl/>%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:745
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:328
+#, fuzzy, kde-format
+#| msgid ""
+#| "Media Change of type '%1' is requested.\n"
+#| "%2"
+msgid ""
+"Media Change of type “%1” is requested.\n"
+"%2"
+msgstr ""
+"تۈرى «%1» نى ئۆزگەرتىشنى ئىلتىماس قىلغان ۋاسىتە.\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:778
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:305
+#, kde-format
+msgid "Accept EULA"
+msgstr "ئاخىرقى ئىشلەتكۈچى ئىجازەت كېلىشىمىگە قوشۇل"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:779
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:306
+#, kde-format
+msgid ""
+"The package %1 and its vendor %2 require that you accept their license:\n"
+" %3"
+msgstr ""
+"يۇمشاق دېتال بوغچىسى %1 ۋە ئۇنىڭ تەمىنلىگۈچىسى %2 سىزدىن ئۇلارنىڭ ئىجازەت "
+"كېلىشىمىگە قوشۇلۇشىڭىزنى تەلەپ قىلىدۇ:\n"
+"%3"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:929
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:345
+#, kde-format
+msgid "Missing signature for %1 in %2"
+msgstr "%2 دىكى %1 نىڭ ئىمزاسى كەم"
+
+#: libwakka/backends/PackageKitBackend/PackageKitUpdater.cpp:930
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:346
+#, kde-format
+msgid ""
+"Do you trust the following key?\n"
+"\n"
+"Url: %1\n"
+"User: %2\n"
+"Key: %3\n"
+"Fingerprint: %4\n"
+"Timestamp: %4\n"
+msgstr ""
+"تۆۋەندىكى ئاچقۇچقا ئىشىنەمسىز؟\n"
+"\n"
+"تور ئادرېسى: %1\n"
+"ئىشلەتكۈچى: %2\n"
+"ئاچقۇچ: %3\n"
+"بارماق ئىزى: %4\n"
+"ۋاقىت تامغا: %4\n"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:202
+#, fuzzy, kde-format
+#| msgid ""
+#| "This action cannot be completed as it would remove the following software "
+#| "which is critical to the system's operation:<nl/><ul><li>%1</li></ul><nl/"
+#| ">If you believe this is an error, please report it as a bug to the "
+#| "packagers of your distribution."
+msgid ""
+"This action cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"بۇ مەشغۇلاتنىنى تاماملىيالمايدۇ چۈنكى ئۇ سىستېما ئىجرا قىلىشقا زۆرۈر بولغان "
+"تۆۋەندىكى يۇمشاق دېتالنى چىقىرىۋېتىدۇ:<nl/><ul><li>%1</li></ul><nl/>ئەگەر "
+"بۇنى بىر خاتالىق دەپ قارىسىڭىز، ئۇنى پىروگرامما كەمتۈكلۈكى سۈپىتىدە تارقىتىش "
+"نەشرىنى بوغچىلىغانلارغا مەلۇم قىلىڭ."
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:215
+#, kde-format
+msgid "Confirm package removal"
+msgstr "بوغچا چىقىرىۋېتىشنى جەزملە"
+
+#: libwakka/backends/PackageKitBackend/PKTransaction.cpp:216
+#, kde-format
+msgid ""
+"This action will also remove the following package:\n"
+"%2"
+msgid_plural ""
+"This action will also remove the following packages:\n"
+"%2"
+msgstr[0] ""
+"بۇ مەشغۇلات تۆۋەندىكى بوغچىنىمۇ چىقىرىۋېتىدۇ:\n"
+"%2"
+
+#: libwakka/backends/PackageKitBackend/qml/DependenciesButton.qml:33
+#, kde-format
+msgid "Show Dependencies…"
+msgstr "تايىنىشچانلىقنى كۆرسىتىدۇ…"
+
+#: libwakka/backends/PackageKitBackend/qml/DependenciesButton.qml:43
+#, kde-format
+msgid "Dependencies for package: %1"
+msgstr "بوغچىنىڭ تايىنىشچانلىقى: %1"
+
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:31
+#, kde-format
+msgid "Full Access"
+msgstr "تولۇق زىيارەت ئىجازىتى"
+
+#: libwakka/backends/PackageKitBackend/qml/PackageKitPermissions.qml:32
+#, kde-format
+msgid "Can access everything on the system"
+msgstr "سىستېمىدىكى ھەممە نەرسىنى زىيارەت قىلالايدۇ"
+
+#: libwakka/backends/RpmOstreeBackend/rpm-ostree-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Operating System"
+msgstr "مەشغۇلات سىستېمىسى"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:172
+#, kde-format
+msgid ""
+"rpm-ostree backend: Multiple booted deployments found. Please file a bug."
+msgstr ""
+"rpm-ostree ئارقا ئۇچى: قوزغىتىلغان كۆپ جايلاشتۇرۇش بايقالدى. كەمتۈك مەلۇم "
+"قىلىڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:184
+#, kde-format
+msgid "rpm-ostree backend: No booted deployment found. Please file a bug."
+msgstr ""
+"rpm-ostree ئارقا ئۇچى: قوزغىتىلغان ھېچقانداق جايلاشتۇرۇش بايقالمىدى. كەمتۈك "
+"مەلۇم قىلىڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
+#, kde-format
+msgctxt "@action: button"
+msgid "Begin Upgrade…"
+msgstr "يۈكسەلدۈرۈشنى باشلايدۇ…"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:518
+#, kde-format
+msgid "You have pending updates for the current version. Proceeding anyway."
+msgstr ""
+"نۆۋەتتىكى نەشرىنىڭ بىر تەرەپ قىلىنىدىغان يېڭىلانمىسى بار. بىر تەرەپ قىلىش "
+"داۋاملىشىۋېرىدۇ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:521
+#, kde-format
+msgid "Please update to the latest version before rebasing to a major version"
+msgstr ""
+"قايتىدىن يېڭى بىر ئاساسىي نەشرىگە توغرىلاشتىن ئىلگىرى ئەڭ يېڭى نەشرىگە "
+"يۈكسەلدۈرۈڭ"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:529
+#, kde-format
+msgid "Missing remote ref for rebase operation. Please file a bug."
+msgstr ""
+"قايتا نىشانلاش مەشغۇلاتىغا كېرەكلىك يىراقتىكى نەقىل مەنبەسى كەم. كەمتۈك "
+"مەلۇم قىلىڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:547
+#, fuzzy, kde-format
+#| msgctxt "Category"
+#| msgid "Operating System"
+msgid "Operating System"
+msgstr "مەشغۇلات سىستېمىسى"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:299
+#, kde-format
+msgid "GPL and other licenses"
+msgstr "GPL ۋە باشقا ئىجازەتنامە"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:309
+#, kde-format
+msgid "Additional packages: "
+msgstr "قوشۇمچە بوغچا: "
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:316
+#, kde-format
+msgid "Additional modules: "
+msgstr "قوشۇمچە بۆلەك: "
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:323
+#, kde-format
+msgid "Local packages: "
+msgstr "يەرلىك بوغچا: "
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:330
+#, kde-format
+msgid "Replaced packages:"
+msgstr "ئالماشتۇرۇلغان بوغچا:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:337
+#, kde-format
+msgid "Removed packages:"
+msgstr "چىقىرىۋەتكەن بوغچا:"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:344
+#, fuzzy, kde-format
+#| msgctxt "@label OS updater message"
+#| msgid ""
+#| "<br/>This version is pinned and won't be automatically removed on updates."
+msgctxt "@label OS updater message"
+msgid ""
+"<br/>This version is pinned and won’t be automatically removed on updates."
+msgstr "<br/>بۇ نەشرى مىخلاندى ۋە ئۆزلۈكىدىن يېڭىلانغاندا چىقىرىۋېتىلمەيدۇ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:358
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:371
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:389
+#, kde-format
+msgctxt "@label OS vendor"
+msgid "Fedora Project"
+msgstr "Fedora قۇرۇلۇشى"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:398
+#, kde-format
+msgid "Currently booted version (pinned)"
+msgstr "نۆۋەتتىكى قوزغىتىلغان نەشرى (مىخلانغان)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:400
+#, kde-format
+msgid "Currently booted version"
+msgstr "نۆۋەتتىكى قوزغىتىلغان نەشرى"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:403
+#, kde-format
+msgid "Version that will be used after reboot"
+msgstr "قايتا قوزغىتىلغاندىن كېيىن ئىشلىتىدىغان نەشرى"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:405
+#, kde-format
+msgid "Fallback version (pinned)"
+msgstr "زاپاس نەشرى (مىخلانغان)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeResource.cpp:407
+#, kde-format
+msgid "Fallback version"
+msgstr "زاپاس نەشرى"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:36
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: No DBus interface provided. Please file a bug."
+msgstr ""
+"rpm-ostree ئارقا ئۇچى: ھېچقانداق DBus ئارايۈزى تەمىنلەنمىگەن. كەمتۈك مەلۇم "
+"قىلىڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:56
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Can not start a transaction for resource with an "
+"invalid format. Please file a bug."
+msgstr ""
+"rpm-ostree ئارقا ئۇچى: پىچىمى ئىناۋەتسىز مەنبە ئۈچۈن يۇمشاق دېتال "
+"جايلاشتۇرۇشنى قوزغىتالمايدۇ. كەمتۈك مەلۇم قىلىڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:76
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Can not rebase to an empty ref. Please file a bug."
+msgstr ""
+"rpm-ostree ئارقا ئۇچى: بوش نەقىلگە قايتا نىشانلىيالمايدۇ. كەمتۈك مەلۇم قىلىڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:94
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Unknown operation requested. Please file a bug."
+msgstr ""
+"rpm-ostree ئارقا ئۇچى: يوچۇن مەشغۇلات ئىلتىماس قىلىندى. كەمتۈك مەلۇم قىلىڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:156
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:179
+#, kde-format
+msgid ""
+"rpm-ostree transaction failed with:\n"
+"%1"
+msgstr ""
+"rpm-ostree بېجىرىدىغان ئىش مەغلۇپ بولدى:\n"
+"%1"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:240
+#, kde-format
+msgid "rpm-ostree backend: Error: Unknown resource format. Please file a bug."
+msgstr "rpm-ostree ئارقا ئۇچى: يوچۇن مەنبە پىچىمى. كەمتۈك مەلۇم قىلىڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:362
+#, kde-format
+msgid ""
+"Cancelling rpm-ostree transaction. This may take some time. Please wait."
+msgstr ""
+"rpm-ostree بېجىرىدىغان ئىشنى قالدۇرۇۋېتىۋاتىدۇ. بۇنىڭغا بىر ئاز ۋاقىت كېتىشى "
+"مۇمكىن. سەل كۈتۈڭ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:391
+#, kde-format
+msgid "Checking for a system update"
+msgstr "سىستېما يېڭىلىنىشىنى تەكشۈرۈۋاتىدۇ"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:394
+#, kde-format
+msgid ""
+"Downloading system update. Please be patient as progress is not reported."
+msgstr ""
+"سىستېما يېڭىلىنىشىنى چۈشۈرۈۋاتىدۇ. سەۋرچانلىق بىلەن كۈتۈڭ، يېڭىلاش جەريانى "
+"مەلۇم قىلىنمايدۇ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:397
+#, kde-format
+msgid "Updating the system. Please be patient as progress is not reported."
+msgstr ""
+"سىستېمىنى يېڭىلاۋاتىدۇ. سەۋرچانلىق بىلەن كۈتۈڭ، يېڭىلاش جەريانى مەلۇم "
+"قىلىنمايدۇ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:400
+#, kde-format
+msgid ""
+"Updating to the next major version. Please be patient as progress is not "
+"reported."
+msgstr ""
+"سىستېمىنىڭ كېيىنكى ئاساسىي نەشرىگە يېڭىلاۋاتىدۇ. سەۋرچانلىق بىلەن كۈتۈڭ، "
+"يېڭىلاش جەريانى مەلۇم قىلىنمايدۇ."
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:403
+#, kde-format
+msgid "Operation in progress (started outside of Wakka)"
+msgstr "مەشغۇلات قىلىنىۋاتىدۇ (Wakka نىڭ سىرتىدا قوزغىتىلغان)"
+
+#: libwakka/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:409
+#, kde-format
+msgid "Unknown transaction type"
+msgstr "يوچۇن بېجىرىدىغان ئىش تۈرى"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:22
+#, kde-format
+msgid "Channel: %1"
+msgstr "قانال: %1"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:31
+#, kde-format
+msgid "Channels for %1"
+msgstr "%1 نىڭ قانىلى"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:45
+#: libwakka/backends/SnapBackend/SnapResource.cpp:384
+#, kde-format
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: libwakka/backends/SnapBackend/qml/ChannelsButton.qml:57
+#, kde-format
+msgid "Switch"
+msgstr "ئۈزچات"
+
+#: libwakka/backends/SnapBackend/qml/PermissionsButton.qml:28
+#, kde-format
+msgid "Permissions for %1"
+msgstr "%1 نىڭ ئىجازىتى"
+
+#: libwakka/backends/SnapBackend/SnapBackend.cpp:42
+#, kde-format
+msgid "Snap"
+msgstr "قادا"
+
+#: libwakka/backends/SnapBackend/SnapResource.cpp:579
+#, kde-format
+msgid "Verified Publisher on snapcraft.io"
+msgstr "snapcraft.io دا دەلىللەنگەن تارقاتقۇچى"
+
+#: libwakka/backends/SnapBackend/SnapResource.cpp:581
+#, kde-format
+msgid "Starred Publisher on snapcraft.io"
+msgstr "snapcraft.io دىكى يۇلتۇزلۇق تارقاتقۇچى"
+
+#: libwakka/backends/SnapBackend/SnapTransaction.cpp:57
+#, kde-format
+msgid ""
+"This Snap application is not compatible with security sandboxing and will "
+"have full access to this system. Install it anyway?"
+msgstr ""
+"بۇ Snap پىروگرامما بىخەتەر قۇم قۇتا بىلەن ماسلاشمايدۇ ۋە سىستېمىنى تولۇق "
+"زىيارەت ئىجازىتىگە ئىگە بولىدۇ. ئۇنى ئورنىتىۋېرەمدۇ؟"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:149
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2"
+msgstr ""
+"«%1» نىڭ ئەپ ئېقىم سانلىق مەلۇماتىغا ئېرىشەلمىدى.<nl/><nl/>خاتالىق ئۇچۇرى: %2"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:154
+#, kde-format
+msgctxt "@info:status"
+msgid "No appstream URLs found for target “%1”"
+msgstr "«%1» نىشاننىڭ ھېچقانداق ئەپ ئېقىم تور ئادرېسىنى تاپالمىدى"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:165
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Failed to fetch the updates from <a href='%1'>%1</a>.<nl/><nl/>Error "
+"message: %2"
+msgstr ""
+"<a href='%1'>%1</a> دىن يېڭىلانمىغا ئېرىشەلمىدى.<nl/><nl/>خاتالىق ئۇچۇرى: %2"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:178
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to parse update metadata.<nl/><nl/>Error message: %1"
+msgstr "يېڭىلانما تەپسىلىي ئۇچۇرىنى يېشەلمىدى.<nl/><nl/>خاتالىق ئۇچۇرى: %1"
+
+#: libwakka/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:187
+#, kde-format
+msgctxt "@info:status"
+msgid "No components found in appstream metadata for target “%1”"
+msgstr "«%1» نىشاننىڭ ئەپ تەپسىلىي ئۇچۇرىدىكى ھېچقانداق بۆلەكنى تاپالمىدى"
+
+#: libwakka/WakkaBackendsFactory.cpp:128
+#, fuzzy, kde-format
+#| msgid ""
+#| "List all the backends we'll want to have loaded, separated by comma ','."
+msgid ""
+"List all the backends we’ll want to have loaded, separated by comma “,”."
+msgstr ""
+"«,» پەش بىلەن ئايرىلغان، يۈكلىمەكچى بولغان بارلىق ئارقا ئۇچ تىزىمىنى "
+"كۆرسىتىدۇ."
+
+#: libwakka/resources/AbstractResource.cpp:113
+#, kde-format
+msgid "Broken"
+msgstr "بۇزۇلغان"
+
+#: libwakka/resources/AbstractResource.cpp:115
+#, kde-format
+msgid "Available"
+msgstr "ئىشلەتكىلى بولىدۇ"
+
+#: libwakka/resources/AbstractResource.cpp:119
+#, kde-format
+msgid "Upgradeable"
+msgstr "يۈكسەلدۈرگىلى بولىدۇ"
+
+#: libwakka/resources/AbstractResource.cpp:259
+#, kde-format
+msgid "Launch"
+msgstr "قوزغات"
+
+#: libwakka/resources/AbstractResource.cpp:270
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@info 'Refresh' is used as a noun here, and %1 is an app's version number"
+#| msgid "Refresh of version %1"
+msgctxt ""
+"@info 'Refresh' is used as a noun here. An app or runtime got updated "
+"without changing the user-facing version number %1"
+msgid "Refresh of version %1"
+msgstr "%1 نىڭ يېڭىلانغان نەشرى"
+
+#: libwakka/resources/AbstractResource.cpp:280
+#, kde-format
+msgctxt "Do not translate or alter \\u009C"
+msgid "%1 → %2%1 → %2%2"
+msgstr "%1 → %2%1 → %2%2"
+
+#: libwakka/resources/AbstractResourcesBackend.cpp:160
+#, kde-format
+msgid "Please verify Internet connectivity"
+msgstr "ئىنتېرنېت باغلىنىشىنى تەكشۈرۈڭ"
+
+#: libwakka/resources/ResourcesModel.cpp:104
+#, kde-format
+msgid "Refresh"
+msgstr "يېڭىلا"
+
+#: libwakka/resources/ResourcesModel.cpp:392
+#, kde-format
+msgctxt "@info:status %1 is the name of a source of updates"
+msgid "Refreshing %1"
+msgstr "%1 نى يېڭىلاۋاتىدۇ"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:561
+#, kde-format
+msgctxt "@label"
+msgid "Applications"
+msgstr "پىروگرامما"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:563
+#, kde-format
+msgctxt "@label"
+msgid "Addons"
+msgstr "قوشۇلما"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:565
+#, kde-format
+msgctxt "@label"
+msgid "Application Support"
+msgstr "پىروگرامما قوللاش"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:567
+#, kde-format
+msgctxt "@label"
+msgid "System"
+msgstr "سىستېما"
+
+#: libwakka/resources/ResourcesProxyModel.cpp:809
+#, kde-format
+msgctxt "an approximation number, like 3000+"
+msgid "%1+"
+msgstr "%1+"
+
+#: libwakka/resources/ResourcesUpdatesModel.cpp:111
+#, kde-format
+msgid "Updates"
+msgstr "يېڭىلانما"
+
+#: libwakka/Transaction/Transaction.cpp:126
+#, kde-format
+msgctxt "@label Download rate"
+msgid "%1/s"
+msgstr "%1/s"
+
+#: libwakka/Transaction/TransactionModel.cpp:79
+#, kde-format
+msgctxt "@info:status"
+msgid "Waiting"
+msgstr "كۈتۈۋاتىدۇ"
+
+#: libwakka/Transaction/TransactionModel.cpp:81
+#, kde-format
+msgctxt "@info:status"
+msgid "Downloading"
+msgstr "چۈشۈرۈۋاتىدۇ"
+
+#: libwakka/Transaction/TransactionModel.cpp:85
+#, kde-format
+msgctxt "@info:status"
+msgid "Installing"
+msgstr "ئورنىتىۋاتىدۇ"
+
+#: libwakka/Transaction/TransactionModel.cpp:87
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing"
+msgstr "چىقىرىۋېتىۋاتىدۇ"
+
+#: libwakka/Transaction/TransactionModel.cpp:89
+#, kde-format
+msgctxt "@info:status"
+msgid "Changing Addons"
+msgstr "قوشۇلمىنى ئۆزگەرتىۋاتىدۇ"
+
+#: libwakka/Transaction/TransactionModel.cpp:93
+#, kde-format
+msgctxt "@info:status"
+msgid "Done"
+msgstr "تامام"
+
+#: libwakka/Transaction/TransactionModel.cpp:95
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed"
+msgstr "مەغلۇپ بولدى"
+
+#: libwakka/Transaction/TransactionModel.cpp:97
+#, kde-format
+msgctxt "@info:status"
+msgid "Cancelled"
+msgstr "ئەمەلدىن قالدۇرۇلدى"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:138
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Applications"
+msgstr "پىروگرامما"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:139
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Application Support"
+msgstr "پىروگرامما قوللاش"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:140
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "System Software"
+msgstr "سىستېما يۇمشاق دېتالى"
+
+#: libwakka/UpdateModel/UpdateModel.cpp:141
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Addons"
+msgstr "قوشۇلما"
+
+#~ msgctxt "Category"
+#~ msgid "CD and DVD"
+#~ msgstr "CD ۋە DVD"
+
+#~ msgctxt ""
+#~ "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
+#~ "though)"
+#~ msgid ""
+#~ "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
+#~ "it with the supported version provided by <resource>%2</resource>?"
+#~ msgstr ""
+#~ "<resource>%1</resource> ئەمدى يېڭىلاشنى تاپشۇرۇۋالمايدۇ.<nl/><nl/>ئۇنى "
+#~ "<resource>%2</resource> تەمىنلىگەن قوللايدىغان نەشرىگە ئالماشتۇرامسىز؟"
+
+#~ msgid "Delete settings and user data"
+#~ msgstr "تەڭشەك ۋە ئىشلەتكۈچى سانلىق مەلۇماتىنى ئۆچۈر"
+
+#~ msgctxt "@info:status"
+#~ msgid "Starting"
+#~ msgstr "باشلاۋاتىدۇ"
+
+#~ msgid "Retrieving size information"
+#~ msgstr "چوڭلۇق ئۇچۇرىغا ئېرىشىۋاتىدۇ"
+
+#~ msgid "%2 (plus %1 dependency)"
+#~ msgid_plural "%2 (plus %1 dependencies)"
+#~ msgstr[0] "%2 (يەنە %1 تايىنىدىغان بوغچا)"
+
+#~ msgctxt "Category"
+#~ msgid "Developer Tools"
+#~ msgstr "ئىجادىيەت"
+
+#~| msgctxt "@item:inlistbox Filters updates in the history view"
+#~| msgid "Updates"
+#~ msgctxt "Category"
+#~ msgid "System Settings"
+#~ msgstr "يېڭىلانمىلار"
+
+#~| msgctxt "@item:inlistbox Filters all changes in the history view"
+#~| msgid "All changes"
+#~ msgid "%1 channels"
+#~ msgstr "بارلىق ئۆزگىرىشلەر"
+
+#~| msgctxt "Category"
+#~| msgid "Internet"
+#~ msgctxt ""
+#~ "Open Age Ratings Service (https://hughsie.github.io/oars) description of "
+#~ "content with some intense themes, such as somewhat realistic violence, "
+#~ "references to sexuality, or adult profanity"
+#~ msgid "Moderate Content"
+#~ msgstr "ئىنتېرنېت"
+
+#~| msgctxt "Category"
+#~| msgid "Internet"
+#~ msgctxt ""
+#~ "Open Age Ratings Service (https://hughsie.github.io/oars) description of "
+#~ "mature content that could be quite objectionable or unsuitable for young "
+#~ "audiences, such as realistic graphic violence, extreme profanity or "
+#~ "nudity, or glorification of drug use"
+#~ msgid "Intense Content"
+#~ msgstr "ئىنتېرنېت"
+
+#~| msgctxt "@info Status information, widget title"
+#~| msgid "Downloading Packages"
+#~ msgid "Downloading system update"
+#~ msgstr "بوغچىلارنى چۈشۈرۈۋاتىدۇ"
+
+#~| msgctxt ""
+#~| "@item:inlistbox Human-readable name for the Debian package section \"base"
+#~| "\""
+#~| msgid "Base System"
+#~ msgid "Updating the system"
+#~ msgstr "ئاساسى سىستېما"
+
+#~| msgctxt "@info:status Requested action"
+#~| msgid "Upgrade"
+#~ msgid "Upgrade to %1 %2"
+#~ msgstr "يۈكسەلدۈر"
+
+#~| msgctxt "@info license"
+#~| msgid "Unknown"
+#~ msgid "Unknown size"
+#~ msgstr "نامەلۇم"
+
+#~| msgctxt "@info:status Requested action"
+#~| msgid "Remove"
+#~ msgid "Remote: "
+#~ msgstr "چىقىرىۋەت"
+
+#~| msgid "%1 (%2)"
+#~ msgctxt "version (branch)"
+#~ msgid "%1 (%2)"
+#~ msgstr "%1 (%2)"
+
+#~| msgid "Applications"
+#~ msgctxt "Category"
+#~ msgid "Applications"
+#~ msgstr "پروگراممىلار"
+
+#~| msgid "%1 (%2)"
+#~ msgctxt "origin (backend name)"
+#~ msgid "%1 (%2)"
+#~ msgstr "%1 (%2)"
+
+#~| msgctxt "@label The software source that this package comes from"
+#~| msgid "Origin:"
+#~ msgid "Origin: "
+#~ msgstr "مەنبە:"
+
+#~| msgctxt "@info Status information, widget title"
+#~| msgid "Waiting"
+#~ msgid "Waiting..."
+#~ msgstr "كۈتۈۋاتىدۇ"
+
+#~| msgctxt "@info:status Requested action"
+#~| msgid "Remove"
+#~ msgid "Remove..."
+#~ msgstr "چىقىرىۋەت"
+
+#~| msgctxt "@info:status"
+#~| msgid "Downloading"
+#~ msgid "Downloading..."
+#~ msgstr "چۈشۈرۈۋاتىدۇ"
+
+#~ msgid "Installing..."
+#~ msgstr "ئورنىتىۋاتىدۇ..."
+
+#~| msgctxt "@item:inlistbox Filters updates in the history view"
+#~| msgid "Updates"
+#~ msgid "Update"
+#~ msgstr "يېڭىلانمىلار"
+
+#~| msgctxt "@info:status Package state"
+#~| msgid "Not Installed"
+#~ msgid "Not Invokable"
+#~ msgstr "قاچىلانمىدى"
+
+#~| msgid "Upgradeable"
+#~ msgid "Upgrade available"
+#~ msgstr "يۈكشەلدۈرگىلى بولىدۇ"
+
+#~| msgctxt "@title:window"
+#~| msgid "Media Change Required"
+#~ msgid "Restart is required"
+#~ msgstr "ۋاسىتە ئۆزگەرتىش زۆرۈر"
+
+#~| msgctxt "@title:window"
+#~| msgid "Media Change Required"
+#~ msgid "Session restart is required"
+#~ msgstr "ۋاسىتە ئۆزگەرتىش زۆرۈر"
+
+#~| msgctxt "@item:inlistbox Filters updates in the history view"
+#~| msgid "Updates"
+#~ msgid "Updates:"
+#~ msgstr "يېڭىلانمىلار"
+
+#~| msgid "%1 (%2)"
+#~ msgctxt "description (url)"
+#~ msgid "%1 (%2)"
+#~ msgstr "%1 (%2)"
+
+#~ msgctxt "@item:intext Remaining time"
+#~ msgid "%1 remaining"
+#~ msgstr "%1  قالدى"
+
+#~ msgid "%1 has been updated"
+#~ msgstr "%1 يېڭىلىنىپ بولغان"
+
+#~| msgid "Available updates"
+#~ msgid "Available backends:\n"
+#~ msgstr "بار يېڭىلانمىلار"
+
+#~| msgid "Applications"
+#~ msgctxt "Category"
+#~ msgid "Application Addons"
+#~ msgstr "پروگراممىلار"
+
+#~| msgctxt ""
+#~| "@item:inlistbox Human-readable name for the Debian package section \"vcs"
+#~| "\""
+#~| msgid "Version Control Systems"
+#~ msgctxt "Category"
+#~ msgid "Version Control"
+#~ msgstr "نەشر باشقۇرۇش سىستېمىلىرى"
+
+#~ msgctxt "@info license"
+#~ msgid "Open Source"
+#~ msgstr "ئوچۇق مەنبە"
+
+#~ msgctxt "@info license"
+#~ msgid "Unknown"
+#~ msgstr "نامەلۇم"
+
+#~ msgctxt "@title:window"
+#~ msgid "Media Change Required"
+#~ msgstr "ۋاسىتە ئۆزگەرتىش زۆرۈر"
+
+#~ msgctxt "@label"
+#~ msgid "Please insert %1 into <filename>%2</filename>"
+#~ msgstr "%1 نى <filename>%2</filename> غا قىستۇرۇڭ"
+
+#~ msgctxt "@title:window"
+#~ msgid "Warning - Unverified Software"
+#~ msgstr "دىققەت - تەكشۈرۈلمىگەن يۇمشاق دېتال"
+
+#~ msgctxt "@info Status info, widget title"
+#~ msgid "Starting"
+#~ msgstr "باشلاۋاتىدۇ..."
+
+#~ msgctxt "@info Status info, widget title"
+#~ msgid "Waiting for Authentication"
+#~ msgstr "دەلىللەشنى كۈتۈۋاتىدۇ‏"
+
+#~ msgctxt "@info Status information, widget title"
+#~ msgid "Waiting"
+#~ msgstr "كۈتۈۋاتىدۇ"
+
+#~ msgctxt "@info Status info"
+#~ msgid "Waiting for other software managers to quit"
+#~ msgstr ""
+#~ "باشقا يۇمشاق دېتال باشقۇرۇش پروگراممىلىرىنىڭ تاماملىنىشىنى كۈتۈۋاتىدۇ"
+
+#~ msgctxt "@info Status info"
+#~ msgid "Waiting for required medium"
+#~ msgstr "زۆرۈر بولغان CD/DDV نى كۈتۈۋاتىدۇ"
+
+#~ msgctxt "@info Status info"
+#~ msgid "Loading Software List"
+#~ msgstr "يۇمشاق دېتال تىزىمىنى ئوقۇۋاتىدۇ"
+
+#~ msgctxt "@info Status information, widget title"
+#~ msgid "Updating software sources"
+#~ msgstr "يۇمشاق دېتال مەنبەلىرىنى يېڭىلاۋاتىدۇ"
+
+#~ msgctxt "@info Status information, widget title"
+#~ msgid "Finished"
+#~ msgstr "تاماملاندى"
+
+#~ msgctxt "@label Line edit click message"
+#~ msgid "Search"
+#~ msgstr "ئىزدە"
+
+#~ msgctxt "@item:inlistbox Filters installations in the history view"
+#~ msgid "Installations"
+#~ msgstr "ئورنىتىلغانلىرى"
+
+#~ msgctxt "@item:inlistbox Filters removals in the history view"
+#~ msgid "Removals"
+#~ msgstr "ئۆچۈرۈلگەنلىرى"
+
+#~ msgctxt "@title:column"
+#~ msgid "Date"
+#~ msgstr "چېسلا"
+
+#~ msgctxt "@info:status describes a past-tense action"
+#~ msgid "Installed"
+#~ msgstr "ئورنىتىلغان"
+
+#~ msgctxt "@info:status describes a past-tense action"
+#~ msgid "Upgraded"
+#~ msgstr "يۈكسەلدۈرۈلگەن"
+
+#~ msgctxt "@info:status Package state"
+#~ msgid "Installed"
+#~ msgstr "ئورنىتىلغان"
+
+#~ msgctxt "@info:status Package state"
+#~ msgid "Upgradeable"
+#~ msgstr "يۈكشەلدۈرگىلى بولىدۇ"
+
+#~ msgctxt "@info:status Package state"
+#~ msgid "Broken"
+#~ msgstr "بۇزۇلغان"
+
+#~| msgid "Installed"
+#~ msgctxt "@info:status Package state"
+#~ msgid "Install Broken"
+#~ msgstr "ئورنىتىلغان"
+
+#~| msgctxt "@title:window"
+#~| msgid "Download failed"
+#~ msgctxt "@info:status Package state"
+#~ msgid "Not Downloadable"
+#~ msgstr "چۈشۈرۈش مەغلۇپ بولدى."
+
+#~ msgctxt "@info:status Requested action"
+#~ msgid "Purge"
+#~ msgstr "پاكىزلا"
+
+#~| msgctxt "Category"
+#~| msgid "Version Control"
+#~ msgctxt "@info:status Package state"
+#~ msgid "Version overridden"
+#~ msgstr "نەشر باشقۇرۇش سىستېمىلىرى"
+
+#~| msgid "Broken"
+#~ msgctxt "@info:status Package state"
+#~ msgid "Policy Broken"
+#~ msgstr "بۇزۇلغان"
+
+#~ msgctxt "@info:status Package locked at a certain version"
+#~ msgid "Locked"
+#~ msgstr "قۇلۇپلانغان"
+
+#~ msgctxt "@title:window"
+#~ msgid "Low Disk Space"
+#~ msgstr "دىسكىدىكى بوشلۇق ئاز"
+
+#~ msgctxt "@title:window"
+#~ msgid "Authentication error"
+#~ msgstr "كىملىك دەلىللەش خاتالىقى"
+
+#~ msgctxt "@title:window"
+#~ msgid "Unexpected Error"
+#~ msgstr "كۈتۈلمىگەن خاتالىق"
+
+#~ msgctxt "@label"
+#~ msgid ""
+#~ "The package system could not be initialized, your configuration may be "
+#~ "broken."
+#~ msgstr ""
+#~ "بوغچا سىستېمىسىنى دەسلەپلەشتۈرگىلى بولمىدى. سەپلىمىڭىز بۇزۇلغاندەك قىلىدۇ."
+
+#~ msgctxt "@label"
+#~ msgid ""
+#~ "Another application seems to be using the package system at this time. "
+#~ "You must close all other package managers before you will be able to "
+#~ "install or remove any packages."
+#~ msgstr ""
+#~ "باشقا بىر پروگرامما بوغچا سىستېمىسىنى ئىشلىتىۋاتقاندەك قىلىدۇ. بوغچىنى "
+#~ "ئورنىتىش ياكى چىقىرىۋېتىش ئۈچۈن باشقا بارلىق بوغچا باشقۇرغۇچلارنى "
+#~ "يېپىشىڭىز كېرەك."
+
+#~ msgctxt "@label"
+#~ msgid "Could not download packages"
+#~ msgstr "بوغچىلارنى چۈشۈرگىلى بولمىدى"
+
+#~ msgctxt "@label"
+#~ msgid "An error occurred while applying changes:"
+#~ msgstr "ئۆزگىرىشلەرنى قوللىنىۋاتقاندا تۆۋەندىكىدەك خاتالىق كۆرۈلدى:"
+
+#~ msgctxt "@action"
+#~ msgid "Read Markings..."
+#~ msgstr "بەلگە قويۇلغانلىرىنى ئوقۇش..."
+
+#~ msgctxt "@action"
+#~ msgid "Save Markings As..."
+#~ msgstr "بەلگە قويۇلغاننى باشقا نامدا ساقلاش..."
+
+#~ msgctxt "@action"
+#~ msgid "Save Package Download List..."
+#~ msgstr "بوغچا چۈشۈرۈش تىزىمىنى ساقلاش…"
+
+#~ msgctxt "@action"
+#~ msgid "Download Packages From List..."
+#~ msgstr "تىزىملىكتىن بوغچىلارنى چۈشۈرۈش…"
+
+#~ msgctxt "@action::inmenu"
+#~ msgid "History..."
+#~ msgstr "ئىز…"
+
+#~ msgctxt "@action"
+#~ msgid "Upgrade"
+#~ msgstr "يۈكسەلدۈر"
+
+#~ msgctxt "@title:window"
+#~ msgid "Choose a Directory"
+#~ msgstr "مۇندەرىجە تاللاش"
+
+#~ msgctxt "@label The label used for viewing all members of this category"
+#~ msgid "All"
+#~ msgstr "ھەممىسى"
+
+#~| msgctxt "@info license"
+#~| msgid "Unknown"
+#~ msgctxt "Category"
+#~ msgid "Unknown"
+#~ msgstr "نامەلۇم"
+
+#~| msgctxt "@info:status"
+#~| msgid "Downloading"
+#~ msgid "Started downloading %1..."
+#~ msgstr "چۈشۈرۈۋاتىدۇ"
+
+#~| msgctxt "@info:status"
+#~| msgid "Downloading"
+#~ msgctxt "@label Column label"
+#~ msgid "Download Size"
+#~ msgstr "چۈشۈرۈۋاتىدۇ"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"admin"
+#~ "\""
+#~ msgid "System Administration"
+#~ msgstr "سىستېما باشقۇرۇش"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"comm"
+#~ "\""
+#~ msgid "Communication"
+#~ msgstr "ئالاقە"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section "
+#~ "\"database\""
+#~ msgid "Databases"
+#~ msgstr "ساندان"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"doc\""
+#~ msgid "Documentation"
+#~ msgstr "قوللانمىلار"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"debug"
+#~ "\""
+#~ msgid "Debug"
+#~ msgstr "سازلا"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section "
+#~ "\"editors\""
+#~ msgid "Editors"
+#~ msgstr "تەھرىرلىگۈچ"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section "
+#~ "\"electronics\""
+#~ msgid "Electronics"
+#~ msgstr "ئېلېكترونىكا"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section "
+#~ "\"embedded\""
+#~ msgid "Embedded Devices"
+#~ msgstr "سىڭدۈرمە ئۈسكۈنىلەر"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"fonts"
+#~ "\""
+#~ msgid "Fonts"
+#~ msgstr "خەت نۇسخىلىرى"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"gnome"
+#~ "\""
+#~ msgid "GNOME Desktop Environment"
+#~ msgstr "گىنوم ئۈستەلئۈستى"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section "
+#~ "\"graphics\""
+#~ msgid "Graphics"
+#~ msgstr "گرافىك"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"libs"
+#~ "\""
+#~ msgid "Libraries"
+#~ msgstr "ئامبارلار"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section "
+#~ "\"localization\""
+#~ msgid "Localization"
+#~ msgstr "يەرلىكلەشتۈرۈش"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"mail"
+#~ "\""
+#~ msgid "Email"
+#~ msgstr "ئېلخەت"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"math"
+#~ "\""
+#~ msgid "Mathematics"
+#~ msgstr "ماتېماتىكا"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"net\""
+#~ msgid "Networking"
+#~ msgstr "تور"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"news"
+#~ "\""
+#~ msgid "Newsgroups"
+#~ msgstr "خەۋەر گۇرۇپپىسى"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"sound"
+#~ "\""
+#~ msgid "Multimedia"
+#~ msgstr "كۆپ ۋاسىتە"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"vcs\""
+#~ msgid "Version Control Systems"
+#~ msgstr "نەشر باشقۇرۇش سىستېمىلىرى"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section \"web\""
+#~ msgid "Internet"
+#~ msgstr "ئىنتېرنېت"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section "
+#~ "\"unknown\""
+#~ msgid "Unknown"
+#~ msgstr "نامەلۇم"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Human-readable name for the Debian package section "
+#~ "\"education\""
+#~ msgid "Education"
+#~ msgstr "مائارىپ"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Common"
+#~ msgstr "ئورتاق"
+
+#~ msgctxt "@item:inlistbox CPU architecture"
+#~ msgid "32-bit"
+#~ msgstr "32 بىتلىق"
+
+#~ msgctxt "@item:inlistbox CPU architecture"
+#~ msgid "64-bit"
+#~ msgstr "64 بىتلىق"
+
+#~ msgctxt "@item:inlistbox PU architecture"
+#~ msgid "Power PC"
+#~ msgstr "Power PC"
+
+#~| msgid "Show the number of available updates"
+#~ msgid "Show notifications for available updates"
+#~ msgstr "بار يېڭىلانمىلارنىڭ سانىنى كۆرسىتىدۇ"
+
+#~ msgid "Show the number of available updates"
+#~ msgstr "بار يېڭىلانمىلارنىڭ سانىنى كۆرسىتىدۇ"
+
+#~| msgid "Notification type:"
+#~ msgid "Muon Notification Daemon"
+#~ msgstr "ئۇقتۇرۇش تىپى:"
+
+#~| msgid "Show notifications for:"
+#~ msgid "A Notification Daemon for Muon"
+#~ msgstr "تۆۋەندىكى ئۇقتۇرۇشلارنى كۆرسەتسۇن:"
+
+#~| msgid "Applications in your system"
+#~ msgid "A security update is available for your system."
+#~ msgstr "سىستېمڭىزدىكى پروگراممىلار"
+
+#~| msgid "Applications in your system"
+#~ msgid "An update is available for your system!"
+#~ msgstr "سىستېمڭىزدىكى پروگراممىلار"
+
+#~| msgid "Applications Backend"
+#~ msgid "Akabei Backend"
+#~ msgstr "پروگراممالىرنىڭ ئارقا ئۇچى"
+
+#~| msgid "Applications in your system"
+#~ msgid "Chakra-Applications in your system"
+#~ msgstr "سىستېمڭىزدىكى پروگراممىلار"
+
+#~ msgid "Applications Backend"
+#~ msgstr "پروگراممالىرنىڭ ئارقا ئۇچى"
+
+#~ msgid "Applications in your system"
+#~ msgstr "سىستېمڭىزدىكى پروگراممىلار"
+
+#~| msgctxt "@info Status information, widget title"
+#~| msgid "Finished"
+#~ msgid "Finished."
+#~ msgstr "تاماملاندى"
+
+#~ msgid "Use both popups and tray icons"
+#~ msgstr "سەكرىمە ۋە قونداق سىنبەلگىلىرى"
+
+#~ msgid "Tray icons only"
+#~ msgstr "قونداق سىنبەلگىسىلا"
+
+#~ msgid "Popup notifications only"
+#~ msgstr "سەكرىمە ئۇقتۇرۇشلا"
+
+#~ msgctxt "@info:status Progress text when done"
+#~ msgid "Done"
+#~ msgstr "تامام"
+
+#~ msgctxt "@label"
+#~ msgid "The size of the downloaded items did not equal the expected size."
+#~ msgstr "چۈشۈرگەن تۈرلەرنىڭ چوڭلۇقى ئويلىغاندىكىدەك ئەمەس."
+
+#~ msgctxt "@title:window"
+#~ msgid "Size Mismatch"
+#~ msgstr "چوڭلۇقى ماسلاشمىدى"
+
+#~ msgctxt "@label Shows which package failed"
+#~ msgid "Package: %1"
+#~ msgstr "بوغچا: %1"
+
+#~ msgctxt "@title:window"
+#~ msgid "Commit error"
+#~ msgstr "تاپشۇرۇش خاتالىقى"
+
+#~ msgctxt "@label Label preceding the package maintainer"
+#~ msgid "Maintainer:"
+#~ msgstr "مەسئۇلى:"
+
+#~ msgctxt "@label Label preceding the package size"
+#~ msgid "Installed Size:"
+#~ msgstr "ئورنىتىلغان چوڭلۇقى:"
+
+#~ msgctxt "@action:button"
+#~ msgid "Installation"
+#~ msgstr "قاچىلاش"
+
+#~ msgctxt "@action:button"
+#~ msgid "Removal"
+#~ msgstr "چىقىرىش"
+
+#~ msgctxt "@action:button"
+#~ msgid "Purge"
+#~ msgstr "پاكىزلا"
+
+#~ msgctxt "@title:column"
+#~ msgid "Size"
+#~ msgstr "چوڭلۇقى"
+
+#~ msgctxt "@title:column"
+#~ msgid "Progress"
+#~ msgstr "سۈرئەت"
+
+#~ msgctxt "@info:status Progress text when a download is ignored"
+#~ msgid "Ignored"
+#~ msgstr "پەرۋا قىلمىدى"
+
+#~ msgid "Status"
+#~ msgstr "ھالەت"
+
+#~ msgctxt "@title:tab"
+#~ msgid "Details"
+#~ msgstr "تەپسىلاتى"
+
+#~ msgctxt "@title:tab"
+#~ msgid "Technical Details"
+#~ msgstr "تېخنىكىلىق تەپسىلات"
+
+#~ msgctxt "@title:window"
+#~ msgid "Screenshot"
+#~ msgstr "ئېكران كەسمىسى"
