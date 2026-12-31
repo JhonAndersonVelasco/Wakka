@@ -11,14 +11,37 @@
 #include <AppStreamQt/launchable.h>
 #include <AppStreamQt/release.h>
 #include <AppStreamQt/screenshot.h>
+#include <alpm.h>
 #include <appstream/AppStreamUtils.h>
 #include <KIO/ApplicationLauncherJob>
 #include <KLocalizedString>
 #include <KService>
+#include <QDir>
+#include <QFile>
 #include <QJsonArray>
+#include <QJsonDocument>
 #include <QJsonObject>
+#include <QRegularExpression>
+#include <algorithm>
 
 using namespace Qt::StringLiterals;
+
+namespace
+{
+int configuredPreviousVersions()
+{
+    QString settingsPath = QDir::homePath() + QStringLiteral("/.config/wakka/settings.json");
+    if (!QFile::exists(settingsPath)) {
+        settingsPath = QDir::homePath() + QStringLiteral("/.config/jav-pkgadmin/settings.json");
+    }
+    QFile file(settingsPath);
+    if (!file.open(QIODevice::ReadOnly)) {
+        return 1;
+    }
+    const QJsonObject settings = QJsonDocument::fromJson(file.readAll()).object();
+    return qBound(0, settings.value(QStringLiteral("packageVersionsToKeep")).toInt(1), 3);
+}
+}
 
 ArchResource::ArchResource(const ArchPackageInfo &info, ArchBackend *parent)
     : AbstractResource(parent)
@@ -182,6 +205,58 @@ QString ArchResource::installedVersion() const
 QString ArchResource::availableVersion() const
 {
     return !m_info.availableVersion.isEmpty() ? m_info.availableVersion : m_info.installedVersion;
+}
+
+QStringList ArchResource::previousVersions() const
+{
+    const int keep = configuredPreviousVersions();
+    if (!m_info.isInstalled || keep == 0 || m_info.installedVersion.isEmpty()) {
+        return {};
+    }
+
+    QDir cacheDir(QStringLiteral("/var/cache/pacman/pkg"));
+    const QRegularExpression archivePattern(QStringLiteral("^%1-(.+)-[^-]+\\.pkg\\.tar\\.(?:zst|xz|gz)$")
+                                                .arg(QRegularExpression::escape(m_info.packageName)));
+    QStringList versions;
+    const QByteArray installed = m_info.installedVersion.toUtf8();
+    for (const QString &fileName : cacheDir.entryList(QDir::Files)) {
+        const auto match = archivePattern.match(fileName);
+        if (!match.hasMatch()) {
+            continue;
+        }
+        const QString version = match.captured(1);
+        if (alpm_pkg_vercmp(version.toUtf8().constData(), installed.constData()) < 0 && !versions.contains(version)) {
+            versions.append(version);
+        }
+    }
+    std::sort(versions.begin(), versions.end(), [](const QString &a, const QString &b) {
+        const QByteArray aVersion = a.toUtf8();
+        const QByteArray bVersion = b.toUtf8();
+        return alpm_pkg_vercmp(aVersion.constData(), bVersion.constData()) > 0;
+    });
+    versions.resize(qMin(versions.size(), static_cast<qsizetype>(keep)));
+    return versions;
+}
+
+bool ArchResource::supportsRollback() const
+{
+    return m_info.isInstalled;
+}
+
+QString ArchResource::cachedArchiveForVersion(const QString &version) const
+{
+    if (!previousVersions().contains(version)) {
+        return {};
+    }
+    QDir cacheDir(QStringLiteral("/var/cache/pacman/pkg"));
+    const QRegularExpression archivePattern(QStringLiteral("^%1-%2-[^-]+\\.pkg\\.tar\\.(?:zst|xz|gz)$")
+                                                .arg(QRegularExpression::escape(m_info.packageName), QRegularExpression::escape(version)));
+    for (const QString &fileName : cacheDir.entryList(QDir::Files)) {
+        if (archivePattern.match(fileName).hasMatch()) {
+            return cacheDir.filePath(fileName);
+        }
+    }
+    return {};
 }
 
 QString ArchResource::longDescription()

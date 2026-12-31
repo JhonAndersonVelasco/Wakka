@@ -20,35 +20,54 @@ SCHEDULES_FILE = CONFIG_DIR / "schedules.json"
 STATUS_FILE = STATE_DIR / "scheduler_status.json"
 
 
-def notify_desktop(title: str, body: str, urgency: str = "normal", icon: str = "wakka") -> None:
-    # Notify running Wakka via D-Bus if available, otherwise fallback to notify-send
-    try:
-        res = subprocess.run(
-            [
-                "dbus-send",
-                "--session",
-                "--type=method_call",
-                "--dest=org.kde.wakka",
-                "/Wakka",
-                "org.javos.wakka.NotifyEvent",
-                f"string:{urgency}",
-                f"string:{title}",
-                f"string:{body}",
-            ],
-            capture_output=True,
-            timeout=3,
-        )
-        if res.returncode == 0:
-            return
-    except Exception:
-        pass
+WAKKA_DBUS_NAME = "org.kde.wakka"
+WAKKA_DBUS_PATH = "/Wakka"
+WAKKA_DBUS_INTERFACE = "org.javos.wakka"
 
+
+def dbus_call(method: str, *args: str) -> bool:
+    # --print-reply is required so dbus-send reports an error when Wakka is not
+    # running; without it dbus-send exits 0 even if the call failed.
+    cmd = [
+        "dbus-send",
+        "--session",
+        "--type=method_call",
+        "--print-reply",
+        f"--dest={WAKKA_DBUS_NAME}",
+        WAKKA_DBUS_PATH,
+        f"{WAKKA_DBUS_INTERFACE}.{method}",
+    ]
+    cmd.extend(args)
+    try:
+        res = subprocess.run(cmd, capture_output=True, timeout=3)
+        return res.returncode == 0
+    except Exception:
+        return False
+
+
+def notify_running_wakka(urgency: str, title: str, body: str) -> bool:
+    return dbus_call("NotifyEvent", f"string:{urgency}", f"string:{title}", f"string:{body}")
+
+
+def notify_system(title: str, body: str, urgency: str = "normal", icon: str = "wakka") -> None:
     notify_send = shutil.which("notify-send")
     if notify_send:
         subprocess.run(
             [notify_send, "-a", "Wakka", "-i", icon, "-u", urgency, title, body],
             capture_output=True,
         )
+
+
+def notify_desktop(title: str, body: str, urgency: str = "normal", icon: str = "wakka") -> None:
+    # Notify running Wakka via D-Bus if available, otherwise fallback to notify-send
+    if notify_running_wakka(urgency, title, body):
+        return
+    notify_system(title, body, urgency, icon)
+
+
+def refresh_running_wakka() -> bool:
+    """Ask a running Wakka to refresh its update state so tray, window and notifications stay in sync."""
+    return dbus_call("RefreshUpdates")
 
 
 def update_status(task: str, status: str, summary: str) -> None:
@@ -96,12 +115,20 @@ def run_updates_task() -> int:
         if l.strip() and not l.startswith("JAV_STATUS:") and "->" in l
     ]
     count = len(lines)
+    msg = ""
     if count > 0:
         msg = f"Hay {count} actualizaciones disponibles (descargadas a caché listas para instalar)."
         update_status("updates", "updates_available", msg)
-        notify_desktop("Actualizaciones disponibles en JavOS", msg, "normal", "system-software-update")
     else:
         update_status("updates", "ok", "Sistema al día")
+
+    if refresh_running_wakka():
+        # The running app refetches repo + AUR updates and updates its own tray,
+        # window and update notification from the canonical count.
+        return 0
+
+    if count > 0:
+        notify_system("Actualizaciones disponibles en JavOS", msg, "normal", "system-software-update")
     return 0
 
 
@@ -127,6 +154,15 @@ def clean_user_dir(path: Path) -> int:
 def run_cleaner_task() -> int:
     cfg = load_config().get("cleaner", {})
     profile = cfg.get("profile", "safe")
+    package_versions = 1
+    try:
+        settings_path = Path.home() / ".config" / "wakka" / "settings.json"
+        if not settings_path.exists():
+            settings_path = Path.home() / ".config" / "jav-pkgadmin" / "settings.json"
+        settings = json.loads(settings_path.read_text(encoding="utf-8"))
+        package_versions = max(0, min(3, int(settings.get("packageVersionsToKeep", 1))))
+    except (OSError, json.JSONDecodeError, TypeError, ValueError):
+        pass
     freed = 0
 
     freed += clean_user_dir(Path.home() / ".cache" / "thumbnails")
@@ -139,7 +175,7 @@ def run_cleaner_task() -> int:
         freed += clean_user_dir(Path.home() / ".cache" / "paru")
 
     proc = subprocess.run(
-        ["/usr/bin/pkexec", "/usr/lib/wakka/wakka-helper-bg", "scheduled-clean", "--targets", *targets],
+        ["/usr/bin/pkexec", "/usr/lib/wakka/wakka-helper-bg", "scheduled-clean", "--keep", str(package_versions + 1), "--targets", *targets],
         capture_output=True,
         text=True,
     )

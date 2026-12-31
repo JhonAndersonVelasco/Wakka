@@ -24,6 +24,8 @@ BasicAbstractCard {
     property bool showRating: true
     property bool showSize: false
     property bool showInstallButton: !compact
+    property bool showRollbackButton: false
+    property string rollbackVersion: ""
 
     readonly property bool compact: !applicationWindow().wideScreen
     readonly property int appIconSize: Kirigami.Units.iconSizes.large
@@ -48,6 +50,16 @@ BasicAbstractCard {
     QQC2.ToolTip.text: "<b>" + appName.text + "</b><br/>" + appDescription.text
     QQC2.ToolTip.visible: (hovered || activeFocus) && (appName.truncated || appDescription.truncated)
     QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+
+    Kirigami.PromptDialog {
+        id: rollbackDialog
+        title: prefs.t("installed.rollback", prefs.rev, i18n("Roll back to previous version"))
+        subtitle: prefs.t("installed.rollback_confirm", prefs.rev, i18n("Roll back %1 to version %2?"))
+            .replace("%1", root.application.name)
+            .replace("%2", root.rollbackVersion)
+        standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
+        onAccepted: Wakka.ResourcesModel.rollbackApplication(root.application, root.rollbackVersion)
+    }
 
     content: RowLayout {
         spacing: Kirigami.Units.largeSpacing
@@ -183,6 +195,19 @@ BasicAbstractCard {
         }
 
         // Install button
+        QQC2.Button {
+            visible: root.showRollbackButton && root.application.supportsRollback && prefs.packageVersionsToKeep > 0
+            enabled: prefs.packageVersionsToKeep > 0 && root.application.previousVersions.length > 0
+            text: prefs.t("installed.rollback", prefs.rev, i18n("Roll back"))
+            icon.name: "edit-undo"
+            QQC2.ToolTip.text: enabled ? text : i18n("No previous package version is cached")
+            QQC2.ToolTip.visible: hovered && !enabled
+            onClicked: {
+                root.rollbackVersion = root.application.previousVersions[0]
+                rollbackDialog.open()
+            }
+        }
+
         Loader {
             active: root.showInstallButton
             visible: active

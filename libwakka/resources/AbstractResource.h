@@ -85,6 +85,8 @@ class WAKKACOMMON_EXPORT AbstractResource : public QObject
     Q_PROPERTY(QString sizeDescription READ sizeDescription NOTIFY sizeChanged)
     Q_PROPERTY(QString installedVersion READ installedVersion NOTIFY versionsChanged)
     Q_PROPERTY(QString availableVersion READ availableVersion NOTIFY versionsChanged)
+    Q_PROPERTY(QStringList previousVersions READ previousVersions NOTIFY versionsChanged)
+    Q_PROPERTY(bool supportsRollback READ supportsRollback NOTIFY stateChanged)
     Q_PROPERTY(QString section READ section CONSTANT)
     Q_PROPERTY(QStringList mimetypes READ mimetypes CONSTANT)
     Q_PROPERTY(AbstractResourcesBackend *backend READ backend CONSTANT)
@@ -203,6 +205,14 @@ public:
 
     virtual QString installedVersion() const = 0;
     virtual QString availableVersion() const = 0;
+    virtual QStringList previousVersions() const
+    {
+        return {};
+    }
+    virtual bool supportsRollback() const
+    {
+        return false;
+    }
     virtual QString longDescription() = 0;
 
     virtual QString origin() const = 0;

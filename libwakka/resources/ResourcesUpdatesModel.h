@@ -78,6 +78,7 @@ public Q_SLOTS:
     void updateAll();
 
 private Q_SLOTS:
+    void updateOutputMessage(const QString &msg, bool replaceLastLine);
     void updaterDestroyed(QObject *obj);
     void message(const QString &msg);
 

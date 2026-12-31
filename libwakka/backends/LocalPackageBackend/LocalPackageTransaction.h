@@ -32,6 +32,7 @@ private:
     void installAppImage();
     void removeAppImage();
     void installArchPkg(const QString &pkgPath);
+    void startYay(const QStringList &args);
     void installFlatpak();
 
     LocalPackageResource *const m_resource;

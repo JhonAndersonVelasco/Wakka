@@ -10,14 +10,12 @@
   "nav.scheduler": "Scheduler",
   "nav.settings": "Settings",
   "nav.about": "About",
-
   "common.refresh": "Refresh",
   "common.search": "Search…",
   "common.cancel": "Cancel",
   "common.save": "Save",
   "common.error": "Error",
   "common.admin": "Admin",
-
   "home.title": "Home",
   "home.most_popular": "Most Popular",
   "home.editors_choice": "Editor’s Choice",
@@ -27,7 +25,6 @@
   "home.see_more": "See More",
   "home.unable_load": "Unable to load featured applications",
   "home.browse_all": "Browse All Applications",
-
   "installed.title": "Installed",
   "installed.filter.label": "Filter: %1",
   "installed.filter.all": "All",
@@ -36,7 +33,6 @@
   "installed.filter.addons": "Add-ons",
   "installed.filter.aur": "AUR",
   "installed.filter.local": "AppImage / Local",
-
   "updates.title": "Updates",
   "updates.update_all": "Update All",
   "updates.update_selected": "Update Selected",
@@ -44,7 +40,6 @@
   "updates.none": "Your system is up to date",
   "updates.select_all": "Select All",
   "updates.unselect_all": "Unselect All",
-
   "local.title": "Local Packages",
   "local.info": "Install local packages in .pkg.tar.zst, .deb (automatically converted Archalien-style), .AppImage (integrated into the app menu), or .flatpak / .flatpakref format.",
   "local.drop_title": "Drop a package file here or browse manually",
@@ -56,7 +51,6 @@
   "local.appimage_desc": "Installed into ~/.local/share/Applications with a KDE launcher entry, icon, and uninstall tracking.",
   "local.flatpak_label": "Flatpak / Arch:",
   "local.flatpak_desc": "Native installation via pacman -U or flatpak install.",
-
   "cleaner.title": "Deep Cleaner",
   "cleaner.header": "Advanced System Cleaner (BleachBit-style)",
   "cleaner.hint": "Click «Analyze space» to calculate reclaimable storage separated by User and Admin scope.",
@@ -91,7 +85,6 @@
   "cleaner.item.coredump.desc": "Crash dump files in /var/lib/systemd/coredump",
   "cleaner.item.orphans.name": "Orphan packages",
   "cleaner.item.orphans.desc": "Installed dependencies no longer required by any package",
-
   "malware.title": "Security / Malware",
   "malware.header": "JavGuard + ClamAV Deep Scanner",
   "malware.ready": "Ready to scan files, systemd persistence, LD_PRELOAD, and suspicious binaries.",
@@ -113,7 +106,6 @@
   "malware.restore": "Restore",
   "malware.purge": "Delete",
   "malware.log": "Scanner log",
-
   "scheduler.title": "Task Scheduler",
   "scheduler.info": "Scheduled tasks use persistent systemd (--user) timers. Whenever updates are detected, Wakka automatically downloads them into the pacman cache in the background.",
   "scheduler.updates_title": "Automatic update checks",
@@ -135,7 +127,6 @@
   "scheduler.freq.daily": "Daily",
   "scheduler.freq.weekly": "Weekly",
   "scheduler.freq.monthly": "Monthly",
-
   "settings.title": "Settings",
   "settings.repositories": "Pacman Repositories",
   "settings.repo_warning": "Third-party repositories can replace Arch packages and need trusted signing keys. The Garuda preset only registers [garuda] with /etc/pacman.d/chaotic-mirrorlist; it does not install the keyring or convert Arch to Garuda. Install the required official packages first.",
@@ -175,7 +166,6 @@
   "settings.make_default": "Make Default",
   "settings.add_source": "Add Source…",
   "settings.configure_updates": "Configure Updates…",
-
   "about.title": "About Wakka",
   "about.description": "Package manager, updater, background cache sync, deep cleaner, and security scanner for JavOS (based on Arch Linux and KDE Wakka).",
   "about.version": "Version",
@@ -187,7 +177,6 @@
   "about.issues_desc": "Bug reports and feature requests will be tracked via GitHub Issues once the repository is published.",
   "about.issues_btn": "GitHub Issues (Coming soon)",
   "about.license": "License: GPL-2.0-or-later / LGPL-2.0-or-later",
-
   "tray.show": "Show Wakka",
   "tray.hide": "Hide Wakka",
   "tray.bg_update": "Update system in background",
@@ -195,5 +184,13 @@
   "tray.cleaner": "Deep Cleaner",
   "tray.malware": "Malware Scanner",
   "tray.scheduler": "Scheduler",
-  "tray.quit": "Quit Completely"
+  "tray.quit": "Quit Completely",
+  "settings.package_versions": "Previous package versions",
+  "settings.package_versions_hint": "Keep this many previous package versions in Pacman’s cache for rollback.",
+  "cleaner.item.browser_cache.name": "Browser cache",
+  "cleaner.item.browser_cache.desc": "Temporary cache from Firefox, Chromium, Chrome, Brave, Vivaldi, and other browsers.",
+  "cleaner.item.install_cache.name": "Installation cache",
+  "cleaner.item.install_cache.desc": "yay build files and Pacman package archives, according to the configured retention.",
+  "installed.rollback": "Roll back to previous version",
+  "installed.rollback_confirm": "Roll back %1 to version %2?"
 }

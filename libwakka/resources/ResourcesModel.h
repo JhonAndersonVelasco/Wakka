@@ -107,6 +107,7 @@ public Q_SLOTS:
     void installApplication(AbstractResource *app, const AddonList &addons);
     void installApplication(AbstractResource *app);
     void removeApplication(AbstractResource *app);
+    void rollbackApplication(AbstractResource *app, const QString &version);
 
 Q_SIGNALS:
     void fetchingChanged(bool isFetching);

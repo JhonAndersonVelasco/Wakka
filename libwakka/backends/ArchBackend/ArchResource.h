@@ -55,6 +55,9 @@ public:
     QJsonArray licenses() override;
     QString installedVersion() const override;
     QString availableVersion() const override;
+    QStringList previousVersions() const override;
+    bool supportsRollback() const override;
+    QString cachedArchiveForVersion(const QString &version) const;
     QString longDescription() override;
     QString origin() const override;
     QString displayOrigin() const override;

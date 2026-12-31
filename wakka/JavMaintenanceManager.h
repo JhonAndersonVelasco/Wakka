@@ -112,8 +112,8 @@ public:
     bool reflectorAvailable() const;
 
     Q_INVOKABLE void setCleanerItemEnabled(const QString &id, bool enabled);
-    Q_INVOKABLE void analyzeCleanup();
-    Q_INVOKABLE void runCleanup();
+    Q_INVOKABLE void analyzeCleanup(int previousVersionsToKeep = 1);
+    Q_INVOKABLE void runCleanup(int previousVersionsToKeep = 1);
     Q_INVOKABLE QString formatBytes(qint64 bytes) const;
 
     Q_INVOKABLE void refreshMalwareDbStatus();

@@ -18,6 +18,7 @@ class JavPreferences : public QObject
     Q_PROPERTY(int rev READ rev NOTIFY languageChanged)
     Q_PROPERTY(QString localesDir READ localesDir CONSTANT)
     Q_PROPERTY(bool autostartEnabled READ autostartEnabled WRITE setAutostartEnabled NOTIFY autostartEnabledChanged)
+    Q_PROPERTY(int packageVersionsToKeep READ packageVersionsToKeep WRITE setPackageVersionsToKeep NOTIFY packageVersionsToKeepChanged)
 
 public:
     explicit JavPreferences(QObject *parent = nullptr);
@@ -45,6 +46,8 @@ public:
     QString localesDir() const;
     bool autostartEnabled() const;
     void setAutostartEnabled(bool enabled);
+    int packageVersionsToKeep() const { return m_packageVersionsToKeep; }
+    void setPackageVersionsToKeep(int count);
 
     Q_INVOKABLE QString t(const QString &key, const QString &fallback = {}) const;
     Q_INVOKABLE QString t(const QString &key, int /*revision*/, const QString &fallback = {}) const;
@@ -57,6 +60,7 @@ Q_SIGNALS:
     void themeChanged();
     void languageChanged();
     void autostartEnabledChanged();
+    void packageVersionsToKeepChanged();
 
 private:
     void loadSettings();
@@ -69,5 +73,6 @@ private:
     QString m_language = QStringLiteral("auto");
     QString m_activeLanguage = QStringLiteral("es");
     int m_rev = 0;
+    int m_packageVersionsToKeep = 1;
     QMap<QString, QString> m_translations;
 };

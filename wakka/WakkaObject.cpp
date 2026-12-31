@@ -65,7 +65,6 @@
 #include <resources/ResourcesProxyModel.h>
 
 #include <QMimeDatabase>
-#include <cmath>
 #include <functional>
 #include <unistd.h>
 #include <utils.h>
@@ -332,8 +331,25 @@ void WakkaObject::openCategory(const QString &category)
 void WakkaObject::startHeadlessUpdate()
 {
     openMode(u"update"_s);
-    QQuickItem *updatesPage = m_mainWindow->property("leftPage").value<QQuickItem *>();
-    updatesPage->setProperty("startHeadlessUpdate", true);
+    auto applyHeadlessUpdate = std::make_shared<std::function<void(int)>>();
+    *applyHeadlessUpdate = [this, applyHeadlessUpdate](int attempt) {
+        if (!m_mainWindow) {
+            return;
+        }
+        QQuickItem *updatesPage = m_mainWindow->property("leftPage").value<QQuickItem *>();
+        if (updatesPage) {
+            updatesPage->setProperty("startHeadlessUpdate", true);
+            return;
+        }
+        if (attempt < 100) {
+            QTimer::singleShot(50, this, [applyHeadlessUpdate, attempt] {
+                (*applyHeadlessUpdate)(attempt + 1);
+            });
+        } else {
+            qCWarning(WAKKA_LOG) << "Could not find the updates page to start a headless update";
+        }
+    };
+    (*applyHeadlessUpdate)(0);
 }
 
 void WakkaObject::openLocalPackage(const QUrl &localfile)
@@ -547,9 +563,8 @@ void WakkaObject::setupPersistentTray()
     m_syncCacheAction = menu->addAction(QIcon::fromTheme(QStringLiteral("view-refresh")),
                                         m_prefs->t(QStringLiteral("tray.sync_cache")),
                                         this,
-                                        [this]() {
+                                        []() {
                                             ResourcesModel::global()->checkForUpdates();
-                                            m_maintenance->syncCacheBackgroundNow();
                                         });
 
     menu->addSeparator();
@@ -650,25 +665,34 @@ void WakkaObject::NotifyEvent(const QString &urgency, const QString &title, cons
     sendDesktopNotification(eventId, title, body, isErr);
 }
 
+void WakkaObject::RefreshUpdates()
+{
+    ResourcesModel::global()->checkForUpdates();
+    if (m_maintenance) {
+        m_maintenance->refreshScheduleStatus();
+    }
+}
+
 void WakkaObject::setupNotificationListeners()
 {
-    connect(ResourcesModel::global(), &ResourcesModel::updatesCountChanged, this, [this](int count) {
+    auto *resources = ResourcesModel::global();
+    connect(resources, &ResourcesModel::updatesCountChanged, this, [this](int count) {
         updateTrayUpdatesStatus(count);
-        if (count > 0 && count != m_lastNotifiedUpdates) {
-            m_lastNotifiedUpdates = count;
-            auto *notif = new KNotification(QStringLiteral("Update"), KNotification::CloseOnTimeout, this);
-            notif->setComponentName(QStringLiteral("wakka"));
-            notif->setTitle(i18n("Actualizaciones disponibles en JavOS"));
-            notif->setText(i18np("Hay %1 paquete listo para actualizar.", "Hay %1 paquetes listos para actualizar.", count));
-            notif->setIconName(QStringLiteral("system-software-update"));
-            auto *installAction = notif->addAction(i18n("Actualizar en segundo plano"));
-            connect(installAction, &KNotificationAction::activated, this, &WakkaObject::startHeadlessUpdate);
-            notif->sendEvent();
-        } else if (count == 0) {
-            m_lastNotifiedUpdates = 0;
+        if (ResourcesModel::global()->fetchingUpdatesProgress() >= 100) {
+            updateUpdateNotification(count);
         }
     });
-    updateTrayUpdatesStatus(ResourcesModel::global()->updatesCount());
+    connect(resources, &ResourcesModel::fetchingUpdatesProgressChanged, this, [this](int progress) {
+        // Only notify once the fetch has finished, so tray, notification and
+        // window all converge on the final count from every backend.
+        if (progress >= 100) {
+            updateUpdateNotification(ResourcesModel::global()->updatesCount());
+        }
+    });
+    updateTrayUpdatesStatus(resources->updatesCount());
+    if (resources->fetchingUpdatesProgress() >= 100) {
+        updateUpdateNotification(resources->updatesCount());
+    }
     m_updateReminderTimer = new QTimer(this);
     m_updateReminderTimer->setInterval(3 * 60 * 60 * 1000);
     connect(m_updateReminderTimer, &QTimer::timeout, this, &WakkaObject::remindAboutPendingUpdates);
@@ -705,18 +729,15 @@ void WakkaObject::setupNotificationListeners()
                 }
                 sendDesktopNotification(QStringLiteral("OperationSuccess"), i18n("Operación completada"), verb, false);
             } else if (status == Transaction::DoneWithErrorStatus) {
+                if (!trans->isVisible()) {
+                    const QString msg = lastErr->isEmpty() ? i18n("No se pudieron instalar las actualizaciones.") : *lastErr;
+                    sendDesktopNotification(QStringLiteral("OperationError"), i18n("Error en actualización"), msg, true);
+                    return;
+                }
                 const QString msg = lastErr->isEmpty() ? i18n("Error al procesar %1.", trans->name()) : *lastErr;
                 sendDesktopNotification(QStringLiteral("OperationError"), i18n("Error en operación"), msg, true);
             }
         });
-    });
-
-    connect(ResourcesModel::global(), &ResourcesModel::passiveMessage, this, [this](const QString &msg) {
-        if (msg.startsWith(u"JAV_NOTIFY_SUCCESS:"_s)) {
-            sendDesktopNotification(QStringLiteral("OperationSuccess"), i18n("Actualización completada"), msg.mid(19), false);
-        } else if (msg.startsWith(u"JAV_NOTIFY_ERROR:"_s)) {
-            sendDesktopNotification(QStringLiteral("OperationError"), i18n("Error en actualización"), msg.mid(17), true);
-        }
     });
 
     connect(m_maintenance, &JavMaintenanceManager::operationCompleted, this, [this](const QString &title, const QString &message) {
@@ -728,6 +749,47 @@ void WakkaObject::setupNotificationListeners()
     connect(m_maintenance, &JavMaintenanceManager::updatesCacheSynced, this, [](int, bool) {
         ResourcesModel::global()->checkForUpdates();
     });
+}
+
+void WakkaObject::updateUpdateNotification(int count)
+{
+    count = qMax(0, count);
+    if (count == 0) {
+        m_lastNotifiedUpdates = 0;
+        closeUpdateNotification();
+        return;
+    }
+    if (count == m_lastNotifiedUpdates) {
+        // Already notified for this exact count; the reminder timer handles repeats.
+        return;
+    }
+    m_lastNotifiedUpdates = count;
+    showUpdateNotification(i18n("Actualizaciones disponibles en JavOS"),
+                           i18np("Hay %1 paquete listo para actualizar.", "Hay %1 paquetes listos para actualizar.", count));
+}
+
+void WakkaObject::closeUpdateNotification()
+{
+    if (m_updateNotification) {
+        m_updateNotification->close();
+        m_updateNotification = nullptr;
+    }
+}
+
+void WakkaObject::showUpdateNotification(const QString &title, const QString &text)
+{
+    closeUpdateNotification();
+    auto *notif = new KNotification(QStringLiteral("Update"), KNotification::CloseOnTimeout, this);
+    notif->setComponentName(QStringLiteral("wakka"));
+    notif->setTitle(title);
+    notif->setText(text);
+    notif->setIconName(QStringLiteral("system-software-update"));
+    auto *openAction = notif->addDefaultAction(i18n("Abrir Wakka"));
+    connect(openAction, &KNotificationAction::activated, this, &WakkaObject::restore);
+    auto *installAction = notif->addAction(i18n("Actualizar en segundo plano"));
+    connect(installAction, &KNotificationAction::activated, this, &WakkaObject::startHeadlessUpdate);
+    m_updateNotification = notif;
+    notif->sendEvent();
 }
 
 void WakkaObject::updateTrayUpdatesStatus(int count)
@@ -764,14 +826,9 @@ void WakkaObject::updateTrayUpdatesStatus(int count)
 void WakkaObject::remindAboutPendingUpdates()
 {
     if (m_currentUpdateCount > 0) {
-        auto *notif = new KNotification(QStringLiteral("Update"), KNotification::CloseOnTimeout, this);
-        notif->setComponentName(QStringLiteral("wakka"));
-        notif->setTitle(i18n("Actualizaciones pendientes"));
-        notif->setText(i18np("Hay %1 actualización pendiente de instalar.", "Hay %1 actualizaciones pendientes de instalar.", m_currentUpdateCount));
-        notif->setIconName(QStringLiteral("system-software-update"));
-        auto *installAction = notif->addAction(i18n("Actualizar en segundo plano"));
-        connect(installAction, &KNotificationAction::activated, this, &WakkaObject::startHeadlessUpdate);
-        notif->sendEvent();
+        m_lastNotifiedUpdates = m_currentUpdateCount;
+        showUpdateNotification(i18n("Actualizaciones pendientes"),
+                               i18np("Hay %1 actualización pendiente de instalar.", "Hay %1 actualizaciones pendientes de instalar.", m_currentUpdateCount));
     }
 }
 

@@ -6,6 +6,7 @@
 
 #pragma once
 
+#include <QPointer>
 #include <QUrl>
 
 #include "Category/Category.h"
@@ -23,6 +24,7 @@ class CachedNetworkAccessManagerFactory;
 class TransactionsJob;
 class InlineMessage;
 class JavMaintenanceManager;
+class KNotification;
 class JavPreferences;
 
 #define WAKKA_BASE_URL "qrc:/qt/qml/org/javos/wakka/qml"
@@ -74,6 +76,7 @@ public Q_SLOTS:
     void openLocalPackage(const QUrl &localfile);
     void startHeadlessUpdate();
     Q_SCRIPTABLE void NotifyEvent(const QString &urgency, const QString &title, const QString &body);
+    Q_SCRIPTABLE void RefreshUpdates();
 
     void promptReboot();
     void rebootNow();
@@ -102,6 +105,9 @@ private:
     void setupPersistentTray();
     void updateTrayMenuState();
     void updateTrayUpdatesStatus(int count);
+    void updateUpdateNotification(int count);
+    void closeUpdateNotification();
+    void showUpdateNotification(const QString &title, const QString &text);
     void remindAboutPendingUpdates();
     void setupNotificationListeners();
     void sendDesktopNotification(const QString &eventId, const QString &title, const QString &body, bool isError = false);
@@ -125,6 +131,7 @@ private:
     QAction *m_schedulerTrayAction = nullptr;
     QAction *m_quitTrayAction = nullptr;
     QTimer *m_updateReminderTimer = nullptr;
+    QPointer<KNotification> m_updateNotification;
     int m_currentUpdateCount = 0;
     int m_lastNotifiedUpdates = -1;
     bool m_forceQuit = false;

@@ -48,6 +48,7 @@ public:
     Transaction *installApplication(AbstractResource *app) override;
     Transaction *installApplication(AbstractResource *app, const AddonList &addons) override;
     Transaction *removeApplication(AbstractResource *app) override;
+    Transaction *rollbackApplication(AbstractResource *app, const QString &version) override;
     void checkForUpdates() override;
 
     QList<ArchResource *> allResources() const
@@ -104,4 +105,5 @@ private:
     int m_updatesCount = 0;
     int m_lastCacheSyncedCount = -1;
     bool m_hasSecurityUpdates = false;
+    QString m_upgradeSignature;
 };

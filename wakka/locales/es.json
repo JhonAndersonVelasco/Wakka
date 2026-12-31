@@ -10,14 +10,12 @@
   "nav.scheduler": "Programador",
   "nav.settings": "Configuración",
   "nav.about": "Acerca de",
-
   "common.refresh": "Actualizar",
   "common.search": "Buscar…",
   "common.cancel": "Cancelar",
   "common.save": "Guardar",
   "common.error": "Error",
   "common.admin": "Admin",
-
   "home.title": "Inicio",
   "home.most_popular": "Más populares",
   "home.editors_choice": "Selección destacada",
@@ -27,7 +25,6 @@
   "home.see_more": "Ver más",
   "home.unable_load": "No se pudieron cargar aplicaciones destacadas",
   "home.browse_all": "Explorar todas las aplicaciones",
-
   "installed.title": "Instaladas",
   "installed.filter.label": "Filtrar: %1",
   "installed.filter.all": "Todas",
@@ -36,7 +33,6 @@
   "installed.filter.addons": "Complementos",
   "installed.filter.aur": "AUR",
   "installed.filter.local": "AppImage / Local",
-
   "updates.title": "Actualizaciones",
   "updates.update_all": "Actualizar todo",
   "updates.update_selected": "Actualizar seleccionados",
@@ -44,7 +40,6 @@
   "updates.none": "Tu sistema está actualizado",
   "updates.select_all": "Seleccionar todo",
   "updates.unselect_all": "Deseleccionar todo",
-
   "local.title": "Paquetes Locales",
   "local.info": "Instala paquetes locales en formato .pkg.tar.zst, .deb (convertido automáticamente estilo Archalien), .AppImage (integrado en el menú) o .flatpak / .flatpakref.",
   "local.drop_title": "Arrastra un paquete aquí o selecciónalo manualmente",
@@ -56,7 +51,6 @@
   "local.appimage_desc": "Se instala en ~/.local/share/Applications con acceso directo e icono en el lanzador de KDE y registro para desinstalación.",
   "local.flatpak_label": "Flatpak / Arch:",
   "local.flatpak_desc": "Instalación nativa mediante pacman -U o flatpak install.",
-
   "cleaner.title": "Limpieza Profunda",
   "cleaner.header": "Limpiador Avanzado del Sistema (estilo BleachBit)",
   "cleaner.hint": "Pulsa «Analizar espacio» para calcular cuánto almacenamiento puedes recuperar como usuario y como administrador.",
@@ -91,7 +85,6 @@
   "cleaner.item.coredump.desc": "Registros de fallos en /var/lib/systemd/coredump",
   "cleaner.item.orphans.name": "Paquetes huérfanos",
   "cleaner.item.orphans.desc": "Dependencias instaladas que ya no requiere ningún paquete",
-
   "malware.title": "Seguridad / Malware",
   "malware.header": "Escáner Profundo JavGuard + ClamAV",
   "malware.ready": "Listo para analizar archivos, persistencia systemd, LD_PRELOAD y binarios sospechosos.",
@@ -113,7 +106,6 @@
   "malware.restore": "Restaurar",
   "malware.purge": "Borrar",
   "malware.log": "Registro del escáner",
-
   "scheduler.title": "Programador de Tareas",
   "scheduler.info": "Las tareas programadas usan temporizadores persistentes de systemd (--user). Al detectar actualizaciones disponibles, Wakka las descarga automáticamente a la caché de pacman en segundo plano.",
   "scheduler.updates_title": "Búsqueda automática de actualizaciones",
@@ -135,7 +127,6 @@
   "scheduler.freq.daily": "Diario",
   "scheduler.freq.weekly": "Semanal",
   "scheduler.freq.monthly": "Mensual",
-
   "settings.title": "Configuración",
   "settings.repositories": "Repositorios de Pacman",
   "settings.repo_warning": "Los repositorios de terceros pueden reemplazar paquetes de Arch y requieren sus propias claves confiables. El perfil Garuda solo registra [garuda] con /etc/pacman.d/chaotic-mirrorlist; no instala el keyring ni convierte Arch en Garuda. Instala primero los paquetes oficiales necesarios.",
@@ -175,7 +166,6 @@
   "settings.make_default": "Hacer predeterminado",
   "settings.add_source": "Añadir origen…",
   "settings.configure_updates": "Configurar actualizaciones…",
-
   "about.title": "Acerca de Wakka",
   "about.description": "Administrador de paquetes, actualizaciones, caché, limpieza profunda y seguridad para JavOS (basado en Arch Linux y KDE Wakka).",
   "about.version": "Versión",
@@ -187,7 +177,6 @@
   "about.issues_desc": "Los fallos y sugerencias se gestionarán a través de GitHub Issues cuando el repositorio público sea publicado.",
   "about.issues_btn": "GitHub Issues (Próximamente)",
   "about.license": "Licencia: GPL-2.0-or-later / LGPL-2.0-or-later",
-
   "tray.show": "Mostrar Wakka",
   "tray.hide": "Ocultar Wakka",
   "tray.bg_update": "Actualizar sistema en segundo plano",
@@ -195,5 +184,13 @@
   "tray.cleaner": "Limpieza profunda",
   "tray.malware": "Análisis de malware",
   "tray.scheduler": "Programador",
-  "tray.quit": "Cerrar completamente"
+  "tray.quit": "Cerrar completamente",
+  "settings.package_versions": "Versiones anteriores de paquetes",
+  "settings.package_versions_hint": "Conservar esta cantidad de versiones anteriores en la caché de Pacman para poder volver atrás.",
+  "cleaner.item.browser_cache.name": "Caché de navegadores",
+  "cleaner.item.browser_cache.desc": "Caché temporal de Firefox, Chromium, Chrome, Brave, Vivaldi y otros navegadores.",
+  "cleaner.item.install_cache.name": "Caché de instalaciones",
+  "cleaner.item.install_cache.desc": "Archivos de compilación de yay y paquetes descargados por Pacman, según la retención configurada.",
+  "installed.rollback": "Volver a versión anterior",
+  "installed.rollback_confirm": "¿Volver %1 a la versión %2?"
 }

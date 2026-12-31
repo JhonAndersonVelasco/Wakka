@@ -17,7 +17,8 @@ class ArchTransaction : public Transaction
 {
     Q_OBJECT
 public:
-    ArchTransaction(ArchResource *app, Transaction::Role role, const AddonList &addons, ArchBackend *backend);
+    ArchTransaction(ArchResource *app, Transaction::Role role, const AddonList &addons, ArchBackend *backend,
+                    const QString &localArchivePath = {}, const QString &rollbackVersion = {});
     ~ArchTransaction() override;
 
     void cancel() override;
@@ -29,13 +30,17 @@ private Q_SLOTS:
 
 private:
     void startOperation();
+    void startYay(const QStringList &args);
 
     ArchResource *const m_resource;
     ArchBackend *const m_backend;
     QPointer<QProcess> m_process;
     QString m_collectedOutput;
-    QString m_aurHelperProgram;
-    QStringList m_aurHelperArgs;
+    QString m_yayProgram;
+    QStringList m_yayBaseArgs;
+    QStringList m_retryArgs;
+    QString m_localArchivePath;
+    QString m_rollbackVersion;
     bool m_installingAurBuildDependencies = false;
     bool m_retriedAurBuildDependencies = false;
     bool m_cancelled = false;

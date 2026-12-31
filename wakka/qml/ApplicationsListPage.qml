@@ -35,6 +35,7 @@ WakkaPage {
     property string sortProperty: "appsListPageSorting"
     property bool showRating: true
     property bool showSize: false
+    property bool showRollbackButton: false
     property bool searchPage: false
     property var leadingActions: []
 
@@ -218,6 +219,7 @@ WakkaPage {
         delegate: ApplicationDelegate {
             showRating: page.showRating
             showSize: page.showSize
+            showRollbackButton: page.showRollbackButton
         }
 
         section {

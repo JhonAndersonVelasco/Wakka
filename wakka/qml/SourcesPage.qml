@@ -259,6 +259,24 @@ WakkaPage {
                     onActivated: prefs.language = currentValue
                 }
 
+                QQC2.SpinBox {
+                    Kirigami.FormData.label: prefs.t("settings.package_versions", prefs.rev, i18n("Previous package versions"))
+                    from: 0
+                    to: 3
+                    value: prefs.packageVersionsToKeep
+                    editable: false
+                    onValueModified: prefs.packageVersionsToKeep = value
+                }
+
+                QQC2.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.WordWrap
+                    opacity: 0.75
+                    font: Kirigami.Theme.smallFont
+                    text: prefs.t("settings.package_versions_hint", prefs.rev,
+                                  i18n("Keep this many previous package versions in Pacman’s cache for rollback."))
+                }
+
                 QQC2.CheckBox {
                     Kirigami.FormData.label: prefs.t("settings.autostart_label", prefs.rev)
                     text: prefs.t("settings.autostart", prefs.rev)

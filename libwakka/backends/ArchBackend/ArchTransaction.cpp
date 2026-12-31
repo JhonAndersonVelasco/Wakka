@@ -12,6 +12,7 @@
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
+#include <QProcessEnvironment>
 #include <QRegularExpression>
 #include <QStandardPaths>
 #include <QTimer>
@@ -44,24 +45,24 @@ QStringList missingAurBuildDependencies(const QString &output)
     return packages;
 }
 
-QStringList resolveArchHelperCmd()
+QString resolvePtyRunner()
 {
-    const QString installed = QStringLiteral("/usr/lib/wakka/wakka-helper");
+    const QString installed = QStringLiteral("/usr/lib/wakka/wakka-pty-runner");
     if (QFile::exists(installed)) {
-        return {installed};
+        return installed;
     }
-    const QString localPy = QDir::cleanPath(QCoreApplication::applicationDirPath() + QStringLiteral("/../../helper/wakka_helper.py"));
-    if (QFile::exists(localPy)) {
-        return {QStringLiteral("/usr/bin/python3"), localPy};
-    }
-    return {installed};
+    const QString localRunner = QDir::cleanPath(QCoreApplication::applicationDirPath() + QStringLiteral("/../../helper/wakka-pty-runner"));
+    return QFile::exists(localRunner) ? localRunner : installed;
 }
 } // namespace
 
-ArchTransaction::ArchTransaction(ArchResource *app, Transaction::Role role, const AddonList &addons, ArchBackend *backend)
+ArchTransaction::ArchTransaction(ArchResource *app, Transaction::Role role, const AddonList &addons, ArchBackend *backend,
+                                 const QString &localArchivePath, const QString &rollbackVersion)
     : Transaction(app, role, addons)
     , m_resource(app)
     , m_backend(backend)
+    , m_localArchivePath(localArchivePath)
+    , m_rollbackVersion(rollbackVersion)
 {
     setCancellable(true);
     setStatus(QueuedStatus);
@@ -84,50 +85,51 @@ void ArchTransaction::startOperation()
     connect(m_process, &QProcess::readyReadStandardOutput, this, &ArchTransaction::handleReadyRead);
     connect(m_process, &QProcess::finished, this, &ArchTransaction::handleFinished);
 
-    QString program;
-    QStringList args;
-
+    m_yayProgram = QStandardPaths::findExecutable(QStringLiteral("yay"));
+    if (m_yayProgram.isEmpty()) {
+        setStatus(DoneWithErrorStatus);
+        Q_EMIT passiveMessage(i18n("yay is required to manage Arch Linux packages."));
+        return;
+    }
+    m_yayBaseArgs = {QStringLiteral("--sudo"), QStringLiteral("/usr/lib/wakka/wakka-pkexec-pacman"),
+                     QStringLiteral("--sudoflags"), QString(), QStringLiteral("--noconfirm")};
     const QString pkg = m_resource->packageName();
     const bool isAur = m_resource->isAur();
-
     if (role() == RemoveRole) {
-        program = QStringLiteral("/usr/bin/pkexec");
-        args = resolveArchHelperCmd() << QStringLiteral("remove") << pkg;
+        m_retryArgs = m_yayBaseArgs + QStringList{QStringLiteral("-R"), pkg};
+    } else if (!m_localArchivePath.isEmpty()) {
+        m_retryArgs = m_yayBaseArgs + QStringList{QStringLiteral("-U"), m_localArchivePath};
     } else if (isAur) {
-        QString aurHelper = QStandardPaths::findExecutable(QStringLiteral("yay"));
-        if (aurHelper.isEmpty()) {
-            aurHelper = QStandardPaths::findExecutable(QStringLiteral("paru"));
-        }
-        if (aurHelper.isEmpty()) {
-            setStatus(DoneWithErrorStatus);
-            Q_EMIT passiveMessage(i18n("No AUR helper (yay or paru) was found on the system."));
-            return;
-        }
-        program = aurHelper;
-        args << QStringLiteral("--sudo") << QStringLiteral("/usr/lib/wakka/wakka-pkexec-pacman")
-             << QStringLiteral("--sudoflags") << QString()
-             << QStringLiteral("--noconfirm")
-             << QStringLiteral("-S") << pkg;
+        m_retryArgs = m_yayBaseArgs + QStringList{QStringLiteral("--needed"), QStringLiteral("-S"), pkg};
         for (const QString &addon : addons().addonsToInstall()) {
-            args << addon;
+            m_retryArgs << addon;
         }
-        m_aurHelperProgram = program;
-        m_aurHelperArgs = args;
     } else if (m_resource->state() == AbstractResource::Upgradeable) {
-        program = QStringLiteral("/usr/bin/pkexec");
-        args = resolveArchHelperCmd() << QStringLiteral("upgrade") << pkg;
+        m_retryArgs = m_yayBaseArgs + QStringList{QStringLiteral("--needed"), QStringLiteral("-Syu"), pkg};
     } else {
-        program = QStringLiteral("/usr/bin/pkexec");
-        args = resolveArchHelperCmd() << QStringLiteral("install") << pkg;
+        m_retryArgs = m_yayBaseArgs + QStringList{QStringLiteral("--needed"), QStringLiteral("-S"), pkg};
         for (const QString &addon : addons().addonsToInstall()) {
-            args << addon;
+            m_retryArgs << addon;
         }
     }
-
     setStatus(DownloadingStatus);
     setProgress(5);
-    qCInfo(LIBWAKKA_BACKEND_ARCH_LOG) << "Running ArchTransaction:" << program << args;
-    m_process->start(program, args);
+    qCInfo(LIBWAKKA_BACKEND_ARCH_LOG) << "Running ArchTransaction with yay:" << m_retryArgs;
+    startYay(m_retryArgs);
+}
+
+void ArchTransaction::startYay(const QStringList &args)
+{
+    QProcessEnvironment environment = QProcessEnvironment::systemEnvironment();
+    environment.insert(QStringLiteral("TERM"), QStringLiteral("xterm-256color"));
+    environment.remove(QStringLiteral("NO_COLOR"));
+    m_process->setProcessEnvironment(environment);
+    const QString runner = resolvePtyRunner();
+    if (QFile::exists(runner)) {
+        m_process->start(runner, QStringList{m_yayProgram} + args);
+    } else {
+        m_process->start(m_yayProgram, args);
+    }
 }
 
 void ArchTransaction::handleReadyRead()
@@ -159,7 +161,7 @@ void ArchTransaction::handleFinished(int exitCode, QProcess::ExitStatus exitStat
         m_installingAurBuildDependencies = false;
         if (exitStatus == QProcess::NormalExit && exitCode == 0 && !m_cancelled) {
             m_collectedOutput.clear();
-            m_process->start(m_aurHelperProgram, m_aurHelperArgs);
+            startYay(m_retryArgs);
             return;
         }
         // Fall through to the normal error path with the dependency install output.
@@ -171,7 +173,7 @@ void ArchTransaction::handleFinished(int exitCode, QProcess::ExitStatus exitStat
             m_installingAurBuildDependencies = true;
             m_collectedOutput.clear();
             Q_EMIT passiveMessage(i18n("Installing missing build dependencies: %1", dependencies.join(QStringLiteral(", "))));
-            m_process->start(QStringLiteral("/usr/bin/pkexec"), resolveArchHelperCmd() << QStringLiteral("install") << dependencies);
+            startYay(m_yayBaseArgs + QStringList{QStringLiteral("--needed"), QStringLiteral("-S")} + dependencies);
             return;
         }
     }
@@ -187,7 +189,8 @@ void ArchTransaction::handleFinished(int exitCode, QProcess::ExitStatus exitStat
         if (role() == RemoveRole) {
             m_resource->setInstalledState(false, QString());
         } else {
-            m_resource->setInstalledState(true, m_resource->availableVersion());
+            const QString installedVersion = m_rollbackVersion.isEmpty() ? m_resource->availableVersion() : m_rollbackVersion;
+            m_resource->setInstalledState(true, installedVersion);
         }
         m_backend->refreshInstalledPackage(m_resource->packageName());
         setStatus(DoneStatus);

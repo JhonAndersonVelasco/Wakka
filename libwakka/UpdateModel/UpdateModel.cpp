@@ -9,7 +9,6 @@
 #include <algorithm>
 
 // Qt includes
-#include "libwakka_debug.h"
 #include <QFont>
 #include <QTimer>
 
@@ -63,6 +62,7 @@ void UpdateModel::setBackend(ResourcesUpdatesModel *updates)
 {
     if (m_updates) {
         disconnect(m_updates, &ResourcesUpdatesModel::progressingChanged, this, &UpdateModel::activityChanged);
+        disconnect(m_updates, &ResourcesUpdatesModel::fetchingChanged, this, &UpdateModel::activityChanged);
         disconnect(m_updates, &ResourcesUpdatesModel::resourceProgressed, this, &UpdateModel::resourceHasProgressed);
     }
 
@@ -70,6 +70,7 @@ void UpdateModel::setBackend(ResourcesUpdatesModel *updates)
 
     if (m_updates) {
         connect(m_updates, &ResourcesUpdatesModel::progressingChanged, this, &UpdateModel::activityChanged);
+        connect(m_updates, &ResourcesUpdatesModel::fetchingChanged, this, &UpdateModel::activityChanged);
         connect(m_updates, &ResourcesUpdatesModel::resourceProgressed, this, &UpdateModel::resourceHasProgressed);
     }
 

@@ -52,7 +52,7 @@ private Q_SLOTS:
 private:
     void startAurUpgradePhase();
     void finishAll(bool success, const QString &error = {});
-    void processOutputLine(const QString &line);
+    void processOutputLine(const QString &line, bool replaceLastLine = false);
 
     ArchBackend *const m_backend;
     QSet<AbstractResource *> m_toUpgrade;
@@ -69,4 +69,7 @@ private:
     bool m_waitingForProceed = false;
     bool m_hasRepoUpdates = false;
     bool m_hasAurUpdates = false;
+    bool m_inDownloadProgress = false;
+    bool m_lastWasDownloadProgressLine = false;
+    bool m_replaceNextOutputLine = false;
 };

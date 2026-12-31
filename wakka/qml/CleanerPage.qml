@@ -22,7 +22,7 @@ WakkaPage {
             icon.name: "view-refresh"
             text: prefs.t("cleaner.analyze", prefs.rev)
             enabled: !maintenance.cleanerBusy
-            onTriggered: maintenance.analyzeCleanup()
+            onTriggered: maintenance.analyzeCleanup(prefs.packageVersionsToKeep)
         },
         Kirigami.Action {
             icon.name: "edit-clear-all"
@@ -40,7 +40,7 @@ WakkaPage {
             .replace("{user}", maintenance.formatBytes(maintenance.cleanerUserBytes))
             .replace("{admin}", maintenance.formatBytes(maintenance.cleanerAdminBytes))
         standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
-        onAccepted: maintenance.runCleanup()
+        onAccepted: maintenance.runCleanup(prefs.packageVersionsToKeep)
     }
 
     ColumnLayout {
@@ -145,7 +145,7 @@ WakkaPage {
                         icon.name: "search"
                         text: prefs.t("cleaner.analyze", prefs.rev)
                         enabled: !maintenance.cleanerBusy
-                        onClicked: maintenance.analyzeCleanup()
+                        onClicked: maintenance.analyzeCleanup(prefs.packageVersionsToKeep)
                     }
                     QQC2.Button {
                         icon.name: "edit-clear-all"

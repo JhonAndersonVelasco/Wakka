@@ -72,6 +72,7 @@ void JavPreferences::loadSettings()
         const QJsonObject obj = QJsonDocument::fromJson(f.readAll()).object();
         m_theme = obj.value(u"theme"_s).toString(QStringLiteral("system"));
         m_language = obj.value(u"language"_s).toString(QStringLiteral("auto"));
+        m_packageVersionsToKeep = qBound(0, obj.value(u"packageVersionsToKeep"_s).toInt(1), 3);
     }
 }
 
@@ -81,6 +82,7 @@ void JavPreferences::saveSettings() const
     QJsonObject obj;
     obj.insert(QStringLiteral("theme"), m_theme);
     obj.insert(QStringLiteral("language"), m_language);
+    obj.insert(QStringLiteral("packageVersionsToKeep"), m_packageVersionsToKeep);
     QFile f(configDirPath() + QStringLiteral("/settings.json"));
     if (f.open(QIODevice::WriteOnly)) {
         f.write(QJsonDocument(obj).toJson());
@@ -145,6 +147,17 @@ void JavPreferences::setTheme(const QString &theme)
     saveSettings();
     applyTheme();
     Q_EMIT themeChanged();
+}
+
+void JavPreferences::setPackageVersionsToKeep(int count)
+{
+    count = qBound(0, count, 3);
+    if (m_packageVersionsToKeep == count) {
+        return;
+    }
+    m_packageVersionsToKeep = count;
+    saveSettings();
+    Q_EMIT packageVersionsToKeepChanged();
 }
 
 void JavPreferences::applyTheme()

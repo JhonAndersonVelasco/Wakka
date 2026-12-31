@@ -13,6 +13,7 @@ ApplicationsListPage {
     name: prefs.t("installed.title", prefs.rev, i18n("Installed"))
     showRating: false
     showSize: true
+    showRollbackButton: true
     canNavigate: false
     canCategorize: true
     leadingActions: [filterAction]

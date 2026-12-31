@@ -313,7 +313,12 @@ WakkaPage {
 
     readonly property Item report: Item {
         parent: page
-        anchors.fill: parent
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        anchors.bottomMargin: page.footer ? page.footer.height : 0
+        z: 10
 
         Kirigami.Action {
             id: promptRestartAction
@@ -329,7 +334,10 @@ WakkaPage {
             width: parent.width - Kirigami.Units.gridUnit * 2
             anchors.horizontalCenter: parent.horizontalCenter
             // Fixed Y location so it doesn't jump around as backends load
-            y: ((parent.height - terminalPanel.height) / 2) - (Kirigami.Units.gridUnit * 3)
+            y: resourcesUpdatesModel.isProgressing
+                ? Math.max(Kirigami.Units.smallSpacing,
+                           parent.height / 2 - height - Kirigami.Units.smallSpacing)
+                : ((parent.height - terminalPanel.height) / 2) - (Kirigami.Units.gridUnit * 3)
 
             icon.name: {
                 if (page.footerProgress === 0 && page.footerLabel !== "" && !page.busy) {
@@ -362,28 +370,41 @@ WakkaPage {
             anchors.right: parent.right
             anchors.leftMargin: Kirigami.Units.largeSpacing
             anchors.rightMargin: Kirigami.Units.largeSpacing
-            y: Math.max(Kirigami.Units.largeSpacing,
-                        statusLabel.y - height - Kirigami.Units.largeSpacing)
-            height: Kirigami.Units.gridUnit * 8
+            y: resourcesUpdatesModel.isProgressing
+                ? parent.height / 2
+                : Math.max(Kirigami.Units.largeSpacing,
+                            statusLabel.y - height - Kirigami.Units.largeSpacing)
+            height: resourcesUpdatesModel.isProgressing
+                ? parent.height - y
+                : Kirigami.Units.gridUnit * 8
             z: 2
             visible: resourcesUpdatesModel.isProgressing
             color: Qt.alpha(Kirigami.Theme.backgroundColor, 0.88)
             border.color: Qt.alpha(Kirigami.Theme.textColor, 0.2)
             radius: Kirigami.Units.smallSpacing
 
-            QQC2.TextArea {
+            QQC2.ScrollView {
                 anchors.fill: parent
                 anchors.margins: Kirigami.Units.smallSpacing
-                readOnly: true
-                text: resourcesUpdatesModel.transactionOutput || i18n("Starting update…")
-                wrapMode: TextEdit.WrapAnywhere
-                cursorPosition: text.length
-                font: Kirigami.Theme.fixedWidthFont
-                color: Kirigami.Theme.textColor
-                background: Rectangle {
-                    color: "transparent"
+
+                QQC2.TextArea {
+                    readOnly: true
+                    text: resourcesUpdatesModel.transactionOutput || i18n("Starting update…")
+                    textFormat: TextEdit.RichText
+                    wrapMode: TextEdit.WrapAnywhere
+                    width: parent.width
+                    height: Math.max(parent.height, contentHeight)
+                    onTextChanged: {
+                        cursorPosition = length
+                        Qt.callLater(() => parent.contentItem.contentY = parent.contentItem.contentHeight - parent.contentItem.height)
+                    }
+                    font: Kirigami.Theme.fixedWidthFont
+                    color: Kirigami.Theme.textColor
+                    background: Rectangle {
+                        color: "transparent"
+                    }
+                    selectByMouse: true
                 }
-                selectByMouse: true
             }
         }
     }
@@ -392,6 +413,8 @@ WakkaPage {
         currentIndex: -1
         reuseItems: true
         clip: true
+        height: resourcesUpdatesModel.isProgressing ? parent.height / 2 : parent.height
+        QQC2.ScrollBar.vertical: QQC2.ScrollBar { }
 
         activeFocusOnTab: true
         onActiveFocusChanged: {
@@ -639,11 +662,13 @@ WakkaPage {
         previousState = state
         if (prev === "progressing") {
             updateTriggered = true
-        }
 
-        const option = actionAfterUpdateCombo.currentIndex
-        if (state === "reboot") {
+            // This selection applies when the update transaction finishes. The
+            // page only enters the "reboot" state when a backend explicitly
+            // reports that a reboot is required, so handling the selection
+            // there silently skipped restart and shutdown for ordinary updates.
             if (resourcesUpdatesModel.readyToReboot) {
+                const option = actionAfterUpdateCombo.currentIndex
                 if (option === 1) {
                     app.rebootNow()
                 } else if (option === 2) {
@@ -652,8 +677,6 @@ WakkaPage {
                     app.reconsiderQuit()
                 }
             }
-        } else if (updateTriggered && option === 3) {
-            app.reconsiderQuit()
         }
     }
 
@@ -675,7 +698,7 @@ WakkaPage {
             PropertyChanges { statusLabel.text: i18n("Updating packages…") }
             PropertyChanges { statusLabel.progressBar.visible: true }
             PropertyChanges { statusLabel.progressBar.value: 100 }
-            PropertyChanges { updatesView.opacity: 0.35 }
+            PropertyChanges { updatesView.opacity: 1 }
         },
         State {
             name: "has-updates"

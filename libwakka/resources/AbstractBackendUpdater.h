@@ -189,6 +189,7 @@ Q_SIGNALS:
      * @see statusDetail
      */
     void statusDetailChanged(const QString &msg);
+    void statusOutputChanged(const QString &msg, bool replaceLastLine);
     /**
      * The AbstractBackendUpdater should Q_EMIT this signal when the status message changed.
      * @see statusMessage

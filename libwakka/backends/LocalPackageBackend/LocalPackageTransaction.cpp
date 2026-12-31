@@ -14,6 +14,7 @@
 #include <QFileInfo>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QProcessEnvironment>
 #include <QStandardPaths>
 #include <QTimer>
 
@@ -21,17 +22,14 @@ using namespace Qt::StringLiterals;
 
 namespace
 {
-QStringList resolveLocalHelperCmd()
+QString resolvePtyRunner()
 {
-    const QString installed = QStringLiteral("/usr/lib/wakka/wakka-helper");
+    const QString installed = QStringLiteral("/usr/lib/wakka/wakka-pty-runner");
     if (QFile::exists(installed)) {
-        return {installed};
+        return installed;
     }
-    const QString localPy = QDir::cleanPath(QCoreApplication::applicationDirPath() + QStringLiteral("/../../helper/wakka_helper.py"));
-    if (QFile::exists(localPy)) {
-        return {QStringLiteral("/usr/bin/python3"), localPy};
-    }
-    return {installed};
+    const QString localRunner = QDir::cleanPath(QCoreApplication::applicationDirPath() + QStringLiteral("/../../helper/wakka-pty-runner"));
+    return QFile::exists(localRunner) ? localRunner : installed;
 }
 
 QString resolveDeb2ArchScript()
@@ -76,9 +74,9 @@ void LocalPackageTransaction::startOperation()
         connect(m_process, &QProcess::finished, this, &LocalPackageTransaction::handleInstallFinished);
         setStatus(CommittingStatus);
         setProgress(25);
-        QStringList args = resolveLocalHelperCmd();
-        args << QStringLiteral("remove") << m_resource->packageName();
-        m_process->start(QStringLiteral("/usr/bin/pkexec"), args);
+        startYay({QStringLiteral("--sudo"), QStringLiteral("/usr/lib/wakka/wakka-pkexec-pacman"),
+                  QStringLiteral("--sudoflags"), QString(), QStringLiteral("--noconfirm"),
+                  QStringLiteral("-R"), m_resource->packageName()});
         return;
     }
 
@@ -162,9 +160,29 @@ void LocalPackageTransaction::installArchPkg(const QString &pkgPath)
     m_process->setProcessChannelMode(QProcess::MergedChannels);
     connect(m_process, &QProcess::readyReadStandardOutput, this, &LocalPackageTransaction::handleOutput);
     connect(m_process, &QProcess::finished, this, &LocalPackageTransaction::handleInstallFinished);
-    QStringList args = resolveLocalHelperCmd();
-    args << QStringLiteral("install-local") << pkgPath;
-    m_process->start(QStringLiteral("/usr/bin/pkexec"), args);
+    startYay({QStringLiteral("--sudo"), QStringLiteral("/usr/lib/wakka/wakka-pkexec-pacman"),
+              QStringLiteral("--sudoflags"), QString(), QStringLiteral("--noconfirm"),
+              QStringLiteral("-U"), pkgPath});
+}
+
+void LocalPackageTransaction::startYay(const QStringList &args)
+{
+    const QString yay = QStandardPaths::findExecutable(QStringLiteral("yay"));
+    if (yay.isEmpty()) {
+        setStatus(DoneWithErrorStatus);
+        Q_EMIT passiveMessage(i18n("yay is required to manage Arch Linux packages."));
+        return;
+    }
+    QProcessEnvironment environment = QProcessEnvironment::systemEnvironment();
+    environment.insert(QStringLiteral("TERM"), QStringLiteral("xterm-256color"));
+    environment.remove(QStringLiteral("NO_COLOR"));
+    m_process->setProcessEnvironment(environment);
+    const QString runner = resolvePtyRunner();
+    if (QFile::exists(runner)) {
+        m_process->start(runner, QStringList{yay} + args);
+    } else {
+        m_process->start(yay, args);
+    }
 }
 
 void LocalPackageTransaction::installFlatpak()

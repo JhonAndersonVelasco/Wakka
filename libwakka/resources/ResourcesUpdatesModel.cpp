@@ -18,8 +18,109 @@
 #include <KFormat>
 #include <KLocalizedString>
 #include <KSharedConfig>
+#include <QRegularExpression>
 
 using namespace Qt::StringLiterals;
+
+namespace
+{
+QString ansi256Color(int index)
+{
+    if (index < 16) {
+        static const QStringList baseColors{
+            QStringLiteral("#2e3436"), QStringLiteral("#cc0000"), QStringLiteral("#4e9a06"), QStringLiteral("#c4a000"),
+            QStringLiteral("#3465a4"), QStringLiteral("#75507b"), QStringLiteral("#06989a"), QStringLiteral("#d3d7cf"),
+            QStringLiteral("#555753"), QStringLiteral("#ef2929"), QStringLiteral("#8ae234"), QStringLiteral("#fce94f"),
+            QStringLiteral("#729fcf"), QStringLiteral("#ad7fa8"), QStringLiteral("#34e2e2"), QStringLiteral("#eeeeec")
+        };
+        return baseColors.value(index);
+    }
+    if (index < 232) {
+        const int cube = index - 16;
+        const auto channel = [](int value) { return value == 0 ? 0 : 55 + value * 40; };
+        const auto hexChannel = [&channel](int value) { return QString::number(channel(value), 16).rightJustified(2, QLatin1Char('0')); };
+        return QStringLiteral("#%1%2%3")
+            .arg(hexChannel(cube / 36), hexChannel((cube / 6) % 6), hexChannel(cube % 6));
+    }
+    const int gray = 8 + (index - 232) * 10;
+    return QStringLiteral("#%1%1%1").arg(gray, 2, 16, QLatin1Char('0'));
+}
+
+QString ansiToHtml(const QString &text)
+{
+    static const QRegularExpression sgr(QStringLiteral("\\x1B\\[([0-9;]*)m"));
+
+    QString html;
+    QString color;
+    QString background;
+    bool bold = false;
+    bool spanOpen = false;
+    qsizetype copiedUntil = 0;
+    auto appendStyle = [&] {
+        if (color.isEmpty() && !bold) {
+            return;
+        }
+        QStringList styles;
+        if (!color.isEmpty()) {
+            styles.append(QStringLiteral("color:%1").arg(color));
+        }
+        if (!background.isEmpty()) {
+            styles.append(QStringLiteral("background-color:%1").arg(background));
+        }
+        if (bold) {
+            styles.append(QStringLiteral("font-weight:bold"));
+        }
+        html += QStringLiteral("<span style=\"%1\">").arg(styles.join(u';'));
+        spanOpen = true;
+    };
+
+    auto match = sgr.globalMatch(text);
+    while (match.hasNext()) {
+        const auto m = match.next();
+        html += text.mid(copiedUntil, m.capturedStart() - copiedUntil).toHtmlEscaped();
+        if (spanOpen) {
+            html += QStringLiteral("</span>");
+            spanOpen = false;
+        }
+        const QStringList parts = m.captured(1).split(u';', Qt::SkipEmptyParts);
+        for (qsizetype i = 0; i < parts.size(); ++i) {
+            bool ok = false;
+            const int code = parts.at(i).toInt(&ok);
+            if (!ok || code == 0) {
+                color.clear();
+                background.clear();
+                bold = false;
+            } else if (code == 1) {
+                bold = true;
+            } else if (code == 22) {
+                bold = false;
+            } else if (code == 39) {
+                color.clear();
+            } else if (code == 49) {
+                background.clear();
+            } else if (code >= 30 && code <= 37) {
+                color = ansi256Color(code - 30);
+            } else if (code >= 90 && code <= 97) {
+                color = ansi256Color(code - 90 + 8);
+            } else if ((code == 38 || code == 48) && i + 2 < parts.size() && parts.at(i + 1) == QStringLiteral("5")) {
+                bool indexOk = false;
+                const int index = parts.at(i + 2).toInt(&indexOk);
+                if (indexOk && index >= 0 && index <= 255) {
+                    (code == 38 ? color : background) = ansi256Color(index);
+                }
+                i += 2;
+            }
+        }
+        appendStyle();
+        copiedUntil = m.capturedEnd();
+    }
+    html += text.mid(copiedUntil).toHtmlEscaped();
+    if (spanOpen) {
+        html += QStringLiteral("</span>");
+    }
+    return html;
+}
+}
 
 class UpdateTransaction : public Transaction
 {
@@ -75,10 +176,30 @@ public:
         return progressing;
     }
 
+    QString errorMessage() const
+    {
+        QStringList errors;
+        for (AbstractBackendUpdater *updater : std::as_const(m_allUpdaters)) {
+            const QString error = updater->errorMessage();
+            if (!error.isEmpty() && !errors.contains(error)) {
+                errors.append(error);
+            }
+        }
+        return errors.join(u'\n');
+    }
+
     void slotProgressingChanged()
     {
         if (status() > SetupStatus && status() < DoneStatus && !isProgressing()) {
-            setStatus(Transaction::DoneStatus);
+            const QString error = errorMessage();
+            if (!error.isEmpty()) {
+                // Emit the details before changing status so observers capturing
+                // passiveMessage already have them when DoneWithErrorStatus arrives.
+                Q_EMIT passiveMessage(error);
+                setStatus(Transaction::DoneWithErrorStatus);
+            } else {
+                setStatus(Transaction::DoneStatus);
+            }
             Q_EMIT finished();
             deleteLater();
         }
@@ -138,10 +259,12 @@ void ResourcesUpdatesModel::init()
         if (updater && !m_updaters.contains(updater)) {
             connect(updater, &AbstractBackendUpdater::statusMessageChanged, this, &ResourcesUpdatesModel::message);
             connect(updater, &AbstractBackendUpdater::statusDetailChanged, this, &ResourcesUpdatesModel::message);
+            connect(updater, &AbstractBackendUpdater::statusOutputChanged, this, &ResourcesUpdatesModel::updateOutputMessage);
             connect(updater, &AbstractBackendUpdater::progressChanged, this, [this](qreal progress) {
                 const QString progressLine = i18n("Progress: %1%", qBound(0, qRound(progress), 100));
                 if (m_lastMessage != progressLine) {
-                    message(progressLine);
+                    m_lastMessage = progressLine;
+                    Q_EMIT lastMessageChanged();
                 }
             });
             connect(updater, &AbstractBackendUpdater::progressingChanged, this, [this, updater](bool progressing) {
@@ -211,6 +334,11 @@ void ResourcesUpdatesModel::updaterDestroyed(QObject *obj)
 
 void ResourcesUpdatesModel::message(const QString &msg)
 {
+    updateOutputMessage(msg, false);
+}
+
+void ResourcesUpdatesModel::updateOutputMessage(const QString &msg, bool replaceLastLine)
+{
     if (msg.isEmpty())
         return;
 
@@ -218,13 +346,31 @@ void ResourcesUpdatesModel::message(const QString &msg)
         m_lastMessage = msg;
         Q_EMIT lastMessageChanged();
     }
-    m_transactionOutput += msg + QLatin1Char('\n');
+    const QString htmlMessage = ansiToHtml(msg);
+    if (replaceLastLine) {
+        const qsizetype lineStart = m_transactionOutput.lastIndexOf(QStringLiteral("<br/>\n"));
+        if (lineStart >= 0) {
+            m_transactionOutput.truncate(lineStart + 6);
+        } else {
+            m_transactionOutput.clear();
+        }
+        m_transactionOutput += htmlMessage;
+    } else {
+        if (!m_transactionOutput.isEmpty() && !m_transactionOutput.endsWith(QStringLiteral("<br/>\n"))) {
+            m_transactionOutput += QStringLiteral("<br/>\n");
+        }
+        m_transactionOutput += htmlMessage + QStringLiteral("<br/>\n");
+    }
     constexpr qsizetype maxOutputLength = 100 * 1024;
     if (m_transactionOutput.size() > maxOutputLength) {
         m_transactionOutput.remove(0, m_transactionOutput.size() - maxOutputLength);
     }
     Q_EMIT transactionOutputChanged();
-    appendRow(new QStandardItem(msg));
+    if (replaceLastLine && rowCount() > 0) {
+        item(rowCount() - 1)->setText(msg);
+    } else {
+        appendRow(new QStandardItem(msg));
+    }
 }
 
 QString ResourcesUpdatesModel::lastMessage() const

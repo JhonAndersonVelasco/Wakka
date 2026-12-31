@@ -255,6 +255,11 @@ ArchBackend::LoadedDbData ArchBackend::loadAlpmSnapshot()
                 it->installedVersion = localVer;
                 if (alpm_pkg_t *upgradePkg = alpm_sync_get_new_version(pkg, syncDbs)) {
                     it->availableVersion = QString::fromUtf8(alpm_pkg_get_version(upgradePkg));
+                } else {
+                    // Installed version is up to date (or newer than the sync DB):
+                    // keep availableVersion == installedVersion so the resource is
+                    // not reported as upgradeable.
+                    it->availableVersion = localVer;
                 }
             } else {
                 // Foreign / AUR / local package
@@ -328,8 +333,20 @@ void ArchBackend::onDatabaseLoaded()
     } else {
         m_appstreamLoaded = true;
     }
-    Q_EMIT contentsChanged();
+    if (m_updater && m_updater->isProgressing()) {
+        // Do not refresh the count or start a check while an update transaction
+        // is running; finishAll() triggers a fresh reload once it is done.
+        Q_EMIT contentsChanged();
+        return;
+    }
+    // Start the update check first so fetching progress drops below 100 before
+    // the count changes; observers defer notifications until it reaches 100.
     checkForUpdates();
+    if (m_updater) {
+        m_updater->refreshUpgradeableList();
+    }
+    refreshUpdateCount();
+    Q_EMIT contentsChanged();
 }
 
 void ArchBackend::mergeAppStreamComponents()
@@ -400,16 +417,21 @@ void ArchBackend::refreshUpdateCount()
 {
     int upCount = 0;
     bool hasSecurityUpdates = false;
+    QStringList upgradable;
     static const QStringList secNames = {QStringLiteral("linux"), QStringLiteral("openssl"), QStringLiteral("glibc"), QStringLiteral("sudo"), QStringLiteral("systemd")};
     for (ArchResource *r : std::as_const(m_resources)) {
         if (r->state() == AbstractResource::Upgradeable) {
             ++upCount;
+            upgradable.append(r->packageName() + QLatin1Char('@') + r->availableVersion());
             hasSecurityUpdates |= secNames.contains(r->packageName());
         }
     }
-    const bool changed = m_updatesCount != upCount || m_hasSecurityUpdates != hasSecurityUpdates;
+    upgradable.sort();
+    const QString signature = upgradable.join(QLatin1Char('\n'));
+    const bool changed = m_updatesCount != upCount || m_hasSecurityUpdates != hasSecurityUpdates || m_upgradeSignature != signature;
     m_updatesCount = upCount;
     m_hasSecurityUpdates = hasSecurityUpdates;
+    m_upgradeSignature = signature;
     if (changed) {
         Q_EMIT updatesCountChanged();
     }
@@ -427,6 +449,11 @@ void ArchBackend::setFetchingProgress(int progress)
 void ArchBackend::checkForUpdates()
 {
     if (m_checkUpdatesProc && m_checkUpdatesProc->state() != QProcess::NotRunning) {
+        return;
+    }
+    if (m_updater && m_updater->isProgressing()) {
+        // Do not run a check while an update transaction is modifying the
+        // system; the database reload after it finishes will trigger a check.
         return;
     }
     setFetchingProgress(20);
@@ -517,9 +544,13 @@ void ArchBackend::triggerBackgroundCacheSync(int repoUpdateCount)
 void ArchBackend::checkAurUpdates(const QStringList &foreignPkgs, bool /*hasRepoUpdates*/)
 {
     auto finalizeUpdates = [this]() {
-        m_updater->refreshUpgradeableList();
-        setFetchingProgress(100);
+        if (m_updater && !m_updater->isProgressing()) {
+            m_updater->refreshUpgradeableList();
+        }
+        // Update the count before reporting progress 100 so observers (tray,
+        // notification, UpdateModel) see the final count when fetching ends.
         refreshUpdateCount();
+        setFetchingProgress(100);
     };
 
     if (!m_aurEnabled || foreignPkgs.isEmpty()) {
@@ -543,6 +574,7 @@ void ArchBackend::checkAurUpdates(const QStringList &foreignPkgs, bool /*hasRepo
         if (reply->error() == QNetworkReply::NoError) {
             const QJsonDocument doc = QJsonDocument::fromJson(reply->readAll());
             const QJsonArray results = doc.object().value(u"results"_s).toArray();
+            QSet<QString> aurUpgradable;
             for (const QJsonValue &val : results) {
                 const QJsonObject obj = val.toObject();
                 const QString name = obj.value(u"Name"_s).toString();
@@ -550,7 +582,14 @@ void ArchBackend::checkAurUpdates(const QStringList &foreignPkgs, bool /*hasRepo
                 if (auto *res = m_resources.value(name)) {
                     if (alpm_pkg_vercmp(ver.toUtf8().constData(), res->installedVersion().toUtf8().constData()) > 0) {
                         res->setUpgradeAvailable(ver);
+                        aurUpgradable.insert(name);
                     }
+                }
+            }
+            // Clear stale AUR upgrades that are no longer offered by the AUR.
+            for (ArchResource *res : std::as_const(m_resources)) {
+                if (res->isAur() && res->state() == AbstractResource::Upgradeable && !aurUpgradable.contains(res->packageName())) {
+                    res->setUpgradeAvailable(res->installedVersion());
                 }
             }
         }
@@ -751,6 +790,19 @@ Transaction *ArchBackend::removeApplication(AbstractResource *app)
         return nullptr;
     }
     return new ArchTransaction(archRes, Transaction::RemoveRole, {}, this);
+}
+
+Transaction *ArchBackend::rollbackApplication(AbstractResource *app, const QString &version)
+{
+    auto *archRes = qobject_cast<ArchResource *>(app);
+    if (!archRes) {
+        return nullptr;
+    }
+    const QString archivePath = archRes->cachedArchiveForVersion(version);
+    if (archivePath.isEmpty()) {
+        return nullptr;
+    }
+    return new ArchTransaction(archRes, Transaction::InstallRole, {}, this, archivePath, version);
 }
 
 #include "ArchBackend.moc"

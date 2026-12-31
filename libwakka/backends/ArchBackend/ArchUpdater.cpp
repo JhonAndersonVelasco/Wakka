@@ -6,7 +6,6 @@
 #include "ArchUpdater.h"
 #include "ArchBackend.h"
 #include "ArchResource.h"
-#include "libwakka_backend_arch_debug.h"
 
 #include <KLocalizedString>
 #include <QCoreApplication>
@@ -20,6 +19,16 @@ using namespace Qt::StringLiterals;
 
 namespace
 {
+QString resolvePtyRunner()
+{
+    const QString installed = QStringLiteral("/usr/lib/wakka/wakka-pty-runner");
+    if (QFile::exists(installed)) {
+        return installed;
+    }
+    const QString localRunner = QDir::cleanPath(QCoreApplication::applicationDirPath() + QStringLiteral("/../../helper/wakka-pty-runner"));
+    return QFile::exists(localRunner) ? localRunner : installed;
+}
+
 QString formatUpgradeError(int exitCode, const QString &outputLog)
 {
     if (exitCode == 126 || exitCode == 127) {
@@ -177,6 +186,9 @@ void ArchUpdater::start()
     m_waitingForProceed = false;
     m_outputLog.clear();
     m_lineBuffer.clear();
+    m_inDownloadProgress = false;
+    m_lastWasDownloadProgressLine = false;
+    m_replaceNextOutputLine = false;
     m_hasRepoUpdates = false;
     m_hasAurUpdates = false;
 
@@ -198,24 +210,28 @@ void ArchUpdater::start()
     Q_EMIT statusMessageChanged(i18n("Updating Arch Linux system packages…"));
 
     if (m_hasRepoUpdates) {
+        const QString yay = QStandardPaths::findExecutable(QStringLiteral("yay"));
+        if (yay.isEmpty()) {
+            finishAll(false, i18n("yay is required to update Arch Linux packages."));
+            return;
+        }
         m_process = new QProcess(this);
         m_process->setProcessChannelMode(QProcess::MergedChannels);
+        QProcessEnvironment environment = QProcessEnvironment::systemEnvironment();
+        environment.insert(QStringLiteral("TERM"), QStringLiteral("xterm-256color"));
+        environment.remove(QStringLiteral("NO_COLOR"));
+        m_process->setProcessEnvironment(environment);
         connect(m_process, &QProcess::readyReadStandardOutput, this, &ArchUpdater::onProcessOutput);
         connect(m_process, &QProcess::finished, this, &ArchUpdater::onRepoUpgradeFinished);
-        QString upgradeWrapper = QStringLiteral("/usr/lib/wakka/wakka-helper-upgrade");
-        QStringList args;
-        if (QFile::exists(upgradeWrapper)) {
-            args << upgradeWrapper;
+        const QStringList args{QStringLiteral("--sudo"), QStringLiteral("/usr/lib/wakka/wakka-pkexec-pacman"),
+                               QStringLiteral("--sudoflags"), QString(), QStringLiteral("--noconfirm"),
+                               QStringLiteral("--repo"), QStringLiteral("-Syu")};
+        const QString runner = resolvePtyRunner();
+        if (QFile::exists(runner)) {
+            m_process->start(runner, QStringList{yay} + args);
         } else {
-            const QString localPy = QDir::cleanPath(QCoreApplication::applicationDirPath() + QStringLiteral("/../../helper/wakka_helper.py"));
-            if (QFile::exists(localPy)) {
-                args << QStringLiteral("/usr/bin/python3") << localPy << QStringLiteral("upgrade");
-            } else {
-                args << upgradeWrapper;
-            }
+            m_process->start(yay, args);
         }
-        args << QStringLiteral("--interactive");
-        m_process->start(QStringLiteral("/usr/bin/pkexec"), args);
     } else if (m_hasAurUpdates) {
         startAurUpgradePhase();
     } else {
@@ -229,14 +245,43 @@ void ArchUpdater::onProcessOutput()
         return;
     }
     m_lineBuffer += QString::fromUtf8(m_process->readAllStandardOutput());
-    m_lineBuffer.replace(QLatin1Char('\r'), QLatin1Char('\n'));
-    m_lineBuffer.replace(QRegularExpression(QStringLiteral("\\x1B\\[[0-?]*[ -/]*[@-~]")), QString());
-    m_lineBuffer.replace(QRegularExpression(QStringLiteral("\\x1B\\][^\\x07]*(?:\\x07|\\x1B\\\\)")), QString());
-    int nlIdx = -1;
-    while ((nlIdx = m_lineBuffer.indexOf(QLatin1Char('\n'))) >= 0) {
-        const QString line = m_lineBuffer.left(nlIdx);
-        m_lineBuffer.remove(0, nlIdx + 1);
-        processOutputLine(line);
+    static const QRegularExpression cursorControl(QStringLiteral("\\x1B\\[([0-?]*)([ -/]*)([@-~])"));
+    auto control = cursorControl.globalMatch(m_lineBuffer);
+    QString cleaned;
+    qsizetype copiedUntil = 0;
+    while (control.hasNext()) {
+        const auto match = control.next();
+        const QString final = match.captured(3);
+        if (final != QStringLiteral("m")) {
+            if (final == QStringLiteral("A") || final == QStringLiteral("K")) {
+                m_replaceNextOutputLine = true;
+            }
+            cleaned += m_lineBuffer.mid(copiedUntil, match.capturedStart() - copiedUntil);
+            copiedUntil = match.capturedEnd();
+        }
+    }
+    if (copiedUntil > 0) {
+        cleaned += m_lineBuffer.mid(copiedUntil);
+        m_lineBuffer = cleaned;
+    }
+    while (true) {
+        const qsizetype crIdx = m_lineBuffer.indexOf(QLatin1Char('\r'));
+        const qsizetype nlIdx = m_lineBuffer.indexOf(QLatin1Char('\n'));
+        qsizetype separator = -1;
+        bool replaceLastLine = m_replaceNextOutputLine;
+        if (crIdx >= 0 && (nlIdx < 0 || crIdx < nlIdx)) {
+            separator = crIdx;
+            replaceLastLine = true;
+        } else if (nlIdx >= 0) {
+            separator = nlIdx;
+        }
+        if (separator < 0) {
+            break;
+        }
+        const QString line = m_lineBuffer.left(separator);
+        m_lineBuffer.remove(0, separator + 1);
+        m_replaceNextOutputLine = false;
+        processOutputLine(line, replaceLastLine);
     }
     if (!m_lineBuffer.isEmpty()) {
         m_outputFlushTimer.start();
@@ -253,19 +298,37 @@ void ArchUpdater::flushPartialOutput()
     processOutputLine(line);
 }
 
-void ArchUpdater::processOutputLine(const QString &rawLine)
+void ArchUpdater::processOutputLine(const QString &rawLine, bool replaceLastLine)
 {
     static const QRegularExpression pctRe(QStringLiteral(R"((\d{1,3})%)"));
+    static const QRegularExpression downloadProgressRow(QStringLiteral(R"(^\s*\d{1,3}\s+\S+\s+\d{1,3}\s+\S+\s+\d+\s+\d+\s+\S+.*$)"));
+    static const QRegularExpression sgr(QStringLiteral("\\x1B\\[[0-9;]*m"));
     const QString trimmed = rawLine.trimmed();
+    QString plainLine = trimmed;
+    plainLine.remove(sgr);
     if (trimmed.isEmpty()) {
         return;
+    }
+
+    if (plainLine.contains(QStringLiteral("Dload Upload Total Spent Left Speed"), Qt::CaseInsensitive)) {
+        m_inDownloadProgress = true;
+        m_lastWasDownloadProgressLine = false;
+    } else if (m_inDownloadProgress) {
+        const bool isProgressRow = downloadProgressRow.match(plainLine).hasMatch();
+        if (isProgressRow) {
+            replaceLastLine |= m_lastWasDownloadProgressLine;
+            m_lastWasDownloadProgressLine = true;
+        } else {
+            m_inDownloadProgress = false;
+            m_lastWasDownloadProgressLine = false;
+        }
     }
 
     if (trimmed.startsWith(u"JAV_PROMPT:"_s)) {
         const QString prompt = trimmed.mid(11).trimmed();
         m_outputLog += prompt + QLatin1Char('\n');
         m_waitingForProceed = true;
-        Q_EMIT statusDetailChanged(prompt);
+        Q_EMIT statusOutputChanged(prompt, false);
         Q_EMIT proceedRequest(
             i18n("Confirmación requerida"),
             QStringLiteral("%1<br/><br/><i>%2</i>")
@@ -275,8 +338,7 @@ void ArchUpdater::processOutputLine(const QString &rawLine)
     }
 
     m_outputLog += trimmed + QLatin1Char('\n');
-    Q_EMIT statusDetailChanged(trimmed);
-    Q_EMIT statusMessageChanged(trimmed);
+    Q_EMIT statusOutputChanged(trimmed, replaceLastLine);
     const auto m = pctRe.match(trimmed);
     if (m.hasMatch()) {
         const qreal raw = m.captured(1).toDouble();
@@ -327,12 +389,9 @@ void ArchUpdater::startAurUpgradePhase()
         return;
     }
 
-    QString aurHelper = QStandardPaths::findExecutable(QStringLiteral("yay"));
+    const QString aurHelper = QStandardPaths::findExecutable(QStringLiteral("yay"));
     if (aurHelper.isEmpty()) {
-        aurHelper = QStandardPaths::findExecutable(QStringLiteral("paru"));
-    }
-    if (aurHelper.isEmpty()) {
-        finishAll(false, i18n("No AUR helper (yay or paru) found for AUR updates."));
+        finishAll(false, i18n("yay is required to update AUR packages."));
         return;
     }
 
@@ -348,6 +407,8 @@ void ArchUpdater::startAurUpgradePhase()
     buildEnvironment.insert(QStringLiteral("CARGO_BUILD_JOBS"), QStringLiteral("2"));
     buildEnvironment.insert(QStringLiteral("CARGO_INCREMENTAL"), QStringLiteral("0"));
     buildEnvironment.insert(QStringLiteral("MAKEFLAGS"), QStringLiteral("-j2"));
+    buildEnvironment.insert(QStringLiteral("TERM"), QStringLiteral("xterm-256color"));
+    buildEnvironment.remove(QStringLiteral("NO_COLOR"));
     m_process->setProcessEnvironment(buildEnvironment);
     connect(m_process, &QProcess::readyReadStandardOutput, this, &ArchUpdater::onProcessOutput);
     connect(m_process, &QProcess::finished, this, &ArchUpdater::onAurUpgradeFinished);
@@ -374,13 +435,7 @@ void ArchUpdater::startAurUpgradePhase()
                         QStringLiteral("--needed"),
                         QStringLiteral("-S")};
     aurArgs += aurPackages;
-    QString ptyRunner = QStringLiteral("/usr/lib/wakka/wakka-pty-runner");
-    if (!QFile::exists(ptyRunner)) {
-        const QString localRunner = QDir::cleanPath(QCoreApplication::applicationDirPath() + QStringLiteral("/../../helper/wakka-pty-runner"));
-        if (QFile::exists(localRunner)) {
-            ptyRunner = localRunner;
-        }
-    }
+    const QString ptyRunner = resolvePtyRunner();
     if (QFile::exists(ptyRunner)) {
         QStringList runnerArgs{aurHelper};
         runnerArgs += aurArgs;
@@ -429,22 +484,21 @@ void ArchUpdater::finishAll(bool success, const QString &error)
             }
         }
         m_backend->refreshUpdateCount();
-        m_toUpgrade.clear();
-        m_allUpgradeable.clear();
     } else {
         setErrorMessage(error);
         Q_EMIT distroErrorMessage(error);
-        Q_EMIT m_backend->passiveMessage(QStringLiteral("JAV_NOTIFY_ERROR:") + error);
     }
+    m_toUpgrade.clear();
+    m_allUpgradeable.clear();
 
     // Notify the page only after the updater's list reflects the completed
     // transaction. Otherwise it can prepare a stale list while the database
     // reload starts in the background.
     Q_EMIT progressingChanged(false);
 
-    if (success) {
-        m_backend->reloadDatabase();
-    }
+    // Always reload the database, even after a failure, so tray, notification
+    // and updates page converge on the real installed state.
+    m_backend->reloadDatabase();
 }
 
 void ArchUpdater::proceed()

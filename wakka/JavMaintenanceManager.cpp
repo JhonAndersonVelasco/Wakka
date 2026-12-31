@@ -152,14 +152,12 @@ void JavMaintenanceManager::initCleanerCatalog()
         makeItem(QStringLiteral("trash"), i18n("Usuario"), i18n("Papelera de reciclaje"), i18n("Archivos eliminados en ~/.local/share/Trash"), true, false),
         makeItem(QStringLiteral("thumbnails"), i18n("Usuario"), i18n("Caché de miniaturas"), i18n("Miniaturas de imágenes y vídeos generadas por KDE"), true, false),
         makeItem(QStringLiteral("kde_cache"), i18n("Usuario"), i18n("Caché de KDE / Plasma"), i18n("Cachés temporales de iconos, QML y shaders de Plasma"), true, false),
-        makeItem(QStringLiteral("aur_cache"), i18n("Paquetes"), i18n("Caché de compilación AUR"), i18n("Paquetes compilados y fuentes en ~/.cache/yay y ~/.cache/paru"), true, false),
-        makeItem(QStringLiteral("firefox_cache"), i18n("Navegadores"), i18n("Caché de Firefox"), i18n("Archivos temporales web de Mozilla Firefox (mantiene sesiones)"), true, false),
-        makeItem(QStringLiteral("chromium_cache"), i18n("Navegadores"), i18n("Caché de Chromium / Chrome / Brave"), i18n("Caché web de navegadores basados en Chromium"), true, false),
-        makeItem(QStringLiteral("paccache"), i18n("Sistema"), i18n("Caché antiguo de Pacman"), i18n("Conserva las últimas 2 versiones y elimina paquetes antiguos/desinstalados"), true, true),
+        makeItem(QStringLiteral("install_cache"), i18n("Instalaciones"), i18n("Caché de instalaciones"), i18n("Archivos de compilación de yay y paquetes de Pacman, según la retención configurada"), true, true),
+        makeItem(QStringLiteral("browser_cache"), i18n("Navegadores"), i18n("Caché de navegadores"), i18n("Caché temporal de Firefox, Chromium, Chrome, Brave, Vivaldi y otros navegadores"), true, false),
         makeItem(QStringLiteral("journal"), i18n("Sistema"), i18n("Registros de Systemd (Journal)"), i18n("Reduce los logs del sistema a un máximo de 50 MiB"), true, true),
         makeItem(QStringLiteral("var_tmp"), i18n("Sistema"), i18n("Archivos temporales (/var/tmp)"), i18n("Archivos temporales del sistema con más de 24 horas"), true, true),
         makeItem(QStringLiteral("coredump"), i18n("Sistema"), i18n("Volcados de errores (Coredumps)"), i18n("Registros de fallos en /var/lib/systemd/coredump"), true, true),
-        makeItem(QStringLiteral("orphans"), i18n("Sistema"), i18n("Paquetes huérfanos"), i18n("Dependencias instaladas que ya no requiere ningún paquete"), false, true),
+        makeItem(QStringLiteral("orphans"), i18n("Sistema"), i18n("Paquetes huérfanos"), i18n("Dependencias instaladas que ya no requiere ningún paquete"), true, true),
     };
     Q_EMIT cleanerItemsChanged();
 }
@@ -186,7 +184,10 @@ void JavMaintenanceManager::recalculateCleanerTotals()
         const QVariantMap m = v.toMap();
         if (m.value(u"enabled"_s).toBool()) {
             const qint64 b = m.value(u"bytes"_s).toLongLong();
-            if (m.value(u"needsRoot"_s).toBool()) {
+            if (m.contains(u"userBytes"_s) || m.contains(u"adminBytes"_s)) {
+                userTotal += m.value(u"userBytes"_s).toLongLong();
+                adminTotal += m.value(u"adminBytes"_s).toLongLong();
+            } else if (m.value(u"needsRoot"_s).toBool()) {
                 adminTotal += b;
             } else {
                 userTotal += b;
@@ -214,7 +215,7 @@ QStringList JavMaintenanceManager::resolveHelperCommand(bool backgroundMode)
     return {backgroundMode ? installedBg : installedMain};
 }
 
-void JavMaintenanceManager::analyzeCleanup()
+void JavMaintenanceManager::analyzeCleanup(int previousVersionsToKeep)
 {
     if (m_cleanerBusy) {
         return;
@@ -226,6 +227,7 @@ void JavMaintenanceManager::analyzeCleanup()
 
     const QVariantList snapshot = m_cleanerItems;
     const QStringList bgHelperCmd = resolveHelperCommand(true);
+    const int keepTotal = qBound(1, previousVersionsToKeep + 1, 4);
     auto *watcher = new QFutureWatcher<QVariantList>(this);
     connect(watcher, &QFutureWatcher<QVariantList>::finished, this, [this, watcher]() {
         m_cleanerItems = watcher->result();
@@ -241,7 +243,7 @@ void JavMaintenanceManager::analyzeCleanup()
         Q_EMIT cleanerStatusTextChanged();
     });
 
-    watcher->setFuture(QtConcurrent::run([snapshot, bgHelperCmd]() -> QVariantList {
+    watcher->setFuture(QtConcurrent::run([snapshot, bgHelperCmd, keepTotal]() -> QVariantList {
         const QString home = QDir::homePath();
 
         // Only query root helper during analysis when the passwordless Polkit rule is installed
@@ -249,7 +251,7 @@ void JavMaintenanceManager::analyzeCleanup()
         if (QFile::exists(QStringLiteral("/usr/lib/wakka/wakka-helper-bg"))
             && QFile::exists(QStringLiteral("/usr/share/polkit-1/rules.d/50-wakka.rules"))) {
             QStringList args = bgHelperCmd;
-            args << QStringLiteral("analyze-system") << QStringLiteral("--keep") << QStringLiteral("2");
+            args << QStringLiteral("analyze-system") << QStringLiteral("--keep") << QString::number(keepTotal);
             QProcess hp;
             hp.start(QStringLiteral("/usr/bin/pkexec"), args);
             if (hp.waitForFinished(20000) && hp.exitCode() == 0) {
@@ -273,41 +275,49 @@ void JavMaintenanceManager::analyzeCleanup()
                 for (const QFileInfo &fi : cacheDir.entryInfoList(QStringList{QStringLiteral("plasma*"), QStringLiteral("kio*"), QStringLiteral("ksycoca*"), QStringLiteral("qtshadercache*")}, QDir::AllEntries)) {
                     bytes += dirSizeAndCount(fi.absoluteFilePath(), files);
                 }
-            } else if (id == u"aur_cache"_s) {
-                bytes += dirSizeAndCount(home + QStringLiteral("/.cache/yay"), files);
-                bytes += dirSizeAndCount(home + QStringLiteral("/.cache/paru"), files);
-            } else if (id == u"firefox_cache"_s) {
-                for (const QString &d : findBrowserCacheDirs(QStringLiteral("firefox"))) {
-                    bytes += dirSizeAndCount(d, files);
+            } else if (id == u"browser_cache"_s) {
+                for (const QString &browser : {QStringLiteral("firefox"), QStringLiteral("chromium")}) {
+                    for (const QString &d : findBrowserCacheDirs(browser)) {
+                        bytes += dirSizeAndCount(d, files);
+                    }
                 }
-            } else if (id == u"chromium_cache"_s) {
-                for (const QString &d : findBrowserCacheDirs(QStringLiteral("chromium"))) {
-                    bytes += dirSizeAndCount(d, files);
+            } else if (id == u"install_cache"_s) {
+                qint64 userBytes = 0;
+                int userFiles = 0;
+                userBytes += dirSizeAndCount(home + QStringLiteral("/.cache/yay"), userFiles);
+                userBytes += dirSizeAndCount(home + QStringLiteral("/.cache/paru"), userFiles);
+
+                qint64 adminBytes = 0;
+                int adminFiles = 0;
+                if (adminReport.contains(QStringLiteral("paccache"))) {
+                    const QJsonObject entry = adminReport.value(QStringLiteral("paccache")).toObject();
+                    adminBytes = static_cast<qint64>(entry.value(u"bytes"_s).toDouble());
+                    adminFiles = entry.value(u"fileCount"_s).toInt();
+                } else {
+                    QProcess p;
+                    p.start(QStringLiteral("/usr/bin/paccache"), {QStringLiteral("-d"), QStringLiteral("-k"), QString::number(keepTotal)});
+                    if (p.waitForFinished(5000)) {
+                        const QString out = QString::fromUtf8(p.readAllStandardOutput());
+                        static const QRegularExpression re(QStringLiteral(R"((\d+)\s+candidate packages.*disk space saved:\s*([\d.]+)\s*(\w+))"), QRegularExpression::CaseInsensitiveOption);
+                        const auto match = re.match(out);
+                        if (match.hasMatch()) {
+                            adminFiles = match.captured(1).toInt();
+                            const double val = match.captured(2).toDouble();
+                            const QString unit = match.captured(3).toLower();
+                            if (unit.startsWith(u"g"_s)) adminBytes = static_cast<qint64>(val * 1024 * 1024 * 1024);
+                            else if (unit.startsWith(u"m"_s)) adminBytes = static_cast<qint64>(val * 1024 * 1024);
+                            else if (unit.startsWith(u"k"_s)) adminBytes = static_cast<qint64>(val * 1024);
+                        }
+                    }
                 }
+                m.insert(QStringLiteral("userBytes"), userBytes);
+                m.insert(QStringLiteral("adminBytes"), adminBytes);
+                bytes = userBytes + adminBytes;
+                files = userFiles + adminFiles;
             } else if (adminReport.contains(id)) {
                 const QJsonObject entry = adminReport.value(id).toObject();
                 bytes = static_cast<qint64>(entry.value(u"bytes"_s).toDouble());
                 files = entry.value(u"fileCount"_s).toInt();
-            } else if (id == u"paccache"_s) {
-                QProcess p;
-                p.start(QStringLiteral("/usr/bin/paccache"), {QStringLiteral("-d"), QStringLiteral("-k"), QStringLiteral("2")});
-                if (p.waitForFinished(5000)) {
-                    const QString out = QString::fromUtf8(p.readAllStandardOutput());
-                    static const QRegularExpression re(QStringLiteral(R"((\d+)\s+candidate packages.*disk space saved:\s*([\d.]+)\s*(\w+))"), QRegularExpression::CaseInsensitiveOption);
-                    const auto match = re.match(out);
-                    if (match.hasMatch()) {
-                        files = match.captured(1).toInt();
-                        const double val = match.captured(2).toDouble();
-                        const QString unit = match.captured(3).toLower();
-                        if (unit.startsWith(u"g"_s)) {
-                            bytes = static_cast<qint64>(val * 1024 * 1024 * 1024);
-                        } else if (unit.startsWith(u"m"_s)) {
-                            bytes = static_cast<qint64>(val * 1024 * 1024);
-                        } else if (unit.startsWith(u"k"_s)) {
-                            bytes = static_cast<qint64>(val * 1024);
-                        }
-                    }
-                }
             } else if (id == u"var_tmp"_s) {
                 bytes = dirSizeAndCount(QStringLiteral("/var/tmp"), files);
             } else if (id == u"coredump"_s) {
@@ -342,7 +352,7 @@ void JavMaintenanceManager::analyzeCleanup()
     }));
 }
 
-void JavMaintenanceManager::runCleanup()
+void JavMaintenanceManager::runCleanup(int previousVersionsToKeep)
 {
     if (m_cleanerBusy) {
         return;
@@ -361,6 +371,7 @@ void JavMaintenanceManager::runCleanup()
 
     const QVariantList snapshot = m_cleanerItems;
     const QStringList mainHelperCmd = resolveHelperCommand(false);
+    const int keepTotal = qBound(1, previousVersionsToKeep + 1, 4);
     auto *watcher = new QFutureWatcher<CleanResult>(this);
     connect(watcher, &QFutureWatcher<CleanResult>::finished, this, [this, watcher]() {
         const CleanResult res = watcher->result();
@@ -373,7 +384,19 @@ void JavMaintenanceManager::runCleanup()
             for (int i = 0; i < m_cleanerItems.size(); ++i) {
                 QVariantMap m = m_cleanerItems[i].toMap();
                 const QString id = m.value(u"id"_s).toString();
-                if (res.postAnalysis.contains(id)) {
+                if (id == u"install_cache"_s) {
+                    qint64 adminBytes = 0;
+                    int adminFiles = 0;
+                    if (res.postAnalysis.contains(QStringLiteral("paccache"))) {
+                        const QJsonObject entry = res.postAnalysis.value(QStringLiteral("paccache")).toObject();
+                        adminBytes = static_cast<qint64>(entry.value(u"bytes"_s).toDouble());
+                        adminFiles = entry.value(u"fileCount"_s).toInt();
+                    }
+                    m.insert(QStringLiteral("userBytes"), 0);
+                    m.insert(QStringLiteral("adminBytes"), adminBytes);
+                    m.insert(QStringLiteral("bytes"), adminBytes);
+                    m.insert(QStringLiteral("fileCount"), adminFiles);
+                } else if (res.postAnalysis.contains(id)) {
                     const QJsonObject entry = res.postAnalysis.value(id).toObject();
                     m.insert(QStringLiteral("bytes"), static_cast<qint64>(entry.value(u"bytes"_s).toDouble()));
                     m.insert(QStringLiteral("fileCount"), entry.value(u"fileCount"_s).toInt());
@@ -389,16 +412,11 @@ void JavMaintenanceManager::runCleanup()
                         for (const QFileInfo &fi : cacheDir.entryInfoList(QStringList{QStringLiteral("plasma*"), QStringLiteral("kio*"), QStringLiteral("ksycoca*"), QStringLiteral("qtshadercache*")}, QDir::AllEntries)) {
                             bytes += dirSizeAndCount(fi.absoluteFilePath(), files);
                         }
-                    } else if (id == u"aur_cache"_s) {
-                        bytes += dirSizeAndCount(home + QStringLiteral("/.cache/yay"), files);
-                        bytes += dirSizeAndCount(home + QStringLiteral("/.cache/paru"), files);
-                    } else if (id == u"firefox_cache"_s) {
-                        for (const QString &d : findBrowserCacheDirs(QStringLiteral("firefox"))) {
-                            bytes += dirSizeAndCount(d, files);
-                        }
-                    } else if (id == u"chromium_cache"_s) {
-                        for (const QString &d : findBrowserCacheDirs(QStringLiteral("chromium"))) {
-                            bytes += dirSizeAndCount(d, files);
+                    } else if (id == u"browser_cache"_s) {
+                        for (const QString &browser : {QStringLiteral("firefox"), QStringLiteral("chromium")}) {
+                            for (const QString &d : findBrowserCacheDirs(browser)) {
+                                bytes += dirSizeAndCount(d, files);
+                            }
                         }
                     }
                     m.insert(QStringLiteral("bytes"), bytes);
@@ -422,7 +440,7 @@ void JavMaintenanceManager::runCleanup()
         }
     });
 
-    watcher->setFuture(QtConcurrent::run([snapshot, mainHelperCmd]() -> CleanResult {
+    watcher->setFuture(QtConcurrent::run([snapshot, mainHelperCmd, keepTotal]() -> CleanResult {
         const QString home = QDir::homePath();
         CleanResult out;
         QStringList systemTargets;
@@ -433,6 +451,12 @@ void JavMaintenanceManager::runCleanup()
                 continue;
             }
             const QString id = m.value(u"id"_s).toString();
+            if (id == u"install_cache"_s) {
+                removeDirContents(home + QStringLiteral("/.cache/yay"), out.userFreed);
+                removeDirContents(home + QStringLiteral("/.cache/paru"), out.userFreed);
+                systemTargets.append(QStringLiteral("paccache"));
+                continue;
+            }
             if (m.value(u"needsRoot"_s).toBool()) {
                 systemTargets.append(id);
                 continue;
@@ -455,23 +479,19 @@ void JavMaintenanceManager::runCleanup()
                         QFile::remove(fi.absoluteFilePath());
                     }
                 }
-            } else if (id == u"aur_cache"_s) {
-                removeDirContents(home + QStringLiteral("/.cache/yay"), out.userFreed);
-                removeDirContents(home + QStringLiteral("/.cache/paru"), out.userFreed);
-            } else if (id == u"firefox_cache"_s) {
-                for (const QString &d : findBrowserCacheDirs(QStringLiteral("firefox"))) {
-                    removeDirContents(d, out.userFreed);
-                }
-            } else if (id == u"chromium_cache"_s) {
-                for (const QString &d : findBrowserCacheDirs(QStringLiteral("chromium"))) {
-                    removeDirContents(d, out.userFreed);
+            } else if (id == u"browser_cache"_s) {
+                for (const QString &browser : {QStringLiteral("firefox"), QStringLiteral("chromium")}) {
+                    for (const QString &d : findBrowserCacheDirs(browser)) {
+                        removeDirContents(d, out.userFreed);
+                    }
                 }
             }
         }
 
         if (!systemTargets.isEmpty()) {
             QStringList args = mainHelperCmd;
-            args << QStringLiteral("system-clean") << QStringLiteral("--post-analyze") << QStringLiteral("--targets");
+            args << QStringLiteral("system-clean") << QStringLiteral("--post-analyze")
+                 << QStringLiteral("--keep") << QString::number(keepTotal) << QStringLiteral("--targets");
             args.append(systemTargets);
             QProcess p;
             p.setProcessChannelMode(QProcess::MergedChannels);
@@ -983,12 +1003,13 @@ void JavMaintenanceManager::runScheduledTaskNow(const QString &task)
     auto *proc = new QProcess(this);
     connect(proc, &QProcess::finished, this, [this, proc, task](int exitCode, QProcess::ExitStatus) {
         proc->deleteLater();
-        refreshScheduleStatus();
-        if (exitCode == 0) {
-            Q_EMIT operationCompleted(i18n("Tarea ejecutada"), i18n("La tarea programada '%1' finalizó.", task));
-        } else {
-            Q_EMIT operationError(i18n("Error en tarea programada"), i18n("La tarea '%1' finalizó con errores.", task));
+        // The runner itself writes the status file and notifies through Wakka
+        // (or notify-send when Wakka is not running), so only refresh the
+        // displayed status here to avoid duplicate notifications.
+        if (exitCode != 0) {
+            qWarning() << "Scheduled task" << task << "finished with exit code" << exitCode;
         }
+        refreshScheduleStatus();
     });
     QString runnerPath = QStringLiteral("/usr/lib/wakka/wakka_scheduled_runner.py");
     if (!QFile::exists(runnerPath)) {
@@ -1015,12 +1036,9 @@ void JavMaintenanceManager::syncCacheBackgroundNow()
                 }
             }
             Q_EMIT updatesCacheSynced(count, true);
-            if (count > 0) {
-                Q_EMIT operationCompleted(i18n("Actualizaciones descargadas a caché"),
-                                          i18n("%1 paquete(s) listos en caché para instalar.", count));
-            } else {
-                Q_EMIT operationCompleted(i18n("Sistema al día"), i18n("No se encontraron nuevas actualizaciones."));
-            }
+            // The canonical update notification comes from ResourcesModel
+            // after checkForUpdates() finishes, so tray, notification and
+            // window all show the same count. Only errors are reported here.
         } else {
             Q_EMIT operationError(i18n("Error al sincronizar caché"), out.right(400));
         }

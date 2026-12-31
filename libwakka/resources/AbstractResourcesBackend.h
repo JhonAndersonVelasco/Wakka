@@ -263,6 +263,10 @@ public Q_SLOTS:
      * @returns the Transaction that keeps track of the installation process
      */
     virtual Transaction *installApplication(AbstractResource *app, const AddonList &addons) = 0;
+    virtual Transaction *rollbackApplication(AbstractResource *, const QString &)
+    {
+        return nullptr;
+    }
 
     /**
      * Overloaded function, which simply does the same, except not installing any addons.

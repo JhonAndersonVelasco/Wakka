@@ -86,6 +86,7 @@ ResourcesModel::ResourcesModel(QObject *parent)
           },
           [this](int progress) {
               Q_EMIT fetchingUpdatesProgressChanged(progress);
+              Q_EMIT fetchingChanged(progress < 100);
           })
 {
     connect(this, &ResourcesModel::backendsChanged, this, &ResourcesModel::initApplicationsBackend);
@@ -152,16 +153,27 @@ bool ResourcesModel::addResourcesBackend(AbstractResourcesBackend *backend)
         m_backends.removeAll(backend);
         backend->deleteLater();
         m_updatesCount.reevaluate();
+        m_fetchingUpdatesProgress.reevaluate();
         qCWarning(LIBWAKKA_LOG) << "Discarding invalid backend" << backend->name();
         Q_EMIT backendsChanged();
     });
 
     m_backends += backend;
     m_updatesCount.reevaluate();
+    m_fetchingUpdatesProgress.reevaluate();
 
     connect(backend, &AbstractResourcesBackend::allDataChanged, this, &ResourcesModel::updateCaller);
     connect(backend, &AbstractResourcesBackend::resourcesChanged, this, &ResourcesModel::resourceDataChanged);
-    connect(backend, &AbstractResourcesBackend::updatesCountChanged, &m_updatesCount, &EmitWhenChanged<int>::reevaluate);
+    connect(backend, &AbstractResourcesBackend::updatesCountChanged, this, [this] {
+        const int previousCount = m_updatesCount.m_value;
+        m_updatesCount.reevaluate();
+        if (m_updatesCount.m_value == previousCount) {
+            // A backend can change which packages are upgradeable (or the
+            // security flag) without changing the total count. Re-emit so the
+            // tray, notifications and UpdatesModel stay synchronized.
+            Q_EMIT updatesCountChanged(m_updatesCount.m_value);
+        }
+    });
     connect(backend, &AbstractResourcesBackend::fetchingUpdatesProgressChanged, &m_fetchingUpdatesProgress, &EmitWhenChanged<int>::reevaluate);
     connect(backend, &AbstractResourcesBackend::resourceRemoved, this, &ResourcesModel::resourceRemoved);
     connect(backend, &AbstractResourcesBackend::passiveMessage, this, &ResourcesModel::passiveMessage);
@@ -204,6 +216,15 @@ void ResourcesModel::installApplication(AbstractResource *app, const AddonList &
 void ResourcesModel::removeApplication(AbstractResource *app)
 {
     TransactionModel::global()->addTransaction(app->backend()->removeApplication(app));
+}
+
+void ResourcesModel::rollbackApplication(AbstractResource *app, const QString &version)
+{
+    if (app && app->previousVersions().contains(version)) {
+        if (Transaction *transaction = app->backend()->rollbackApplication(app, version)) {
+            TransactionModel::global()->addTransaction(transaction);
+        }
+    }
 }
 
 void ResourcesModel::registerAllBackends()

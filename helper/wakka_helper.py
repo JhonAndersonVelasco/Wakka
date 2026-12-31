@@ -11,6 +11,7 @@ import fcntl
 import json
 import os
 import pty
+import pwd
 import re
 import shutil
 import signal
@@ -76,8 +77,11 @@ def run_interactive_pacman(cmd: list[str]) -> int:
     """Run pacman in a PTY, forwarding confirmation prompts via JAV_PROMPT: lines."""
     merged_env = os.environ.copy()
     merged_env["LC_ALL"] = "C.UTF-8"
-    merged_env["TERM"] = "dumb"
-    merged_env["NO_COLOR"] = "1"
+    # Pacman uses the terminal type to decide whether to emit its configured
+    # colors and ILoveCandy progress bar. The parent PTY runner provides the
+    # same fixed width used below.
+    merged_env["TERM"] = "xterm-256color"
+    merged_env.pop("NO_COLOR", None)
     # Match pacman's progress-bar width to the update output panel. Without a
     # PTY window size, pacman draws 120 columns and the QML text area wraps it.
     terminal_columns = 100
@@ -133,24 +137,35 @@ def run_interactive_pacman(cmd: list[str]) -> int:
             if not raw:
                 break
 
-            text = ANSI_ESCAPE_RE.sub("", raw.decode("utf-8", errors="replace"))
-            text = text.replace("\r\n", "\n").replace("\r", "\n")
+            text = raw.decode("utf-8", errors="replace")
+            text = text.replace("\r\n", "\n")
             buf += text
 
-            while "\n" in buf:
-                line, buf = buf.split("\n", 1)
-                if not handle_confirmation(line):
-                    if line.strip():
-                        last_line = line.strip()
-                    print(line, flush=True)
+            while "\n" in buf or "\r" in buf:
+                newline = buf.find("\n")
+                carriage = buf.find("\r")
+                if carriage >= 0 and (newline < 0 or carriage < newline):
+                    separator = carriage
+                    terminator = "\r"
+                else:
+                    separator = newline
+                    terminator = "\n"
+                line, buf = buf[:separator], buf[separator + 1:]
+                clean_line = ANSI_ESCAPE_RE.sub("", line)
+                if not handle_confirmation(clean_line):
+                    if clean_line.strip():
+                        last_line = clean_line.strip()
+                    sys.stdout.write(line + terminator)
+                    sys.stdout.flush()
 
             stripped = buf.strip()
             if not stripped:
                 continue
 
-            if handle_confirmation(stripped):
+            clean_stripped = ANSI_ESCAPE_RE.sub("", stripped)
+            if handle_confirmation(clean_stripped):
                 buf = ""
-            elif DEFAULT_SELECT_RE.search(stripped):
+            elif DEFAULT_SELECT_RE.search(clean_stripped):
                 print(stripped, flush=True)
                 buf = ""
                 os.write(master_fd, b"\n")
@@ -245,7 +260,31 @@ def cmd_pacman_forward(args: argparse.Namespace) -> int:
         if arg.startswith("--config=") and arg.partition("=")[2] != "/etc/pacman.conf":
             print("Only /etc/pacman.conf may be used.", file=sys.stderr)
             return 2
-    return run_streaming(["/usr/bin/pacman", *pacman_args])
+    rc = run_streaming(["/usr/bin/pacman", *pacman_args])
+    installs_or_updates = any(
+        arg.startswith("-") and not arg.startswith("--") and any(flag in arg[1:] for flag in "SU")
+        for arg in pacman_args
+    )
+    if rc == 0 and installs_or_updates:
+        keep_previous = 1
+        try:
+            uid = int(os.environ.get("PKEXEC_UID", os.environ.get("SUDO_UID", "")))
+            user_home = Path(pwd.getpwuid(uid).pw_dir)
+            settings_path = user_home / ".config" / "wakka" / "settings.json"
+            if not settings_path.exists():
+                settings_path = user_home / ".config" / "jav-pkgadmin" / "settings.json"
+            settings = json.loads(settings_path.read_text(encoding="utf-8"))
+            keep_previous = max(0, min(3, int(settings.get("packageVersionsToKeep", 1))))
+        except (ValueError, KeyError, OSError, json.JSONDecodeError, TypeError):
+            pass
+        # Keep the current archive plus the configured number of rollback versions.
+        paccache_result = subprocess.run(
+            ["/usr/bin/paccache", "-r", "-k", str(keep_previous + 1)],
+            env={**os.environ, "LC_ALL": "C.UTF-8"},
+        )
+        if paccache_result.returncode != 0:
+            print("Warning: package installation succeeded, but the configured cache retention could not be applied.", file=sys.stderr)
+    return rc
 
 
 def atomic_system_config_write(path: Path, content: str, backup_suffix: str) -> None:
